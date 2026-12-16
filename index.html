@@ -474,7 +474,7 @@ function overviewBody(key,ds,f,o){
     const tag=isR?'button':'div';
     dd+=`<div class="acc ${open&&isR?'open':''}" style="--c:${sec.c}"><${tag} class="acc-h" ${isR?`data-act="acc" data-k="${openK}"`:'style="cursor:default"'}><div class="t"><b>${sec.label}</b><small>${esc(sec.desc)}</small></div><div class="pill"><small>Units</small>${fmt(val)}</div><div class="pill"><small>% of units</small>${pf(pc(val,T.u),2)}</div>${isR?'<div class="chev">▼</div>':''}</${tag}>`;
     if(isR){
-      dd+='<div class="acc-b"><table class="dt" style="max-width:560px"><thead><tr><th>Reattempt breach</th><th class="n">Units</th><th class="n">% of units</th><th class="n">% of reattempt</th></tr></thead><tbody>';
+      dd+='<div class="acc-b"><table class="dt" style="max-width:560px"><thead><tr><th>Reattempt</th><th class="n">Units</th><th class="n">% of units</th><th class="n">% of reattempt</th></tr></thead><tbody>';
       if(otc){const tot=otc.no+otc.yes;
         dd+=`<tr><td>OTC validated <span class="muted">(counted in breach)</span></td><td class="n"><b>${fmt(otc.yes)}</b></td><td class="n">${pf(pc(otc.yes,T.u),2)}</td><td class="n">${pf(pc(otc.yes,tot),1)}</td></tr>`+
            `<tr><td>OTC non-validated <span class="muted">(excluded from breach)</span></td><td class="n"><b>${fmt(otc.no)}</b></td><td class="n">${pf(pc(otc.no,T.u),2)}</td><td class="n">${pf(pc(otc.no,tot),1)}</td></tr>`;
