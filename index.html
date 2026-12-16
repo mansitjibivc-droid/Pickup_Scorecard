@@ -383,7 +383,7 @@ const kpi=(l,v,sub,cls)=>`<div class="kpi ${cls||''}"><div class="label">${l}</d
 const SECT=[
  {id:'resv',label:'RBND',desc:'Reserved orders (fulfill_item_unit_status = reserved) — included in breach %',c:'#7c4fef',m:'resv'},
  {id:'ddnp',label:'DDNP',desc:'Dispatch Delay due to Non-Pickup',c:'#f57c00',m:'ddnp'},
- {id:'rtd',label:'Reattempt Breach',desc:'Reattempt breach (excl. OTC validated)',c:'#e53935',m:'rtd'}];
+ {id:'rtd',label:'Reattempt Breach',desc:'Reattempt breach (OTC validated)',c:'#e53935',m:'rtd'}];
 const CARDS=[
  ['status','fulfill_item_unit_status'],['omni','omni_flag'],['holiday','seller_holiday_flag'],
  ['large','large_flag'],['logistics','logistics_type'],['ph','PH (large_ph_name)'],['hub','Pickup hub (ekl_nonlarge_ph_name)'],
@@ -476,9 +476,9 @@ function overviewBody(key,ds,f,o){
     if(isR){
       dd+='<div class="acc-b"><table class="dt" style="max-width:560px"><thead><tr><th>Reattempt breach</th><th class="n">Units</th><th class="n">% of units</th><th class="n">% of reattempt</th></tr></thead><tbody>';
       if(otc){const tot=otc.no+otc.yes;
-        dd+=`<tr><td>OTC validated <span class="muted">(excluded from breach)</span></td><td class="n"><b>${fmt(otc.yes)}</b></td><td class="n">${pf(pc(otc.yes,T.u),2)}</td><td class="n">${pf(pc(otc.yes,tot),1)}</td></tr>`+
-           `<tr><td>No OTC validated <span class="muted">(counted in breach)</span></td><td class="n"><b>${fmt(otc.no)}</b></td><td class="n">${pf(pc(otc.no,T.u),2)}</td><td class="n">${pf(pc(otc.no,tot),1)}</td></tr>`;
-      }else dd+=`<tr><td>OTC validated</td><td class="n" colspan="3" style="color:var(--muted)">needs api_extras.csv</td></tr><tr><td>No OTC validated <span class="muted">(counted in breach)</span></td><td class="n"><b>${fmt(T.rtd)}</b></td><td class="n">${pf(pc(T.rtd,T.u),2)}</td><td class="n">—</td></tr>`;
+        dd+=`<tr><td>OTC validated <span class="muted">(counted in breach)</span></td><td class="n"><b>${fmt(otc.yes)}</b></td><td class="n">${pf(pc(otc.yes,T.u),2)}</td><td class="n">${pf(pc(otc.yes,tot),1)}</td></tr>`+
+           `<tr><td>OTC non-validated <span class="muted">(excluded from breach)</span></td><td class="n"><b>${fmt(otc.no)}</b></td><td class="n">${pf(pc(otc.no,T.u),2)}</td><td class="n">${pf(pc(otc.no,tot),1)}</td></tr>`;
+      }else dd+=`<tr><td>OTC validated</td><td class="n" colspan="3" style="color:var(--muted)">needs api_extras.csv</td></tr><tr><td>OTC non-validated <span class="muted">(excluded from breach)</span></td><td class="n"><b>${fmt(T.rtd)}</b></td><td class="n">${pf(pc(T.rtd,T.u),2)}</td><td class="n">—</td></tr>`;
       dd+='</tbody></table></div>';
     }
     dd+='</div>';
