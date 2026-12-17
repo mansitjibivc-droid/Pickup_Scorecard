@@ -165,16 +165,7 @@ table.dt th.ag{background:#e4ecff}
 .muted{color:var(--muted)}
 </style>
 
-<style id="hide-total-col">
-  table.ov th:last-child,
-  table.ov td:last-child,
-  table.dt.by-date th:last-child,
-  table.dt.by-date td:last-child,
-  .card:has(h3) table th:last-child,
-  .card:has(h3) table td:last-child {
-    display: none !important;
-  }
-</style>
+
 
 </head>
 <body>
@@ -963,5 +954,41 @@ document.addEventListener('drop',e=>{const z=e.target.closest&&e.target.closest(
 })();
 
 </script>
+
+<script id="hide-total-col-js">
+(function () {
+  function hideTotalsInFirstTwoTabs() {
+    // Detect active tab text; fall back to hiding on any visible overview table
+    var activeTab = document.querySelector('.nav .active, [aria-selected="true"], .tab.active, .sidebar .active');
+    var tabText = activeTab ? (activeTab.textContent || '').toLowerCase() : '';
+    var isTargetTab = !tabText || tabText.indexOf('overall') !== -1 || tabText.indexOf('demand') !== -1;
+    if (!isTargetTab) return;
+
+    document.querySelectorAll('table').forEach(function (tbl) {
+      var headerCells = tbl.querySelectorAll('thead th, tr:first-child th');
+      var hideIdx = [];
+      headerCells.forEach(function (th, idx) {
+        if ((th.textContent || '').trim().toLowerCase() === 'total') {
+          hideIdx.push(idx);
+        }
+      });
+      if (!hideIdx.length) return;
+
+      tbl.querySelectorAll('tr').forEach(function (tr) {
+        var cells = tr.querySelectorAll('th, td');
+        hideIdx.forEach(function (idx) {
+          if (cells[idx]) {
+            cells[idx].style.setProperty('display', 'none', 'important');
+          }
+        });
+      });
+    });
+  }
+
+  hideTotalsInFirstTwoTabs();
+  new MutationObserver(hideTotalsInFirstTwoTabs).observe(document.body, { childList: true, subtree: true });
+})();
+</script>
+
 </body>
 </html>
