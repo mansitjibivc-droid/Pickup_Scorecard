@@ -164,6 +164,18 @@ table.dt th.ag{background:#e4ecff}
 .dtab td.totc{background:#f3f5f9;font-weight:700}.dtab td.v{font-weight:400}.dtab td.v b{font-weight:500}.dtab th.n,.dtab td.n{text-align:right}
 .muted{color:var(--muted)}
 </style>
+
+<style id="hide-total-col">
+  table.ov th:last-child,
+  table.ov td:last-child,
+  table.dt.by-date th:last-child,
+  table.dt.by-date td:last-child,
+  .card:has(h3) table th:last-child,
+  .card:has(h3) table td:last-child {
+    display: none !important;
+  }
+</style>
+
 </head>
 <body>
 <header>
