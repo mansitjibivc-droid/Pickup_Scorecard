@@ -1102,284 +1102,223 @@ document.addEventListener('drop',e=>{const z=e.target.closest&&e.target.closest(
 </script>
 
 
-<script id="global-filter-fix-js">
+
+
+
+<script id="pickup-filter-fix">
 (function () {
-  var STYLE_ID = "global-filter-fix-css";
-  if (!document.getElementById(STYLE_ID)) {
+  if (!document.getElementById("pickup-filter-fix-css")) {
     var st = document.createElement("style");
-    st.id = STYLE_ID;
+    st.id = "pickup-filter-fix-css";
     st.textContent = `
-      .ms-date-wrap { position: relative; display: inline-block; margin-right: 8px; }
-      .ms-date-btn {
-        background: #fff; border: 1px solid #cbd5e1; border-radius: 999px;
-        padding: 6px 14px; font-size: 13px; color: #0f172a; cursor: pointer;
-        display: inline-flex; align-items: center; gap: 6px; font-weight: 500;
+      .ms-dwrap { position: relative; display: inline-block; }
+      .ms-dbtn {
+        display: flex; align-items: center; justify-content: space-between; gap: 10px;
+        min-width: 150px; padding: 9px 12px; border: 1px solid var(--border, #dde1ee);
+        border-radius: 10px; background: #fff; font: inherit; font-size: 14px;
+        color: var(--text, #1a1d2e); cursor: pointer;
       }
-      .ms-date-btn:hover { border-color: #64748b; }
-      .ms-date-menu {
-        display: none; position: absolute; top: 110%; left: 0; z-index: 9999;
-        background: #fff; border: 1px solid #cbd5e1; border-radius: 10px;
-        box-shadow: 0 10px 25px rgba(15,23,42,0.12); min-width: 210px; padding: 8px;
+      .ms-dbtn:hover { border-color: var(--accent, #4f7cf7); }
+      .ms-dmenu {
+        display: none; position: absolute; top: calc(100% + 6px); left: 0; z-index: 9999;
+        min-width: 220px; background: #fff; border: 1px solid var(--border, #dde1ee);
+        border-radius: 12px; box-shadow: 0 10px 30px rgba(20,30,60,.18); padding: 8px;
       }
-      .ms-date-menu.open { display: block; }
-      .ms-date-actions {
-        display: flex; justify-content: space-between; gap: 6px;
-        padding-bottom: 6px; margin-bottom: 6px; border-bottom: 1px solid #e2e8f0;
+      .ms-dmenu.open { display: block; }
+      .ms-dact {
+        display: flex; gap: 6px; padding-bottom: 6px; margin-bottom: 6px;
+        border-bottom: 1px solid var(--border, #dde1ee);
       }
-      .ms-date-actions button {
-        flex: 1; font-size: 11px; padding: 4px 6px; border-radius: 6px;
-        border: 1px solid #cbd5e1; background: #f8fafc; cursor: pointer; color: #0f172a;
+      .ms-dact button {
+        flex: 1; font-size: 11px; padding: 5px 6px; border-radius: 6px;
+        border: 1px solid var(--border, #dde1ee); background: var(--surface2, #f5f7fc);
+        cursor: pointer; color: var(--text, #1a1d2e); font-weight: 500;
       }
-      .ms-date-actions button:hover { background: #e2e8f0; }
-      .ms-date-item {
-        display: flex; align-items: center; gap: 8px; padding: 5px 6px;
-        font-size: 13px; color: #1e293b; cursor: pointer; border-radius: 6px;
+      .ms-dact button:hover { background: var(--border, #dde1ee); }
+      .ms-ditem {
+        display: flex; align-items: center; gap: 8px; padding: 6px 8px;
+        font-size: 13px; color: var(--text, #1a1d2e); cursor: pointer; border-radius: 6px;
       }
-      .ms-date-item:hover { background: #f1f5f9; }
-      .ms-date-item input { cursor: pointer; }
+      .ms-ditem:hover { background: var(--surface2, #f5f7fc); }
+      .ms-ditem input { cursor: pointer; }
     `;
     document.head.appendChild(st);
   }
 
-  // Track globally selected dates (empty = all dates)
-  var SELECTED_DATES = [];
   var ALL_DATES = [];
+  var SELECTED_DATES = [];
 
-  function fmtDateShort(d) {
+  function fmtShort(d) {
     var p = d.split("-");
     if (p.length !== 3) return d;
-    var months = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
-    return p[2] + "-" + months[parseInt(p[1], 10) - 1] + "-" + p[0].slice(2);
+    var m = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+    return p[2] + "-" + m[parseInt(p[1], 10) - 1] + "-" + p[0].slice(2);
   }
 
-  function detectAvailableDates() {
-    var found = new Set();
-    // 1. Check SPLIT_DATA if exposed or inside script
+  function collectDates() {
+    var s = new Set();
     document.querySelectorAll("table th").forEach(function (th) {
       var t = (th.textContent || "").trim();
       var m = t.match(/^(\d{2})-(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)-(\d{2})$/i);
       if (m) {
-        var months = {jan:"01",feb:"02",mar:"03",apr:"04",may:"05",jun:"06",jul:"07",aug:"08",sep:"09",oct:"10",nov:"11",dec:"12"};
-        found.add("20" + m[3] + "-" + months[m[2].toLowerCase()] + "-" + m[1]);
+        var map = {jan:"01",feb:"02",mar:"03",apr:"04",may:"05",jun:"06",jul:"07",aug:"08",sep:"09",oct:"10",nov:"11",dec:"12"};
+        s.add("20" + m[3] + "-" + map[m[2].toLowerCase()] + "-" + m[1]);
       }
     });
-    if (!found.size) {
-      ["2026-12-11","2026-12-14","2026-12-15","2026-12-16","2026-12-17"].forEach(function (d) { found.add(d); });
-    }
-    return Array.from(found).sort();
+    if (!s.size) ["2026-12-11","2026-12-14","2026-12-15","2026-12-16","2026-12-17"].forEach(function (d) { s.add(d); });
+    return Array.from(s).sort();
   }
 
-  function getActiveDateLabels() {
-    if (!SELECTED_DATES.length || SELECTED_DATES.length === ALL_DATES.length) return null; // all
-    return new Set(SELECTED_DATES.map(fmtDateShort));
-  }
+  function applyDateCols() {
+    var allOn = !SELECTED_DATES.length || SELECTED_DATES.length === ALL_DATES.length;
+    var allow = allOn ? null : new Set(SELECTED_DATES.map(fmtShort));
 
-  // Filter any "Sellers overview · by date" table columns by selected dates
-  function applyDateFilterToTables() {
-    var activeLabels = getActiveDateLabels();
-    document.querySelectorAll("table").forEach(function (tbl) {
-      var headerRow = tbl.querySelector("thead tr");
-      if (!headerRow) return;
-      var ths = Array.from(headerRow.children);
-      var dateCols = [];
-      ths.forEach(function (th, idx) {
+    document.querySelectorAll(".page.active table").forEach(function (tbl) {
+      var trH = tbl.querySelector("thead tr");
+      if (!trH) return;
+      var ths = Array.from(trH.children);
+      var dcols = [];
+      ths.forEach(function (th, i) {
         var txt = (th.textContent || "").trim();
-        if (/^\d{2}-[A-Za-z]{3}-\d{2}$/.test(txt)) {
-          dateCols.push({ idx: idx, label: txt });
-        }
+        if (/^\d{2}-[A-Za-z]{3}-\d{2}$/.test(txt)) dcols.push({ i: i, lbl: txt });
       });
-      if (!dateCols.length) return;
+      if (!dcols.length) return;
 
-      dateCols.forEach(function (dc) {
-        var show = !activeLabels || activeLabels.has(dc.label);
-        ths[dc.idx].style.display = show ? "" : "none";
+      dcols.forEach(function (dc) {
+        var show = !allow || allow.has(dc.lbl);
+        ths[dc.i].style.display = show ? "" : "none";
         tbl.querySelectorAll("tbody tr").forEach(function (tr) {
-          if (tr.children[dc.idx] && !tr.children[dc.idx].hasAttribute("colspan")) {
-            tr.children[dc.idx].style.display = show ? "" : "none";
-          }
+          var td = tr.children[dc.i];
+          if (td && !td.hasAttribute("colspan")) td.style.display = show ? "" : "none";
         });
       });
 
-      // Also update colspan on group header rows so borders stay clean
-      var visibleCount = ths.filter(function (th) { return th.style.display !== "none"; }).length;
+      var vis = ths.filter(function (th) { return th.style.display !== "none"; }).length;
       tbl.querySelectorAll("tbody tr td[colspan]").forEach(function (td) {
-        td.setAttribute("colspan", String(visibleCount));
+        td.setAttribute("colspan", String(vis));
       });
     });
   }
 
-  // Sync From/To native date inputs (if still present behind the scenes)
-  function syncFromToInputs(container, dates) {
-    if (!container) return;
+  function syncNativeDates(container) {
     var inputs = container.querySelectorAll('input[type="date"]');
     if (inputs.length >= 2) {
-      if (!dates.length) {
-        inputs[0].value = "";
-        inputs[1].value = "";
+      if (!SELECTED_DATES.length) {
+        inputs[0].value = ""; inputs[1].value = "";
       } else {
-        var sorted = dates.slice().sort();
-        inputs[0].value = sorted[0];
-        inputs[1].value = sorted[sorted.length - 1];
+        var s = SELECTED_DATES.slice().sort();
+        inputs[0].value = s[0]; inputs[1].value = s[s.length - 1];
       }
       inputs[0].dispatchEvent(new Event("change", { bubbles: true }));
       inputs[1].dispatchEvent(new Event("change", { bubbles: true }));
     }
   }
 
-  // Build Page-1-style multi-select Date dropdown (with Select All / Deselect All)
-  function createMultiSelectDateDropdown(dates, onChange) {
+  function buildDateDropdown(onChange) {
     var wrap = document.createElement("div");
-    wrap.className = "ms-date-wrap";
-
+    wrap.className = "ms-dwrap";
     var btn = document.createElement("button");
-    btn.type = "button";
-    btn.className = "ms-date-btn";
-
+    btn.type = "button"; btn.className = "ms-dbtn";
     var menu = document.createElement("div");
-    menu.className = "ms-date-menu";
+    menu.className = "ms-dmenu";
 
-    var actions = document.createElement("div");
-    actions.className = "ms-date-actions";
-    var btnAll = document.createElement("button");
-    btnAll.type = "button";
-    btnAll.textContent = "Select all";
-    var btnNone = document.createElement("button");
-    btnNone.type = "button";
-    btnNone.textContent = "Deselect all";
-    actions.appendChild(btnAll);
-    actions.appendChild(btnNone);
-    menu.appendChild(actions);
+    var act = document.createElement("div");
+    act.className = "ms-dact";
+    var bAll = document.createElement("button"); bAll.type = "button"; bAll.textContent = "Select all";
+    var bNone = document.createElement("button"); bNone.type = "button"; bNone.textContent = "Deselect all";
+    act.appendChild(bAll); act.appendChild(bNone);
+    menu.appendChild(act);
 
-    function updateBtnText() {
-      if (!SELECTED_DATES.length || SELECTED_DATES.length === dates.length) {
-        btn.innerHTML = "All Dates <span>&#9662;</span>";
-      } else if (SELECTED_DATES.length === 1) {
-        btn.innerHTML = fmtDateShort(SELECTED_DATES[0]) + " <span>&#9662;</span>";
-      } else {
-        btn.innerHTML = SELECTED_DATES.length + " Dates selected <span>&#9662;</span>";
-      }
+    var cbs = [];
+    function refreshLbl() {
+      if (!SELECTED_DATES.length || SELECTED_DATES.length === ALL_DATES.length) btn.innerHTML = "All Dates <i>&#9662;</i>";
+      else if (SELECTED_DATES.length === 1) btn.innerHTML = fmtShort(SELECTED_DATES[0]) + " <i>&#9662;</i>";
+      else btn.innerHTML = SELECTED_DATES.length + " Dates <i>&#9662;</i>";
     }
 
-    var checkboxes = [];
-    dates.forEach(function (d) {
-      var lbl = document.createElement("label");
-      lbl.className = "ms-date-item";
-      var cb = document.createElement("input");
-      cb.type = "checkbox";
-      cb.value = d;
+    ALL_DATES.forEach(function (d) {
+      var lbl = document.createElement("label"); lbl.className = "ms-ditem";
+      var cb = document.createElement("input"); cb.type = "checkbox"; cb.value = d;
       cb.checked = !SELECTED_DATES.length || SELECTED_DATES.indexOf(d) !== -1;
       cb.addEventListener("change", function () {
-        SELECTED_DATES = checkboxes.filter(function (c) { return c.checked; }).map(function (c) { return c.value; });
-        updateBtnText();
-        onChange();
+        SELECTED_DATES = cbs.filter(function (x) { return x.checked; }).map(function (x) { return x.value; });
+        refreshLbl(); onChange();
       });
-      var sp = document.createElement("span");
-      sp.textContent = fmtDateShort(d);
-      lbl.appendChild(cb);
-      lbl.appendChild(sp);
-      menu.appendChild(lbl);
-      checkboxes.push(cb);
+      var sp = document.createElement("span"); sp.textContent = fmtShort(d);
+      lbl.appendChild(cb); lbl.appendChild(sp); menu.appendChild(lbl); cbs.push(cb);
     });
 
-    btnAll.addEventListener("click", function (e) {
-      e.stopPropagation();
-      checkboxes.forEach(function (c) { c.checked = true; });
-      SELECTED_DATES = dates.slice();
-      updateBtnText();
-      onChange();
+    bAll.addEventListener("click", function (e) {
+      e.stopPropagation(); cbs.forEach(function (x) { x.checked = true; });
+      SELECTED_DATES = ALL_DATES.slice(); refreshLbl(); onChange();
     });
-
-    btnNone.addEventListener("click", function (e) {
-      e.stopPropagation();
-      checkboxes.forEach(function (c) { c.checked = false; });
-      SELECTED_DATES = [];
-      updateBtnText();
-      onChange();
+    bNone.addEventListener("click", function (e) {
+      e.stopPropagation(); cbs.forEach(function (x) { x.checked = false; });
+      SELECTED_DATES = []; refreshLbl(); onChange();
     });
-
     btn.addEventListener("click", function (e) {
       e.stopPropagation();
-      document.querySelectorAll(".ms-date-menu.open").forEach(function (m) {
-        if (m !== menu) m.classList.remove("open");
-      });
+      document.querySelectorAll(".ms-dmenu.open").forEach(function (m) { if (m !== menu) m.classList.remove("open"); });
       menu.classList.toggle("open");
     });
+    document.addEventListener("click", function () { menu.classList.remove("open"); });
 
-    document.addEventListener("click", function () {
-      menu.classList.remove("open");
-    });
-
-    updateBtnText();
-    wrap.appendChild(btn);
-    wrap.appendChild(menu);
+    refreshLbl();
+    wrap.appendChild(btn); wrap.appendChild(menu);
     return wrap;
   }
 
-  // Replace From/To date inputs on Seller Analysis & other pages with the multi-select dropdown
-  function replaceFromToFilters() {
+  function replaceFromTo() {
     document.querySelectorAll('input[type="date"]').forEach(function (inp) {
-      var parent = inp.parentElement;
-      for (var i = 0; i < 3 && parent; i++) {
-        var dateInputs = parent.querySelectorAll('input[type="date"]');
-        if (dateInputs.length >= 2) {
-          if (parent.dataset.msReplaced === "1") return;
-          parent.dataset.msReplaced = "1";
-          // Hide the raw From/To inputs & labels visually while keeping them in DOM so page logic stays synced
-          dateInputs.forEach(function (di) { di.style.display = "none"; });
-          parent.querySelectorAll("label, span").forEach(function (el) {
+      var p = inp.parentElement;
+      for (var i = 0; i < 3 && p; i++) {
+        var dis = p.querySelectorAll('input[type="date"]');
+        if (dis.length >= 2) {
+          if (p.dataset.msDone === "1") return;
+          p.dataset.msDone = "1";
+          dis.forEach(function (x) { x.style.display = "none"; });
+          p.querySelectorAll("label, span").forEach(function (el) {
             var t = (el.textContent || "").trim().toLowerCase();
             if (t === "from" || t === "to" || t === "from:" || t === "to:") el.style.display = "none";
           });
-          var dd = createMultiSelectDateDropdown(ALL_DATES, function () {
-            syncFromToInputs(parent, SELECTED_DATES);
-            applyDateFilterToTables();
-          });
-          parent.insertBefore(dd, parent.firstChild);
+          p.insertBefore(buildDateDropdown(function () {
+            syncNativeDates(p);
+            applyDateCols();
+          }), p.firstChild);
           return;
         }
-        parent = parent.parentElement;
+        p = p.parentElement;
       }
     });
   }
 
-  // Wire up Clear button & all filter dropdowns/changes to re-apply live filtering
-  function wireFilterListeners() {
-    document.addEventListener("change", function (e) {
-      if (!e.target) return;
-      if (e.target.tagName === "SELECT" || e.target.type === "checkbox" || e.target.type === "radio") {
-        setTimeout(applyDateFilterToTables, 40);
+  // Listen to custom .dd/.ddi dropdown clicks & Clear button across all pages
+  document.addEventListener("click", function (e) {
+    if (e.target && e.target.closest && e.target.closest(".ddi")) {
+      setTimeout(applyDateCols, 50);
+    }
+    var btn = e.target && e.target.closest ? e.target.closest("button") : null;
+    if (btn) {
+      var t = (btn.textContent || "").trim().toLowerCase();
+      if (t === "clear" || t === "× clear" || t === "x clear") {
+        SELECTED_DATES = ALL_DATES.slice();
+        document.querySelectorAll(".ms-ditem input").forEach(function (c) { c.checked = true; });
+        document.querySelectorAll(".ms-dbtn").forEach(function (b) { b.innerHTML = "All Dates <i>&#9662;</i>"; });
+        setTimeout(applyDateCols, 60);
       }
-    }, true);
+    }
+  }, true);
 
-    document.addEventListener("click", function (e) {
-      var el = e.target;
-      for (var i = 0; i < 3 && el; i++) {
-        var t = (el.textContent || "").trim().toLowerCase();
-        if (t === "clear" || t === "× clear" || t === "x clear" || t === "reset") {
-          SELECTED_DATES = ALL_DATES.slice();
-          document.querySelectorAll(".ms-date-item input").forEach(function (cb) { cb.checked = true; });
-          document.querySelectorAll(".ms-date-btn").forEach(function (b) { b.innerHTML = "All Dates <span>&#9662;</span>"; });
-          setTimeout(applyDateFilterToTables, 60);
-          break;
-        }
-        el = el.parentElement;
-      }
-    }, true);
-  }
-
-  function init() {
-    ALL_DATES = detectAvailableDates();
+  function boot() {
+    ALL_DATES = collectDates();
     if (!SELECTED_DATES.length) SELECTED_DATES = ALL_DATES.slice();
-    replaceFromToFilters();
-    applyDateFilterToTables();
+    replaceFromTo();
+    applyDateCols();
   }
 
-  wireFilterListeners();
-  init();
-  new MutationObserver(function () {
-    replaceFromToFilters();
-    applyDateFilterToTables();
-  }).observe(document.body, { childList: true, subtree: true });
+  boot();
+  new MutationObserver(function () { replaceFromTo(); applyDateCols(); })
+    .observe(document.body, { childList: true, subtree: true });
 })();
 </script>
 
