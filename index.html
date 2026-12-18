@@ -990,5 +990,107 @@ document.addEventListener('drop',e=>{const z=e.target.closest&&e.target.closest(
 })();
 </script>
 
+
+<script id="unified-seller-overview-js">
+(function () {
+  var SPLIT_DATA = {"handshake": {"01_historical_handshake.csv": {"all": {"total_sellers": 46663, "breached_sellers": 3531, "total_units": 1048592, "breach_units": 15408, "breach_pct": 1.47, "rbnd_units": 4470, "ddnp_units": 10938, "reattempt_units": 0}, "api": {"total_sellers": 3815, "breached_sellers": 282, "total_units": 255473, "breach_units": 5070, "breach_pct": 1.98, "rbnd_units": 1547, "ddnp_units": 3523, "reattempt_units": 0}, "self": {"total_sellers": 0, "breached_sellers": 0, "total_units": 0, "breach_units": 0, "breach_pct": 0.0, "rbnd_units": 0, "ddnp_units": 0, "reattempt_units": 0}}, "2026-12-14": {"all": {"total_sellers": 56964, "breached_sellers": 6622, "total_units": 2345663, "breach_units": 41527, "breach_pct": 1.77, "rbnd_units": 11582, "ddnp_units": 29945, "reattempt_units": 0}, "api": {"total_sellers": 4217, "breached_sellers": 407, "total_units": 541058, "breach_units": 8359, "breach_pct": 1.54, "rbnd_units": 2265, "ddnp_units": 6094, "reattempt_units": 0}, "self": {"total_sellers": 0, "breached_sellers": 0, "total_units": 0, "breach_units": 0, "breach_pct": 0.0, "rbnd_units": 0, "ddnp_units": 0, "reattempt_units": 0}}, "2026-12-15": {"all": {"total_sellers": 56821, "breached_sellers": 6587, "total_units": 2377794, "breach_units": 44056, "breach_pct": 1.85, "rbnd_units": 12635, "ddnp_units": 31421, "reattempt_units": 0}, "api": {"total_sellers": 4211, "breached_sellers": 412, "total_units": 552484, "breach_units": 13961, "breach_pct": 2.53, "rbnd_units": 3042, "ddnp_units": 10919, "reattempt_units": 0}, "self": {"total_sellers": 0, "breached_sellers": 0, "total_units": 0, "breach_units": 0, "breach_pct": 0.0, "rbnd_units": 0, "ddnp_units": 0, "reattempt_units": 0}}, "2026-12-16": {"all": {"total_sellers": 56437, "breached_sellers": 10188, "total_units": 2291670, "breach_units": 97185, "breach_pct": 4.24, "rbnd_units": 10795, "ddnp_units": 15613, "reattempt_units": 70777}, "api": {"total_sellers": 4190, "breached_sellers": 666, "total_units": 530212, "breach_units": 24280, "breach_pct": 4.58, "rbnd_units": 2556, "ddnp_units": 5383, "reattempt_units": 16341}, "self": {"total_sellers": 0, "breached_sellers": 0, "total_units": 0, "breach_units": 0, "breach_pct": 0.0, "rbnd_units": 0, "ddnp_units": 0, "reattempt_units": 0}}}, "demand": {"01_historical_demand.csv": {"all": {"total_sellers": 2165, "breached_sellers": 246, "total_units": 683319, "breach_units": 8481, "breach_pct": 1.24, "rbnd_units": 2729, "ddnp_units": 5752, "reattempt_units": 0}, "api": {"total_sellers": 836, "breached_sellers": 146, "total_units": 372908, "breach_units": 7157, "breach_pct": 1.92, "rbnd_units": 2610, "ddnp_units": 4547, "reattempt_units": 0}, "self": {"total_sellers": 0, "breached_sellers": 0, "total_units": 0, "breach_units": 0, "breach_pct": 0.0, "rbnd_units": 0, "ddnp_units": 0, "reattempt_units": 0}}, "2026-12-14": {"all": {"total_sellers": 2149, "breached_sellers": 233, "total_units": 621940, "breach_units": 6539, "breach_pct": 1.05, "rbnd_units": 1973, "ddnp_units": 4566, "reattempt_units": 0}, "api": {"total_sellers": 823, "breached_sellers": 136, "total_units": 348187, "breach_units": 4409, "breach_pct": 1.27, "rbnd_units": 1669, "ddnp_units": 2740, "reattempt_units": 0}, "self": {"total_sellers": 0, "breached_sellers": 0, "total_units": 0, "breach_units": 0, "breach_pct": 0.0, "rbnd_units": 0, "ddnp_units": 0, "reattempt_units": 0}}, "2026-12-15": {"all": {"total_sellers": 2164, "breached_sellers": 238, "total_units": 692483, "breach_units": 11281, "breach_pct": 1.63, "rbnd_units": 2594, "ddnp_units": 8687, "reattempt_units": 0}, "api": {"total_sellers": 830, "breached_sellers": 139, "total_units": 369418, "breach_units": 10051, "breach_pct": 2.72, "rbnd_units": 2349, "ddnp_units": 7702, "reattempt_units": 0}, "self": {"total_sellers": 0, "breached_sellers": 0, "total_units": 0, "breach_units": 0, "breach_pct": 0.0, "rbnd_units": 0, "ddnp_units": 0, "reattempt_units": 0}}, "2026-12-16": {"all": {"total_sellers": 2151, "breached_sellers": 387, "total_units": 654812, "breach_units": 23148, "breach_pct": 3.54, "rbnd_units": 2226, "ddnp_units": 3634, "reattempt_units": 17288}, "api": {"total_sellers": 828, "breached_sellers": 207, "total_units": 352406, "breach_units": 16932, "breach_pct": 4.8, "rbnd_units": 2031, "ddnp_units": 3054, "reattempt_units": 11847}, "self": {"total_sellers": 0, "breached_sellers": 0, "total_units": 0, "breach_units": 0, "breach_pct": 0.0, "rbnd_units": 0, "ddnp_units": 0, "reattempt_units": 0}}}};
+  var METRICS = [
+    ["total_sellers", "Total sellers", "int"],
+    ["breached_sellers", "Breached sellers", "int"],
+    ["total_units", "Total units", "int"],
+    ["breach_units", "Breach units", "int"],
+    ["breach_pct", "Breach %", "pct"],
+    ["rbnd_units", "RBND units", "int"],
+    ["ddnp_units", "DDNP units", "int"],
+    ["reattempt_units", "Reattempt units", "int"]
+  ];
+
+  function fmtVal(v, kind) {
+    if (v === undefined || v === null) return "0";
+    if (kind === "pct") return Number(v).toFixed(2) + "%";
+    return Number(v).toLocaleString("en-IN");
+  }
+
+  function fmtDate(d) {
+    var p = d.split("-");
+    if (p.length !== 3) return d;
+    var months = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+    return p[2] + "-" + months[parseInt(p[1],10)-1] + "-" + p[0].slice(2);
+  }
+
+  function renderUnifiedOverview() {
+    var activeTab = document.querySelector('.nav .active, [aria-selected="true"], .tab.active, .sidebar .active');
+    var tabText = activeTab ? (activeTab.textContent || "").toLowerCase() : "";
+    var isDemand = tabText.indexOf("demand") !== -1;
+    var isOverall = !tabText || tabText.indexOf("overall") !== -1;
+    if (!isOverall && !isDemand) return;
+
+    var bucket = isDemand ? SPLIT_DATA.demand : SPLIT_DATA.handshake;
+    var dates = Object.keys(bucket || {}).sort();
+    if (!dates.length) return;
+
+    // 1. Hide any standalone "API sellers" table/card below the main overview
+    document.querySelectorAll("div, section").forEach(function (el) {
+      var h = el.querySelector(":scope > h2, :scope > h3, :scope > h4, :scope > .card-title, :scope > div");
+      if (!h) return;
+      var txt = (h.textContent || "").trim().toLowerCase();
+      if ((txt === "api sellers" || txt.indexOf("api sellers ·") === 0 || txt.indexOf("api sellers overview") === 0) && el.querySelector("table")) {
+        el.style.display = "none";
+      }
+    });
+
+    // 2. Replace the "Sellers overview · by date" table with the unified All / API / Self API access table
+    document.querySelectorAll("table").forEach(function (tbl) {
+      if (tbl.dataset.unifiedDone === (isDemand ? "demand" : "overall")) return;
+      var card = tbl.parentElement;
+      var foundHeader = false;
+      for (var i = 0; i < 4 && card; i++) {
+        if ((card.textContent || "").indexOf("Sellers overview") !== -1) {
+          foundHeader = true;
+          break;
+        }
+        card = card.parentElement;
+      }
+      if (!foundHeader) return;
+
+      var html = "<thead><tr><th style='text-align:left;padding:10px 14px;'>Metric</th>";
+      dates.forEach(function (d) {
+        html += "<th style='text-align:right;padding:10px 14px;'>" + fmtDate(d) + "</th>";
+      });
+      html += "</tr></thead><tbody>";
+
+      METRICS.forEach(function (m) {
+        var key = m[0], label = m[1], kind = m[2];
+        // Highlighted main metric header row
+        html += "<tr style='background:#f1f5f9;font-weight:700;border-top:1px solid #e2e8f0;'>";
+        html += "<td colspan='" + (dates.length + 1) + "' style='padding:8px 14px;color:#0f172a;'>" + label + "</td></tr>";
+
+        // Sub-rows: All sellers, API sellers, Self API access
+        [
+          ["all", "All sellers"],
+          ["api", "API sellers"],
+          ["self", "Self API access"]
+        ].forEach(function (sub) {
+          html += "<tr style='border-top:1px solid #f1f5f9;'>";
+          html += "<td style='padding:6px 14px 6px 30px;color:#334155;'>" + sub[1] + "</td>";
+          dates.forEach(function (d) {
+            var val = bucket[d] && bucket[d][sub[0]] ? bucket[d][sub[0]][key] : 0;
+            html += "<td style='text-align:right;padding:6px 14px;color:#0f172a;'>" + fmtVal(val, kind) + "</td>";
+          });
+          html += "</tr>";
+        });
+      });
+      html += "</tbody>";
+
+      tbl.innerHTML = html;
+      tbl.dataset.unifiedDone = isDemand ? "demand" : "overall";
+    });
+  }
+
+  renderUnifiedOverview();
+  new MutationObserver(renderUnifiedOverview).observe(document.body, { childList: true, subtree: true });
+})();
+</script>
+
 </body>
 </html>
