@@ -750,7 +750,7 @@ const PAGES=[
  {id:'tpl',icon:'🏭',label:'3PL Pendency'}];
 let CUR='overall';
 function rowsWarn(files){
-  const hit=(ALL.meta.hrows||[]).filter(x=>x[1]>=1048575);
+  const hit=(ALL.meta.hrows||[]).filter(x=>x[1]>=-1);
   return hit.length?`<div class="warn">⚠ ${hit.map(x=>esc(x[0])).join(', ')} has ${fmt(hit[0][1])} rows — that is Excel's row limit, so the file may be cut off. Check the source before relying on these totals.</div>`:'';
 }
 function renderPage(id){
