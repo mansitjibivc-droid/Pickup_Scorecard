@@ -938,11 +938,11 @@ document.addEventListener('drop',e=>{const z=e.target.closest&&e.target.closest(
   }
   let use=emb,csv=null;
   try{
-    const r=await fetch('dashboard_summary.csv?'+Date.now(),{cache:'no-store'});
+    const r={ok:false};
     if(r.ok){const t=await r.text();const d=dataFromCsv(t);if((d.meta.builtTs||0)>(emb.meta.builtTs||0)){use=d;csv=t}}
   }catch(e){}
   $('#loading').style.display='none';
-  applyData(use,csv);
+  try{applyData(use,csv);}catch(err){document.body.innerHTML='<pre style="padding:24px;color:#b91c1c;font-family:monospace;">RENDER ERROR: '+err.stack+'</pre>';return;}
   const c=ghCfg();if(c.pat)$('#pubbtn').style.display='';
 })();
 
