@@ -236,11 +236,7 @@ for(const k of ['H','D']){
     delete _merged[k].warning;
   }
 }
-const resp=new Response(JSON.stringify(_merged));
-const bytes=new Uint8Array(0);
-const ds=null;
-  const txt=await new Response(new Blob([bytes]).stream().pipeThrough(ds)).text();
-  return JSON.parse(txt);
+return _merged;
 }
 
 /* ============ data model ============ */
