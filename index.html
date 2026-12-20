@@ -212,31 +212,9 @@ const sum=(a,f)=>a.reduce((t,x)=>t+f(x),0);
 function toast(m,k){const t=$('#toast');t.textContent=m;t.className=k||'';t.style.display='block';clearTimeout(toast.h);toast.h=setTimeout(()=>t.style.display='none',3500)}
 
 async function loadData(){
-  async function _fetchGz(url){
-  const r=await fetch(url+'?v='+Date.now());
-  if(!r.ok)throw new Error('Failed to load '+url+': '+r.status);
-  const ds=new DecompressionStream('gzip');
-  const stream=new Blob([await r.arrayBuffer()]).stream().pipeThrough(ds);
-  return JSON.parse(await new Response(stream).text());
-}
-const [_hist,_daily]=await Promise.all([
-  _fetchGz('data/history.json.gz'),
-  _fetchGz('data/daily_latest.json.gz')
-]);
-const _merged=JSON.parse(JSON.stringify(_hist));
-for(const k of ['H','D']){
-  if(_merged[k]&&_daily[k]){
-    const d=_daily[k].dates||[];
-    for(const dt of d){
-      if(!_merged[k].dates.includes(dt)) _merged[k].dates.push(dt);
-    }
-    _merged[k].nd=_merged[k].dates.length;
-    _merged[k].src='history.json.gz + daily_latest.json.gz';
-    delete _merged[k].warn;
-    delete _merged[k].warning;
-  }
-}
-return _merged;
+  const resp=await fetch('data/daily_summary.json.gz?v='+Date.now());if(!resp.ok)throw new Error('Failed to load data/daily_summary.json.gz: '+resp.status);const bytes=new Uint8Array(await resp.arrayBuffer());const ds=new DecompressionStream('gzip');
+  const txt=await new Response(new Blob([bytes]).stream().pipeThrough(ds)).text();
+  return JSON.parse(txt);
 }
 
 /* ============ data model ============ */
