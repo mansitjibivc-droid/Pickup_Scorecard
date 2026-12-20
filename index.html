@@ -167,6 +167,37 @@ table.dt th.ag{background:#e4ecff}
 
 
 
+<style id="sellers-overview-scroll-css">
+  /* Enable horizontal scrollbar on the table wrapper (just like Seller Analysis) */
+  .table-wrap, .tbl-wrap, .card table, div:has(> table) {
+    overflow-x: auto !important;
+    -webkit-overflow-scrolling: touch;
+  }
+  /* Keep date columns wide enough so they scroll smoothly instead of getting squished */
+  table th, table td {
+    white-space: nowrap;
+  }
+  /* Freeze the first (Metric) column on the left while scrolling horizontally */
+  table th:first-child,
+  table td:first-child {
+    position: sticky;
+    left: 0;
+    z-index: 2;
+    background: #fff;
+  }
+  /* Subtle, clean scrollbar matching Seller Analysis */
+  .table-wrap::-webkit-scrollbar,
+  .tbl-wrap::-webkit-scrollbar,
+  div:has(> table)::-webkit-scrollbar {
+    height: 8px;
+  }
+  .table-wrap::-webkit-scrollbar-thumb,
+  .tbl-wrap::-webkit-scrollbar-thumb,
+  div:has(> table)::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 4px;
+  }
+</style>
 </head>
 <body>
 <header>
