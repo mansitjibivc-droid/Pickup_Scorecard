@@ -168,32 +168,40 @@ table.dt th.ag{background:#e4ecff}
 
 
 <style id="sellers-overview-scroll-css">
-  /* Enable horizontal scrollbar on the table wrapper (just like Seller Analysis) */
-  .table-wrap, .tbl-wrap, .card table, div:has(> table) {
+  /* Match Seller Analysis horizontal scrollbar on Sellers overview */
+  .pcard .table-wrap {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
     overflow-x: auto !important;
     -webkit-overflow-scrolling: touch;
   }
-  /* Keep date columns wide enough so they scroll smoothly instead of getting squished */
-  table th, table td {
-    white-space: nowrap;
+  .pcard table.dtab {
+    width: max-content !important;
+    min-width: 100% !important;
+    border-collapse: separate;
+    border-spacing: 0;
   }
-  /* Freeze the first (Metric) column on the left while scrolling horizontally */
-  table th:first-child,
-  table td:first-child {
+  .pcard table.dtab th,
+  .pcard table.dtab td {
+    white-space: nowrap !important;
+    min-width: 110px;
+  }
+  /* Pin Metric column on the left while sliding horizontally */
+  .pcard table.dtab th:first-child,
+  .pcard table.dtab td:first-child {
     position: sticky;
     left: 0;
-    z-index: 2;
+    z-index: 3;
     background: #fff;
+    min-width: 155px;
+    box-shadow: 2px 0 6px -2px rgba(0, 0, 0, 0.08);
   }
-  /* Subtle, clean scrollbar matching Seller Analysis */
-  .table-wrap::-webkit-scrollbar,
-  .tbl-wrap::-webkit-scrollbar,
-  div:has(> table)::-webkit-scrollbar {
+  /* Clean horizontal scrollbar matching Seller Analysis */
+  .pcard .table-wrap::-webkit-scrollbar {
     height: 8px;
   }
-  .table-wrap::-webkit-scrollbar-thumb,
-  .tbl-wrap::-webkit-scrollbar-thumb,
-  div:has(> table)::-webkit-scrollbar-thumb {
+  .pcard .table-wrap::-webkit-scrollbar-thumb {
     background: #cbd5e1;
     border-radius: 4px;
   }
