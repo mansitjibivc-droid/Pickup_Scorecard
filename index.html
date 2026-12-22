@@ -1281,5 +1281,120 @@ document.addEventListener('drop',e=>{const z=e.target.closest&&e.target.closest(
   }, true);
 })();
 </script>
+
+<script id="ph-analysis-location-id-js">
+(function () {
+  var PH_LOC_DATA = {};
+
+  function getActiveDates() {
+    var dates = Object.keys(PH_LOC_DATA).sort();
+    if (!dates.length) return [];
+    var text = (document.body.innerText || "").slice(0, 1500);
+    var m = text.match(/(\d{2})-(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)-(\d{2})/gi) || [];
+    var mon = {jan:"01",feb:"02",mar:"03",apr:"04",may:"05",jun:"06",jul:"07",aug:"08",sep:"09",oct:"10",nov:"11",dec:"12"};
+    function toIso(s) {
+      var p = s.split("-");
+      return "20" + p[2] + "-" + mon[p[1].toLowerCase()] + "-" + p[0];
+    }
+    if (m.length >= 2) {
+      var d1 = toIso(m[0]), d2 = toIso(m[1]);
+      var from = d1 <= d2 ? d1 : d2, to = d1 <= d2 ? d2 : d1;
+      var filtered = dates.filter(function (d) { return d >= from && d <= to; });
+      if (filtered.length) return filtered;
+    }
+    return [dates[dates.length - 1]];
+  }
+
+  function getPhCombos(phName, activeDates) {
+    var key = (phName || "").trim().toLowerCase();
+    var map = {};
+    activeDates.forEach(function (d) {
+      var day = PH_LOC_DATA[d];
+      if (!day || !day[key]) return;
+      day[key].forEach(function (arr) {
+        var loc = arr[0] || "-";
+        if (!map[loc]) map[loc] = { loc: loc, units: 0 };
+        map[loc].units += (arr[1] || 0);
+      });
+    });
+    return Object.values(map).sort(function (a, b) { return b.units - a.units; });
+  }
+
+  function patchPhTable() {
+    var tables = Array.from(document.querySelectorAll("table"));
+    var tbl = tables.find(function (t) {
+      if (t.offsetParent === null) return false;
+      var headerRow = t.querySelector("thead tr") || t.querySelector("tr");
+      if (!headerRow) return false;
+      var ths = Array.from(headerRow.children).map(function (x) { return (x.textContent || "").trim().toLowerCase(); });
+      // Match PH Analysis table (has PH / PH Name, does NOT have Seller ID)
+      var hasPh = ths.some(function (h) { return /^ph(\s*name)?$/i.test(h); });
+      var hasSid = ths.indexOf("seller id") !== -1;
+      return hasPh && !hasSid;
+    });
+    if (!tbl || tbl.getAttribute("data-ph-loc-patched") === "1") return;
+
+    var headerRow = tbl.querySelector("thead tr") || tbl.querySelector("tr");
+    var ths = Array.from(headerRow.children);
+    var phIdx = ths.findIndex(function (x) { return /^ph(\s*name)?$/i.test((x.textContent || "").trim()); });
+    var tuIdx = ths.findIndex(function (x) { return /^total\s*units$/i.test((x.textContent || "").trim()); });
+    if (phIdx === -1) return;
+
+    // Add "Location ID" column header right after PH / PH Name
+    if (!ths.some(function (x) { return /^location\s*id$/i.test((x.textContent || "").trim()); })) {
+      var thLoc = document.createElement(ths[phIdx].tagName);
+      thLoc.className = ths[phIdx].className;
+      thLoc.style.cssText = ths[phIdx].style.cssText;
+      thLoc.textContent = "Location ID";
+      ths[phIdx].parentNode.insertBefore(thLoc, ths[phIdx].nextSibling);
+    }
+
+    var activeDates = getActiveDates();
+    var tbody = tbl.querySelector("tbody") || tbl;
+    var origRows = Array.from(tbody.querySelectorAll("tr")).filter(function (r) { return r !== headerRow; });
+
+    var newRowsHtml = [];
+    origRows.forEach(function (tr) {
+      var tds = Array.from(tr.children);
+      if (tds.length <= phIdx) return;
+      var phVal = (tds[phIdx].textContent || "").trim();
+      var vals = tds.map(function (td) { return td.textContent; });
+      var cls  = tds.map(function (td) { return td.className; });
+      var combos = getPhCombos(phVal, activeDates);
+      if (!combos.length) combos = [{ loc: "-", units: null }];
+
+      combos.forEach(function (c) {
+        var cells = "";
+        for (var i = 0; i < vals.length; i++) {
+          var txt = vals[i];
+          if (i === tuIdx && c.units !== null) txt = c.units.toLocaleString("en-IN");
+          cells += '<td class="' + cls[i] + '">' + txt + '</td>';
+          if (i === phIdx) {
+            cells += '<td class="' + cls[phIdx] + '">' + (c.loc || "-") + '</td>';
+          }
+        }
+        newRowsHtml.push("<tr>" + cells + "</tr>");
+      });
+    });
+
+    if (tbody.tagName === "TBODY") {
+      tbody.innerHTML = newRowsHtml.join("");
+    } else {
+      origRows.forEach(function (r) { r.remove(); });
+      headerRow.insertAdjacentHTML("afterend", newRowsHtml.join(""));
+    }
+    tbl.setAttribute("data-ph-loc-patched", "1");
+    console.log("[PH Location ID] Patched PH Analysis table (" + newRowsHtml.length + " rows).");
+  }
+
+  setInterval(patchPhTable, 400);
+  document.addEventListener("change", function () {
+    document.querySelectorAll("table[data-ph-loc-patched]").forEach(function (t) {
+      t.removeAttribute("data-ph-loc-patched");
+    });
+    setTimeout(patchPhTable, 150);
+  }, true);
+})();
+</script>
 </body>
 </html>
