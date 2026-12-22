@@ -225,7 +225,7 @@ function prepDS(ds){
   ds.dimnames.forEach((n,i)=>ds.byDim[n]=[]);
   for(const r of ds.dims)ds.byDim[ds.dimnames[r[2]]].push(r);
   ds.nd=ds.dates.length;
-  ds.apiS=ds.sid.map(x=>API_IDS.has(String(x))?1:0);
+  ds.apiS=ds.sid.map(x=>API_IDS.has(String(x).trim().toLowerCase())?1:0);
   return ds;
 }
 const fresh=ds=>({from:0,to:ds.nd-1,omni:-1,dm:null,bt:{rtd:1,ddnp:1,resv:1},sc:-1,api:-1,ds:ds});
@@ -935,7 +935,7 @@ document.addEventListener('dragleave',e=>{const z=e.target.closest&&e.target.clo
 document.addEventListener('drop',e=>{const z=e.target.closest&&e.target.closest('#upload-zone');if(z){e.preventDefault();z.classList.remove('drag');handleFile(e.dataTransfer.files[0])}});
 (async function(){
   let emb;
-  try{API_IDS=new Set(($('#apiids').textContent||'').trim().split(',').filter(Boolean))}catch(e){}
+  try{API_IDS=new Set(($('#apiids').textContent||'').trim().toLowerCase().split(',').filter(Boolean))}catch(e){}
   try{const r=await fetch('api_extras.csv?'+Date.now(),{cache:'no-store'});if(r.ok)EXTRA=parseExtras(await r.text())}catch(e){}
   try{emb=await loadData()}catch(err){
     $('#loading').innerHTML='Could not load the data: '+esc(err.message)+'<br>This page needs a recent Chrome or Edge.';return;
