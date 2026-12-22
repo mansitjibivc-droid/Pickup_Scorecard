@@ -1102,5 +1102,68 @@ document.addEventListener('drop',e=>{const z=e.target.closest&&e.target.closest(
 
 
 
+
+<script id="default-latest-7-dates-js">
+(function () {
+  var N_DAYS = 7;
+
+  function parseHeaderDate(txt) {
+    var m = (txt || "").trim().match(/^(\d{2})-(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)-(\d{2})$/i);
+    if (!m) return null;
+    var map = {jan:"01",feb:"02",mar:"03",apr:"04",may:"05",jun:"06",jul:"07",aug:"08",sep:"09",oct:"10",nov:"11",dec:"12"};
+    return "20" + m[3] + "-" + map[m[2].toLowerCase()] + "-" + m[1];
+  }
+
+  function hasExplicitFilter() {
+    var btns = document.querySelectorAll(".ms-dbtn, .dd button, .dd-btn, button");
+    for (var i = 0; i < btns.length; i++) {
+      var t = (btns[i].textContent || "").trim().toLowerCase();
+      if (/^\d+\s+dates?/.test(t) || /^\d{2}-[a-z]{3}-\d{2}/.test(t) || /^w\d+/i.test(t) || /week\s+\d+/i.test(t)) {
+        return true;
+      }
+    }
+    return false;
+  }
+
+  function applyLatest7() {
+    var explicit = hasExplicitFilter();
+    document.querySelectorAll("table").forEach(function (tbl) {
+      var trH = tbl.querySelector("thead tr");
+      if (!trH) return;
+      var ths = Array.from(trH.children);
+      var dcols = [];
+      ths.forEach(function (th, i) {
+        var iso = parseHeaderDate(th.textContent);
+        if (iso) dcols.push({ i: i, iso: iso });
+      });
+      if (dcols.length <= N_DAYS) return;
+
+      dcols.sort(function (a, b) { return a.iso.localeCompare(b.iso); });
+      var keepSet = new Set(dcols.slice(-N_DAYS).map(function (x) { return x.i; }));
+
+      dcols.forEach(function (dc) {
+        var show = explicit || keepSet.has(dc.i);
+        ths[dc.i].style.display = show ? "" : "none";
+        tbl.querySelectorAll("tbody tr").forEach(function (tr) {
+          var td = tr.children[dc.i];
+          if (td && !td.hasAttribute("colspan")) {
+            td.style.display = show ? "" : "none";
+          }
+        });
+      });
+
+      var vis = ths.filter(function (th) { return th.style.display !== "none"; }).length;
+      tbl.querySelectorAll("tbody tr td[colspan]").forEach(function (td) {
+        td.setAttribute("colspan", String(vis));
+      });
+    });
+  }
+
+  document.addEventListener("click", function () { setTimeout(applyLatest7, 80); }, true);
+  document.addEventListener("change", function () { setTimeout(applyLatest7, 80); }, true);
+  applyLatest7();
+  new MutationObserver(applyLatest7).observe(document.body, { childList: true, subtree: true });
+})();
+</script>
 </body>
 </html>
