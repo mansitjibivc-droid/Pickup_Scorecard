@@ -31937,18 +31937,18 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,0494cdfa1f904b33,API sellers,70,0,0,0
 2026-12-21,handshake,04b22c1189514c0c,API sellers,1,0,0,0
 2026-12-21,handshake,04d43eb5f4c74b59,API sellers,6,0,0,0
-2026-12-21,handshake,04f1913752b34ea1,API sellers,22,0,0,0
+2026-12-21,handshake,04f1913752b34ea1,API sellers,22,0,0,2
 2026-12-21,handshake,04f63643995a46f6,API sellers,16,0,0,0
 2026-12-21,handshake,0506f4e91bc34343,API sellers,13,0,0,0
 2026-12-21,handshake,0530fde5f0fe4309,API sellers,8,0,0,0
 2026-12-21,handshake,053bca6819f64281,API sellers,49,0,0,0
 2026-12-21,handshake,055536bde2144edf,API sellers,86,0,0,0
 2026-12-21,handshake,056abd9dc676473f,API sellers,5,0,3,0
-2026-12-21,handshake,0571f380407e4986,API sellers,12,0,0,0
+2026-12-21,handshake,0571f380407e4986,API sellers,12,0,0,1
 2026-12-21,handshake,05795cb9d0c44958,API sellers,69,0,0,0
 2026-12-21,handshake,057ad397c6f144c3,API sellers,1,0,0,0
 2026-12-21,handshake,0615258487ba4ba0,API sellers,98,0,0,0
-2026-12-21,handshake,061951854fa6438f,API sellers,2,0,0,0
+2026-12-21,handshake,061951854fa6438f,API sellers,2,0,0,2
 2026-12-21,handshake,061e6a0968b34b27,API sellers,24,0,1,0
 2026-12-21,handshake,06646f09c7b14410,API sellers,3,0,0,0
 2026-12-21,handshake,0669906553f8408c,API sellers,3,0,0,0
@@ -31960,9 +31960,9 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,06d9fba1e0d144d4,API sellers,93,0,0,0
 2026-12-21,handshake,06df5ce12e1640ab,API sellers,1,0,0,0
 2026-12-21,handshake,06e083226fba4062,API sellers,1,0,0,0
-2026-12-21,handshake,06e3e7472d564890,API sellers,75,0,0,0
+2026-12-21,handshake,06e3e7472d564890,API sellers,75,0,0,2
 2026-12-21,handshake,06f4a33839a44231,API sellers,14,0,0,0
-2026-12-21,handshake,06ffc704df4d4570,API sellers,267,0,0,0
+2026-12-21,handshake,06ffc704df4d4570,API sellers,267,0,0,1
 2026-12-21,handshake,07090ca898b6496d,API sellers,2,0,0,0
 2026-12-21,handshake,07095d7adf4f44c0,Self API access,48,0,0,0
 2026-12-21,handshake,070ccda80220410c,API sellers,66,0,0,0
@@ -31970,14 +31970,14 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,07346550ce0d4aca,API sellers,94,0,0,0
 2026-12-21,handshake,0753af6040154c68,API sellers,2,0,0,0
 2026-12-21,handshake,075579c07b3b409d,API sellers,15,0,0,0
-2026-12-21,handshake,07634c90bcb340ee,API sellers,119,0,0,0
+2026-12-21,handshake,07634c90bcb340ee,API sellers,119,0,0,1
 2026-12-21,handshake,077473a8a7f945d6,API sellers,28,0,0,0
 2026-12-21,handshake,07805382265a41de,API sellers,18,0,0,0
 2026-12-21,handshake,07a5da161dc64ea9,API sellers,121,0,0,0
 2026-12-21,handshake,07a75ac69c8745fe,API sellers,8,0,0,0
 2026-12-21,handshake,07a9c8afca5d4b37,API sellers,5,0,0,0
 2026-12-21,handshake,07c14bab622e49aa,API sellers,11,0,0,0
-2026-12-21,handshake,07d060bcc0f04588,API sellers,1,0,0,0
+2026-12-21,handshake,07d060bcc0f04588,API sellers,1,0,0,1
 2026-12-21,handshake,07e4e660594b457d,API sellers,3,0,0,0
 2026-12-21,handshake,07e5ec482439445d,API sellers,333,0,0,0
 2026-12-21,handshake,07e8f1aefe7a42fb,API sellers,3,0,0,0
@@ -31986,7 +31986,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,0806e29a0a434db2,API sellers,16,0,1,0
 2026-12-21,handshake,0810b7ffe069438b,API sellers,7,0,0,0
 2026-12-21,handshake,0838c3126a3b4b3a,API sellers,10,0,0,0
-2026-12-21,handshake,088cb875dbaa472a,API sellers,5,0,0,0
+2026-12-21,handshake,088cb875dbaa472a,API sellers,5,0,0,1
 2026-12-21,handshake,089d3b9dc61d446e,API sellers,6,0,0,0
 2026-12-21,handshake,08a5e3aac75945fc,API sellers,35,0,0,0
 2026-12-21,handshake,08dc29c98b67408b,API sellers,1,0,0,0
@@ -31994,7 +31994,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,08ef7dd5f02544c4,API sellers,263,0,0,0
 2026-12-21,handshake,08f90365f6884bbe,API sellers,22,0,0,0
 2026-12-21,handshake,090a59cdfcf844a7,API sellers,7,0,0,0
-2026-12-21,handshake,091d53a444f74c17,API sellers,158,0,0,0
+2026-12-21,handshake,091d53a444f74c17,API sellers,158,0,0,1
 2026-12-21,handshake,0922ae0f0c0c445b,API sellers,4,0,0,0
 2026-12-21,handshake,095c2923077c4ff9,API sellers,2257,0,0,0
 2026-12-21,handshake,095d36bc8ca24f7b,API sellers,3,0,0,0
@@ -32005,7 +32005,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,09912ac25b9c45ef,API sellers,2,0,0,0
 2026-12-21,handshake,099b598bff164605,API sellers,19,0,0,0
 2026-12-21,handshake,099eed592ec6404b,API sellers,3,0,0,0
-2026-12-21,handshake,09a70d5e6f1f4a7d,API sellers,33,0,0,0
+2026-12-21,handshake,09a70d5e6f1f4a7d,API sellers,33,0,0,1
 2026-12-21,handshake,09ac996e4f554569,API sellers,71,0,0,0
 2026-12-21,handshake,09bc7674f11f4591,API sellers,1417,0,0,0
 2026-12-21,handshake,09d4d32502b84978,API sellers,85,0,0,0
@@ -32043,7 +32043,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,0bca9305a91f489f,API sellers,11,0,0,0
 2026-12-21,handshake,0bd0373c766c41b0,API sellers,4,0,0,0
 2026-12-21,handshake,0be183eda66448bd,API sellers,89,0,0,0
-2026-12-21,handshake,0bfcce31a33949db,API sellers,23,0,0,0
+2026-12-21,handshake,0bfcce31a33949db,API sellers,23,0,0,2
 2026-12-21,handshake,0c00c67b7c454b5b,API sellers,12,0,0,0
 2026-12-21,handshake,0c0d183cf2bb4975,API sellers,30,0,0,0
 2026-12-21,handshake,0c271e9cd04e4497,API sellers,54,0,0,0
@@ -32061,7 +32061,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,0d33f4d992f1402d,API sellers,3,0,0,0
 2026-12-21,handshake,0d575a88ed064ec8,API sellers,1,0,0,0
 2026-12-21,handshake,0d603fa20a404e7f,API sellers,76,0,0,0
-2026-12-21,handshake,0d6b92998ae841a1,API sellers,56,0,0,0
+2026-12-21,handshake,0d6b92998ae841a1,API sellers,56,0,0,2
 2026-12-21,handshake,0d714f9bf5514b69,API sellers,1,0,0,0
 2026-12-21,handshake,0d78ee0fe0ab49e0,API sellers,1424,0,0,0
 2026-12-21,handshake,0d927b15543f42ea,API sellers,47,0,0,0
@@ -32139,7 +32139,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,1220eb778fea4131,API sellers,100,0,0,0
 2026-12-21,handshake,1237213ec3d24266,API sellers,186,0,0,0
 2026-12-21,handshake,123d0814784e4abf,API sellers,15,0,0,0
-2026-12-21,handshake,1255842009a94fc3,API sellers,53,11,0,0
+2026-12-21,handshake,1255842009a94fc3,API sellers,53,11,0,1
 2026-12-21,handshake,1257547771694f51,API sellers,35,0,0,0
 2026-12-21,handshake,126305fb39914184,API sellers,209,0,0,0
 2026-12-21,handshake,126ca58cf36949bf,API sellers,18,0,0,0
@@ -32152,7 +32152,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,12a80d0901cc44ed,API sellers,4,0,0,0
 2026-12-21,handshake,12c30c7318bf4210,API sellers,93,0,0,0
 2026-12-21,handshake,12d2e481ab1148e1,API sellers,59,0,0,0
-2026-12-21,handshake,12dd624358074832,API sellers,20,0,0,0
+2026-12-21,handshake,12dd624358074832,API sellers,20,0,0,5
 2026-12-21,handshake,12e05b0aefde46ee,API sellers,6,0,0,0
 2026-12-21,handshake,12e60aac8bbb43f9,API sellers,78,0,0,0
 2026-12-21,handshake,12f947aa6952479e,API sellers,11,0,0,0
@@ -32212,10 +32212,10 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,179ce9db7cbd43f6,API sellers,19,0,0,0
 2026-12-21,handshake,17c1711802ac46fa,API sellers,101,0,0,0
 2026-12-21,handshake,17def44068224a26,API sellers,4,0,0,0
-2026-12-21,handshake,17f1b3ba03fa474a,API sellers,1530,0,0,0
+2026-12-21,handshake,17f1b3ba03fa474a,API sellers,1530,0,0,1
 2026-12-21,handshake,1807060195f340e6,API sellers,10,0,0,0
 2026-12-21,handshake,180968bd831344f5,API sellers,16,0,0,0
-2026-12-21,handshake,1825af618e324f30,API sellers,5,0,0,0
+2026-12-21,handshake,1825af618e324f30,API sellers,5,0,0,2
 2026-12-21,handshake,184b4a200e7546f3,API sellers,14,0,0,0
 2026-12-21,handshake,1856a361c72a4f26,API sellers,11,0,0,0
 2026-12-21,handshake,185c15ef60224f62,API sellers,63,0,0,0
@@ -32274,7 +32274,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,1ba37b1985f64b3f,Self API access,1,0,0,0
 2026-12-21,handshake,1ba6e8897f824d00,API sellers,1,0,0,0
 2026-12-21,handshake,1ba8843b7a124166,API sellers,16,0,0,0
-2026-12-21,handshake,1bbb4c80b80f43be,API sellers,1162,0,0,0
+2026-12-21,handshake,1bbb4c80b80f43be,API sellers,1162,0,0,4
 2026-12-21,handshake,1bbf543dc6d24c10,API sellers,32,0,0,0
 2026-12-21,handshake,1c0fd23ea55e48bb,API sellers,2,0,0,0
 2026-12-21,handshake,1c0ff657fefe4f58,API sellers,2,0,0,0
@@ -32314,7 +32314,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,1ddd67e0514d4a37,API sellers,25,0,0,0
 2026-12-21,handshake,1deb1533cdde4e85,API sellers,7,0,0,0
 2026-12-21,handshake,1decae9c288c4d7c,API sellers,26,0,0,0
-2026-12-21,handshake,1df72746b45c49a3,API sellers,243,0,0,0
+2026-12-21,handshake,1df72746b45c49a3,API sellers,243,0,0,3
 2026-12-21,handshake,1dfd695eb6d4466c,API sellers,229,0,0,0
 2026-12-21,handshake,1e0806bddc6c465b,API sellers,119,0,0,0
 2026-12-21,handshake,1e1a3c805110438f,API sellers,69,0,0,0
@@ -32346,11 +32346,11 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,20288621b0a64e9c,API sellers,82,0,0,0
 2026-12-21,handshake,202af42347704715,API sellers,3,0,0,0
 2026-12-21,handshake,2031c5ece18c4efb,API sellers,212,0,0,0
-2026-12-21,handshake,20481dffdd3c4220,API sellers,10,0,0,0
+2026-12-21,handshake,20481dffdd3c4220,API sellers,10,0,0,2
 2026-12-21,handshake,20526fb689be415b,API sellers,5,0,0,0
 2026-12-21,handshake,20538a0334054871,API sellers,2,0,0,0
 2026-12-21,handshake,20724aaaff444ee1,API sellers,2,1,0,0
-2026-12-21,handshake,2079f0e1973c4b7b,API sellers,89,0,0,0
+2026-12-21,handshake,2079f0e1973c4b7b,API sellers,89,0,0,1
 2026-12-21,handshake,209337ba4a3a4902,API sellers,4,0,0,0
 2026-12-21,handshake,20972ddf694b4da8,API sellers,6,0,0,0
 2026-12-21,handshake,20997f052be04fe6,API sellers,2,0,0,0
@@ -32364,7 +32364,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,212f6437ce6c4113,API sellers,3,0,0,0
 2026-12-21,handshake,215086089f7344b8,API sellers,10,0,0,0
 2026-12-21,handshake,2150e93ff0fc4ce1,API sellers,7,0,0,0
-2026-12-21,handshake,216e63c9c1fb4424,API sellers,3,0,0,0
+2026-12-21,handshake,216e63c9c1fb4424,API sellers,3,0,0,2
 2026-12-21,handshake,216ee7b39d804835,API sellers,6,0,0,0
 2026-12-21,handshake,21803ea978de472b,API sellers,13,0,0,0
 2026-12-21,handshake,2184f6b44a1d4c71,API sellers,291,0,0,0
@@ -32425,7 +32425,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,24fe67097a244e32,API sellers,27,0,0,0
 2026-12-21,handshake,2502e7176aeb49e2,API sellers,1,0,0,0
 2026-12-21,handshake,2524c579a1b640b9,API sellers,1,1,0,0
-2026-12-21,handshake,252858cfa35143cf,API sellers,100,0,0,0
+2026-12-21,handshake,252858cfa35143cf,API sellers,100,0,0,1
 2026-12-21,handshake,253411c9abe54377,API sellers,2,0,0,0
 2026-12-21,handshake,2536ba4783794fb4,API sellers,5,0,0,0
 2026-12-21,handshake,2555f204d08649cd,API sellers,7,0,0,0
@@ -32440,7 +32440,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,25b87ce7a6314abb,API sellers,42,0,0,0
 2026-12-21,handshake,25dd201211ce413f,API sellers,36,0,0,0
 2026-12-21,handshake,26032da87c51410f,API sellers,49,0,0,0
-2026-12-21,handshake,2604ee943e61432f,API sellers,120,0,0,0
+2026-12-21,handshake,2604ee943e61432f,API sellers,120,0,0,1
 2026-12-21,handshake,2608b1cce8194cfd,API sellers,27,0,0,0
 2026-12-21,handshake,261e780f839f4d8e,API sellers,9,0,0,0
 2026-12-21,handshake,262a1b9af50a48e8,API sellers,1,0,0,0
@@ -32535,13 +32535,13 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,2ca74ac4f1c24474,API sellers,9,0,0,0
 2026-12-21,handshake,2cb15f8d05884626,API sellers,65,0,0,0
 2026-12-21,handshake,2cb51beff8494ba9,API sellers,5,0,0,0
-2026-12-21,handshake,2cb852cde6524b5a,API sellers,410,0,0,0
+2026-12-21,handshake,2cb852cde6524b5a,API sellers,410,0,0,2
 2026-12-21,handshake,2cdb5792376b4590,API sellers,16,0,0,0
-2026-12-21,handshake,2cef4c459111461f,API sellers,963,6,0,0
+2026-12-21,handshake,2cef4c459111461f,API sellers,963,6,0,1
 2026-12-21,handshake,2d0bf05540e54251,API sellers,16,0,0,0
 2026-12-21,handshake,2d1f81040b5f48a1,API sellers,91,0,0,0
 2026-12-21,handshake,2d6282ec129f47b3,API sellers,49,0,0,0
-2026-12-21,handshake,2d73284b0ca0494a,API sellers,27,0,0,0
+2026-12-21,handshake,2d73284b0ca0494a,API sellers,27,0,0,1
 2026-12-21,handshake,2d9e3f98c89a4bf9,API sellers,39,0,0,0
 2026-12-21,handshake,2da543e2e1e941a9,API sellers,433,0,0,0
 2026-12-21,handshake,2de2b3a524ad429c,API sellers,14,0,0,0
@@ -32576,16 +32576,16 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,2fe5b2762e3d4233,API sellers,145,0,0,0
 2026-12-21,handshake,2ff476680c474609,API sellers,2,0,0,0
 2026-12-21,handshake,2fff42f7a33c49bc,API sellers,7,0,0,0
-2026-12-21,handshake,2gh7tbiwthcnf9qb,API sellers,1090,0,0,0
+2026-12-21,handshake,2gh7tbiwthcnf9qb,API sellers,1090,0,0,13
 2026-12-21,handshake,2lds9yn7c40gttb3,API sellers,6,0,0,0
 2026-12-21,handshake,2p4xmvedsh75nkx8,API sellers,77,0,0,0
-2026-12-21,handshake,2ueuxm51ba5m4dcb,API sellers,175,0,0,0
+2026-12-21,handshake,2ueuxm51ba5m4dcb,API sellers,175,0,0,12
 2026-12-21,handshake,2z468e9m0s2m3f9s,API sellers,30,0,0,0
 2026-12-21,handshake,2zm5gwh5qs1ga73e,API sellers,6,0,0,0
 2026-12-21,handshake,30004a6b53c746f5,API sellers,8,0,0,0
 2026-12-21,handshake,30011f3911414cf9,API sellers,4,0,0,0
 2026-12-21,handshake,301409bbb52d44b9,API sellers,3,0,0,0
-2026-12-21,handshake,30202f17bdf44e6d,API sellers,103,0,0,0
+2026-12-21,handshake,30202f17bdf44e6d,API sellers,103,0,0,2
 2026-12-21,handshake,30538a40db5d40ad,API sellers,1,0,0,0
 2026-12-21,handshake,306829ca19834467,API sellers,12,0,0,0
 2026-12-21,handshake,306cd61eb66e407c,API sellers,73,0,0,0
@@ -32630,17 +32630,17 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,3358343163dd439a,API sellers,28,0,0,0
 2026-12-21,handshake,336c642232c54c59,API sellers,26,0,0,0
 2026-12-21,handshake,3371a739ebed4643,API sellers,2,0,0,0
-2026-12-21,handshake,339e6a431ca94711,API sellers,447,0,0,0
+2026-12-21,handshake,339e6a431ca94711,API sellers,447,0,0,1
 2026-12-21,handshake,33adb4b00c9a4570,API sellers,1,0,0,0
 2026-12-21,handshake,33b39ae754fa4720,API sellers,3,0,0,0
 2026-12-21,handshake,33b549850d2e4672,API sellers,60,0,0,0
 2026-12-21,handshake,33bf605d2a624b85,API sellers,471,0,0,0
 2026-12-21,handshake,33c0bca44c37457a,API sellers,16,0,0,0
-2026-12-21,handshake,33c2eaa808f6457a,API sellers,212,0,0,0
+2026-12-21,handshake,33c2eaa808f6457a,API sellers,212,0,0,1
 2026-12-21,handshake,33cf0105cae3444b,API sellers,7,0,0,0
 2026-12-21,handshake,33cf465e726d423f,API sellers,525,0,0,0
 2026-12-21,handshake,33d0606995a54f18,API sellers,176,0,0,0
-2026-12-21,handshake,33e989e8237a4a8e,API sellers,86,1,0,0
+2026-12-21,handshake,33e989e8237a4a8e,API sellers,86,1,0,1
 2026-12-21,handshake,340bee1acf4444a3,API sellers,8,0,0,0
 2026-12-21,handshake,34196283fbcf4919,API sellers,20,0,0,0
 2026-12-21,handshake,342015ed52ec4ef6,API sellers,163,0,0,0
@@ -32664,7 +32664,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,355cfb7e6b2f4f9d,API sellers,16,0,0,0
 2026-12-21,handshake,3580ab03c7c3469b,API sellers,766,0,0,0
 2026-12-21,handshake,35b047520ee84cc3,API sellers,6,0,0,0
-2026-12-21,handshake,35e992c7d69f4509,API sellers,23,0,0,0
+2026-12-21,handshake,35e992c7d69f4509,API sellers,23,0,0,2
 2026-12-21,handshake,35fb8c5bffb3418d,API sellers,1,0,0,0
 2026-12-21,handshake,36288083e7e34f29,API sellers,2,0,0,0
 2026-12-21,handshake,36347277185d4c6a,API sellers,59,0,0,0
@@ -32703,7 +32703,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,37dc300042294de3,API sellers,82,0,0,0
 2026-12-21,handshake,37f1cfeff50c4e1e,API sellers,301,0,0,0
 2026-12-21,handshake,381f4dc436f548ac,API sellers,14,0,0,0
-2026-12-21,handshake,384736e1f1cf4e53,API sellers,5,0,0,0
+2026-12-21,handshake,384736e1f1cf4e53,API sellers,5,0,0,1
 2026-12-21,handshake,3862dbd96ebd409b,API sellers,1,0,0,0
 2026-12-21,handshake,3866c2e516d44384,API sellers,14,0,0,0
 2026-12-21,handshake,386e24fda5944921,API sellers,485,0,0,0
@@ -32846,7 +32846,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,411dbf44a8fa4c9b,API sellers,6,0,0,0
 2026-12-21,handshake,4123762e72344f03,API sellers,5,0,0,0
 2026-12-21,handshake,412d1fe14894433b,API sellers,9,0,0,0
-2026-12-21,handshake,4165908998c44bc5,API sellers,176,0,1,0
+2026-12-21,handshake,4165908998c44bc5,API sellers,176,0,1,85
 2026-12-21,handshake,416c3de5a07d417b,API sellers,1,0,0,0
 2026-12-21,handshake,41a54308c1f34899,API sellers,9,0,0,0
 2026-12-21,handshake,41a871ff224c407e,API sellers,205,0,0,0
@@ -32862,8 +32862,8 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,425f6eb2c41f4a90,API sellers,15,0,0,0
 2026-12-21,handshake,4270870566a540f9,API sellers,132,0,0,0
 2026-12-21,handshake,4285e57d0f0d497c,API sellers,1176,0,0,0
-2026-12-21,handshake,4292d89e85354f04,API sellers,1190,7,0,0
-2026-12-21,handshake,4297cb2cb8f345c7,API sellers,4,0,0,0
+2026-12-21,handshake,4292d89e85354f04,API sellers,1190,7,0,4
+2026-12-21,handshake,4297cb2cb8f345c7,API sellers,4,0,0,3
 2026-12-21,handshake,429b48a49e064c4c,API sellers,63,0,0,0
 2026-12-21,handshake,42aa9cd895d5455f,API sellers,1,0,0,0
 2026-12-21,handshake,42c0296d2a184cb9,API sellers,74,0,0,0
@@ -32877,7 +32877,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,43294054b52e411b,API sellers,58,0,0,0
 2026-12-21,handshake,433315584b4f48a9,API sellers,51,0,0,0
 2026-12-21,handshake,4335f703df5f45e5,API sellers,2,0,0,0
-2026-12-21,handshake,433a14f207de4d4a,API sellers,28,0,0,0
+2026-12-21,handshake,433a14f207de4d4a,API sellers,28,0,0,1
 2026-12-21,handshake,4344e06581394bdf,API sellers,121,0,0,0
 2026-12-21,handshake,434830fa944743fb,Self API access,125,0,0,0
 2026-12-21,handshake,436cecfb00354e7b,API sellers,86,0,0,0
@@ -32903,7 +32903,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,44b430b7bbf049db,API sellers,8,0,0,0
 2026-12-21,handshake,44cce861804f4ee3,API sellers,1,0,0,0
 2026-12-21,handshake,44d09f162f1b484d,API sellers,263,0,0,0
-2026-12-21,handshake,44d5c6f2850b4a41,API sellers,473,21,20,0
+2026-12-21,handshake,44d5c6f2850b4a41,API sellers,473,21,20,8
 2026-12-21,handshake,44f25c224dcb468c,API sellers,48,0,0,0
 2026-12-21,handshake,44qt9pamp0ca0ivz,API sellers,21,0,0,0
 2026-12-21,handshake,451b4c1f5df04cf6,API sellers,20,0,0,0
@@ -32945,7 +32945,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,47f3ba9ced5043ff,API sellers,2,0,0,0
 2026-12-21,handshake,47fc21b9c61348bf,API sellers,3,0,0,0
 2026-12-21,handshake,4801240bec5a4ad7,API sellers,13,0,0,0
-2026-12-21,handshake,4806ea08260e41fc,API sellers,612,0,0,0
+2026-12-21,handshake,4806ea08260e41fc,API sellers,612,0,0,1
 2026-12-21,handshake,4815d7019e5c4c08,API sellers,29,0,0,0
 2026-12-21,handshake,4818f3f7805b459d,API sellers,6,0,0,0
 2026-12-21,handshake,484c7f53405346d3,API sellers,222,0,0,0
@@ -33009,12 +33009,12 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,4c16129608f94737,API sellers,3,0,0,0
 2026-12-21,handshake,4c2120b88c8548f0,API sellers,45,0,0,0
 2026-12-21,handshake,4c4031136cf949c4,API sellers,3,0,0,0
-2026-12-21,handshake,4c7730523b50456c,API sellers,28,0,0,0
+2026-12-21,handshake,4c7730523b50456c,API sellers,28,0,0,4
 2026-12-21,handshake,4c7963b30d304b6e,API sellers,52,0,0,0
 2026-12-21,handshake,4c81658742db405c,API sellers,1,0,0,0
 2026-12-21,handshake,4c901e267aaf4720,API sellers,53,0,0,0
 2026-12-21,handshake,4c93e69a2f2e43c2,API sellers,45,0,0,0
-2026-12-21,handshake,4c9a5466b8354bc9,API sellers,12,0,0,0
+2026-12-21,handshake,4c9a5466b8354bc9,API sellers,12,0,0,1
 2026-12-21,handshake,4c9eabd10a624d95,API sellers,16,0,0,0
 2026-12-21,handshake,4cbd667e21234a8b,API sellers,45,0,1,0
 2026-12-21,handshake,4cbec24d4e4541ac,API sellers,71,0,0,0
@@ -33022,7 +33022,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,4cc93ab4db19485f,API sellers,63,0,0,0
 2026-12-21,handshake,4ccf1fae45414446,API sellers,21,0,0,0
 2026-12-21,handshake,4cd3676a53294a25,API sellers,59,0,0,0
-2026-12-21,handshake,4cd5a33dc6fb40e8,API sellers,342,0,0,0
+2026-12-21,handshake,4cd5a33dc6fb40e8,API sellers,342,0,0,3
 2026-12-21,handshake,4ce6ea43403d45ac,API sellers,42,0,0,0
 2026-12-21,handshake,4ce88e71d45240ea,API sellers,8,0,0,0
 2026-12-21,handshake,4d09a4a22c8c40fc,API sellers,1,0,0,0
@@ -33046,7 +33046,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,4e1855edeec84ba0,API sellers,3,0,0,0
 2026-12-21,handshake,4e1b11b8f6c64e9e,API sellers,3,0,0,0
 2026-12-21,handshake,4e24d09310cc45e6,API sellers,36,0,0,0
-2026-12-21,handshake,4e44a1643f044a05,API sellers,3007,39,0,0
+2026-12-21,handshake,4e44a1643f044a05,API sellers,3007,39,0,2
 2026-12-21,handshake,4e68a99133874a39,API sellers,124,0,0,0
 2026-12-21,handshake,4e6d3468afad4179,API sellers,311,1,0,0
 2026-12-21,handshake,4e6e7cc5938e4f1e,API sellers,2,0,0,0
@@ -33079,7 +33079,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,4kselcbfkujzjx39,API sellers,16,0,0,0
 2026-12-21,handshake,4ng60wjkkph20cdr,API sellers,6,0,0,0
 2026-12-21,handshake,4u9484qaqf0c4mvc,API sellers,363,0,0,0
-2026-12-21,handshake,4xfvc6ae1u0feh62,API sellers,12,0,0,0
+2026-12-21,handshake,4xfvc6ae1u0feh62,API sellers,12,0,0,3
 2026-12-21,handshake,501aa9b7b51a4800,API sellers,45,0,0,0
 2026-12-21,handshake,5034f2e4b31347a1,API sellers,4,0,0,0
 2026-12-21,handshake,503f8ba1899b425d,API sellers,15,0,0,0
@@ -33198,7 +33198,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,57d13de66a5d4583,API sellers,1,0,0,0
 2026-12-21,handshake,57f1076aa72b4ef4,API sellers,7434,2,0,0
 2026-12-21,handshake,57fde9b015c348ba,API sellers,118,0,0,0
-2026-12-21,handshake,57ff47d2c706458d,API sellers,10,0,0,0
+2026-12-21,handshake,57ff47d2c706458d,API sellers,10,0,0,2
 2026-12-21,handshake,580894e58f7847d6,API sellers,7,0,0,0
 2026-12-21,handshake,5812fc85b01b436d,API sellers,1,0,0,0
 2026-12-21,handshake,581aa1862fab40d5,API sellers,18,0,0,0
@@ -33207,7 +33207,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,582b2b7e850442dc,API sellers,620,0,0,0
 2026-12-21,handshake,58311c4cfad646fb,API sellers,15,0,0,0
 2026-12-21,handshake,58326badfb1b4c9f,API sellers,7,0,0,0
-2026-12-21,handshake,58383b9025df45c9,API sellers,474,0,0,0
+2026-12-21,handshake,58383b9025df45c9,API sellers,474,0,0,3
 2026-12-21,handshake,583c468c5a3644f6,API sellers,15,0,0,0
 2026-12-21,handshake,585ddf42e6974e70,Self API access,18,0,0,0
 2026-12-21,handshake,58696e39adff445b,API sellers,3,0,0,0
@@ -33215,8 +33215,8 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,588cc700f1ea4f8d,API sellers,30,0,0,0
 2026-12-21,handshake,58a30b1ebb394f31,API sellers,16,0,0,0
 2026-12-21,handshake,58a545050aa24d87,API sellers,17,0,0,0
-2026-12-21,handshake,58a6a701df6a4c92,API sellers,2679,10,3,0
-2026-12-21,handshake,58a7337610db468b,API sellers,385,0,0,0
+2026-12-21,handshake,58a6a701df6a4c92,API sellers,2679,10,3,1
+2026-12-21,handshake,58a7337610db468b,API sellers,385,0,0,16
 2026-12-21,handshake,58afbc17cb84436d,API sellers,133,0,0,0
 2026-12-21,handshake,58d8742eb37d411e,API sellers,104,0,0,0
 2026-12-21,handshake,58d99d0dda424dd3,API sellers,1038,0,0,0
@@ -33229,7 +33229,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,593dbce594d142f3,API sellers,7,0,0,0
 2026-12-21,handshake,5941ca79fc2344b7,API sellers,25,0,0,0
 2026-12-21,handshake,59559f0523b14662,API sellers,613,0,0,0
-2026-12-21,handshake,595b138cbd8a45d5,API sellers,189,0,0,0
+2026-12-21,handshake,595b138cbd8a45d5,API sellers,189,0,0,1
 2026-12-21,handshake,59615290e2e84269,API sellers,5,0,0,0
 2026-12-21,handshake,59710ed22237440e,API sellers,26,0,0,0
 2026-12-21,handshake,598ab4142bcb48d9,API sellers,27,0,0,0
@@ -33261,7 +33261,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,5aq7joawux1ub4sk,API sellers,23,0,0,0
 2026-12-21,handshake,5b073eb4ddc54dd6,API sellers,89,0,0,0
 2026-12-21,handshake,5b1a273e13994519,API sellers,13,0,0,0
-2026-12-21,handshake,5b2979a317a048e6,API sellers,65,0,0,0
+2026-12-21,handshake,5b2979a317a048e6,API sellers,65,0,0,8
 2026-12-21,handshake,5b3a4fcad8574be8,API sellers,1131,1,0,0
 2026-12-21,handshake,5b4691a863fe48ac,API sellers,42,0,0,0
 2026-12-21,handshake,5b58ee862a6b4603,API sellers,6,0,0,0
@@ -33275,18 +33275,18 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,5bf3456da63540a5,API sellers,6,0,0,0
 2026-12-21,handshake,5bf3a8a9427f4d11,API sellers,35,0,0,0
 2026-12-21,handshake,5c0f75eff9c94bd8,API sellers,2,0,0,0
-2026-12-21,handshake,5c246a0b4cbc458b,API sellers,57,0,0,0
+2026-12-21,handshake,5c246a0b4cbc458b,API sellers,57,0,0,1
 2026-12-21,handshake,5c399cd1048d417c,API sellers,199,0,0,0
 2026-12-21,handshake,5c43d77adcc04dc1,API sellers,1248,0,0,0
 2026-12-21,handshake,5c65a3598d0a473b,API sellers,35,0,0,0
 2026-12-21,handshake,5c6c273fd29049ba,API sellers,71,0,0,0
 2026-12-21,handshake,5c6e247c6ae44912,API sellers,6,0,0,0
 2026-12-21,handshake,5c7d3d930e104411,API sellers,3,0,0,0
-2026-12-21,handshake,5c9877dfe37a41b4,API sellers,20,0,0,0
+2026-12-21,handshake,5c9877dfe37a41b4,API sellers,20,0,0,1
 2026-12-21,handshake,5c9b675a82284da5,API sellers,6,0,0,0
 2026-12-21,handshake,5ca69d5d44784619,API sellers,30,0,0,0
 2026-12-21,handshake,5cc703ac6afc43df,API sellers,193,0,0,0
-2026-12-21,handshake,5cdbb80b064745cb,API sellers,26,0,0,0
+2026-12-21,handshake,5cdbb80b064745cb,API sellers,26,0,0,3
 2026-12-21,handshake,5ce2082b69964c38,API sellers,18,0,0,0
 2026-12-21,handshake,5ce2730e4b224c50,API sellers,19,0,0,0
 2026-12-21,handshake,5cec849c2b0e4b27,API sellers,18,0,0,0
@@ -33310,7 +33310,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,5dff62926f47494c,API sellers,31,0,0,0
 2026-12-21,handshake,5e1c585bd1e344ce,API sellers,35,0,0,0
 2026-12-21,handshake,5e2d82729b3d4e7f,API sellers,24,0,0,0
-2026-12-21,handshake,5e52e31e7c424140,API sellers,26,0,0,0
+2026-12-21,handshake,5e52e31e7c424140,API sellers,26,0,0,1
 2026-12-21,handshake,5e58892cbf354bdf,API sellers,35,0,0,0
 2026-12-21,handshake,5e5b4d563b5a457a,API sellers,64,0,0,0
 2026-12-21,handshake,5e5e850eaaa5489f,API sellers,3,0,0,0
@@ -33336,7 +33336,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,5f86e72efbc54637,API sellers,72,0,0,0
 2026-12-21,handshake,5f894f1892354219,API sellers,53,0,0,0
 2026-12-21,handshake,5f911fc52d4243a4,API sellers,1,0,0,0
-2026-12-21,handshake,5f95729eb32d4a67,API sellers,105,0,0,0
+2026-12-21,handshake,5f95729eb32d4a67,API sellers,105,0,0,2
 2026-12-21,handshake,5f972e03fc444e03,API sellers,37,0,0,0
 2026-12-21,handshake,5f981376e1fd46a3,API sellers,7,0,0,0
 2026-12-21,handshake,5fb5dc1bf65048d6,API sellers,2,0,0,0
@@ -33377,14 +33377,14 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,61ed70c1107346fa,API sellers,403,1,0,0
 2026-12-21,handshake,61o6ndqw2oi6dnic,API sellers,2,0,0,0
 2026-12-21,handshake,620b230dd79f410b,API sellers,10,0,0,0
-2026-12-21,handshake,620b826b8b8343aa,API sellers,12,0,0,0
+2026-12-21,handshake,620b826b8b8343aa,API sellers,12,0,0,1
 2026-12-21,handshake,6215e1050bad48ca,API sellers,10,1,0,0
 2026-12-21,handshake,62278194cb8f43c3,API sellers,43,0,0,0
 2026-12-21,handshake,622911368f11480c,Self API access,15,1,0,0
 2026-12-21,handshake,62293a4e43894a95,API sellers,3,0,0,0
 2026-12-21,handshake,622d7803889a43dc,API sellers,8,0,0,0
 2026-12-21,handshake,6230dbf409bb46a5,API sellers,33,0,0,0
-2026-12-21,handshake,6245731e96da4830,API sellers,267,0,0,0
+2026-12-21,handshake,6245731e96da4830,API sellers,267,0,0,2
 2026-12-21,handshake,625e4482c1b0496e,API sellers,36,0,0,0
 2026-12-21,handshake,6269e67058e64aac,API sellers,36,0,0,0
 2026-12-21,handshake,627f60e7e366494a,API sellers,1,0,0,0
@@ -33394,7 +33394,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,62a8e7b104d440e0,API sellers,2,0,0,0
 2026-12-21,handshake,62ad43ac06224599,API sellers,177,0,0,0
 2026-12-21,handshake,62d90f48929a4dcf,API sellers,2,0,0,0
-2026-12-21,handshake,62df480ed0704f02,API sellers,131,0,0,0
+2026-12-21,handshake,62df480ed0704f02,API sellers,131,0,0,2
 2026-12-21,handshake,6331577f73184f50,API sellers,3,0,0,0
 2026-12-21,handshake,6347ed7e5eff4d44,API sellers,5,0,0,0
 2026-12-21,handshake,63532435b6474852,API sellers,21,0,0,0
@@ -33404,7 +33404,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,63871f1b883240bb,API sellers,4,0,0,0
 2026-12-21,handshake,63efd27148834177,API sellers,56,0,0,0
 2026-12-21,handshake,63fc887d31d54867,API sellers,3,0,0,0
-2026-12-21,handshake,64125a56039f4351,API sellers,55,0,0,0
+2026-12-21,handshake,64125a56039f4351,API sellers,55,0,0,1
 2026-12-21,handshake,6427a18a5cce4a6c,API sellers,1,0,0,0
 2026-12-21,handshake,644c4d6129b34452,API sellers,15,0,0,0
 2026-12-21,handshake,645774b77a2f46a1,API sellers,1,0,0,0
@@ -33416,7 +33416,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,64ab9e4f29fa4f2c,API sellers,2,0,0,0
 2026-12-21,handshake,64ad07e3fe9e447e,API sellers,1,0,0,0
 2026-12-21,handshake,64c8d6065c574a3d,Self API access,1,0,0,0
-2026-12-21,handshake,64d44afc11fc4a35,API sellers,3,0,0,0
+2026-12-21,handshake,64d44afc11fc4a35,API sellers,3,0,0,3
 2026-12-21,handshake,64d76b94f7af4e84,API sellers,5,0,0,0
 2026-12-21,handshake,64e4a2b265ce4a44,API sellers,2,0,0,0
 2026-12-21,handshake,64e4bfc51dbf4b27,API sellers,71,0,0,0
@@ -33456,7 +33456,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,66f447ea451f4b66,API sellers,1,0,0,0
 2026-12-21,handshake,66fde806ffa248a9,API sellers,16,0,0,0
 2026-12-21,handshake,66fff877822f4d90,API sellers,1,0,0,0
-2026-12-21,handshake,67099e80d526450a,API sellers,179,0,0,0
+2026-12-21,handshake,67099e80d526450a,API sellers,179,0,0,15
 2026-12-21,handshake,67195f700f8c46d0,API sellers,4,0,0,0
 2026-12-21,handshake,671e7027e61f4af2,API sellers,1044,0,0,0
 2026-12-21,handshake,67351758d59c4c27,API sellers,132,0,0,0
@@ -33510,12 +33510,12 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,69fcad22f5364ccc,API sellers,18,0,0,0
 2026-12-21,handshake,6a060b690c964075,API sellers,1418,0,0,0
 2026-12-21,handshake,6a09423583284b53,API sellers,1,0,0,0
-2026-12-21,handshake,6a172a78cbb04bcf,API sellers,94,0,0,0
+2026-12-21,handshake,6a172a78cbb04bcf,API sellers,94,0,0,1
 2026-12-21,handshake,6a21e2b5a6bc4eb6,API sellers,1,0,0,0
 2026-12-21,handshake,6a4440cb9a39407e,API sellers,18,0,0,0
 2026-12-21,handshake,6a444f77f3ca4c24,API sellers,7,0,0,0
 2026-12-21,handshake,6a5b032223f04e61,API sellers,23,0,0,0
-2026-12-21,handshake,6a641a587da54fe9,API sellers,2,0,0,0
+2026-12-21,handshake,6a641a587da54fe9,API sellers,2,0,0,1
 2026-12-21,handshake,6a69067688c24a44,API sellers,16,0,0,0
 2026-12-21,handshake,6a725fbd7a514af4,API sellers,144,0,0,0
 2026-12-21,handshake,6a8bc8e583e74c66,API sellers,17,0,0,0
@@ -33577,7 +33577,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,6de439ad895343ee,API sellers,1,0,0,0
 2026-12-21,handshake,6e15621728f74cd0,API sellers,36,0,0,0
 2026-12-21,handshake,6e21943f553048d7,API sellers,5,0,0,0
-2026-12-21,handshake,6e2c4dd96ce94251,API sellers,26,0,0,0
+2026-12-21,handshake,6e2c4dd96ce94251,API sellers,26,0,0,1
 2026-12-21,handshake,6e4094d450cc419c,API sellers,7,0,0,0
 2026-12-21,handshake,6e41370ad2904b56,API sellers,1661,17,0,0
 2026-12-21,handshake,6e43b3a60a1f4930,API sellers,2,0,0,0
@@ -33595,7 +33595,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,6f2cc08a40de4559,API sellers,3,0,0,0
 2026-12-21,handshake,6f3535891ae14d2d,API sellers,262,0,0,0
 2026-12-21,handshake,6f4f19b0c0c24459,API sellers,46,0,0,0
-2026-12-21,handshake,6f6ac62d56304bf7,API sellers,10507,14,0,0
+2026-12-21,handshake,6f6ac62d56304bf7,API sellers,10507,14,0,23
 2026-12-21,handshake,6f8aa6076a524c73,API sellers,12,0,0,0
 2026-12-21,handshake,6f94cd9ed44241be,API sellers,5,0,0,0
 2026-12-21,handshake,6f9ac99c63324910,API sellers,1,0,0,0
@@ -33627,7 +33627,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,7176e908df7a47b4,API sellers,963,0,0,0
 2026-12-21,handshake,71a0f059e97a4f66,API sellers,22,0,0,0
 2026-12-21,handshake,71a36a143182435b,API sellers,3,0,0,0
-2026-12-21,handshake,71a74d01c1884f90,API sellers,14,0,0,0
+2026-12-21,handshake,71a74d01c1884f90,API sellers,14,0,0,4
 2026-12-21,handshake,71accdb0b70f4974,Self API access,11,0,0,0
 2026-12-21,handshake,71de1378c2bf4dbc,Self API access,1,0,0,0
 2026-12-21,handshake,71eb66a3c5a54fa6,API sellers,645,0,0,0
@@ -33638,7 +33638,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,7232e30385264e6e,API sellers,460,0,0,0
 2026-12-21,handshake,723c33cb788f445d,API sellers,12,0,0,0
 2026-12-21,handshake,726d2fced52e443a,API sellers,28,0,0,0
-2026-12-21,handshake,728192d5314d4d1d,API sellers,2310,2,3,0
+2026-12-21,handshake,728192d5314d4d1d,API sellers,2310,2,3,24
 2026-12-21,handshake,72997e5e1e3848ae,API sellers,187,0,0,0
 2026-12-21,handshake,72b098bf2a8b4377,API sellers,268,0,0,0
 2026-12-21,handshake,72d20195f26b4a05,API sellers,693,0,0,0
@@ -33649,7 +33649,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,734706bc72254ad8,API sellers,1,0,0,0
 2026-12-21,handshake,73564635824c4c75,API sellers,3,0,0,0
 2026-12-21,handshake,735e4479ce5a4153,API sellers,1,0,0,0
-2026-12-21,handshake,73604ca5b0ff455e,API sellers,503,1,0,0
+2026-12-21,handshake,73604ca5b0ff455e,API sellers,503,1,0,9
 2026-12-21,handshake,7384a6b0f8d24df7,Self API access,247,0,0,0
 2026-12-21,handshake,738511fd15d54412,API sellers,2,0,0,0
 2026-12-21,handshake,73a04c4caea74f98,API sellers,2,0,0,0
@@ -33664,7 +33664,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,73f0cfa66ebe4019,API sellers,5,0,0,0
 2026-12-21,handshake,740b5649c0284c12,API sellers,37,0,0,0
 2026-12-21,handshake,74112511eda9463e,API sellers,2,0,0,0
-2026-12-21,handshake,7429256a5f904cc1,API sellers,1093,0,0,0
+2026-12-21,handshake,7429256a5f904cc1,API sellers,1093,0,0,1
 2026-12-21,handshake,743167315f5a46e5,API sellers,53,0,0,0
 2026-12-21,handshake,744288b1b3704513,API sellers,4,0,0,0
 2026-12-21,handshake,7448c2e859b54cfc,API sellers,14,0,0,0
@@ -33691,7 +33691,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,75fa1bd18ebb431b,API sellers,120,0,1,0
 2026-12-21,handshake,76043b2d260e4347,API sellers,6,0,0,0
 2026-12-21,handshake,760fca562b064f75,API sellers,60,0,0,0
-2026-12-21,handshake,7629effe345845dd,API sellers,8,0,0,0
+2026-12-21,handshake,7629effe345845dd,API sellers,8,0,0,2
 2026-12-21,handshake,763b9345aafc4ab7,API sellers,2,0,0,0
 2026-12-21,handshake,76675e1a796244b5,API sellers,18,0,0,0
 2026-12-21,handshake,7693b992ca8048c9,API sellers,5,0,0,0
@@ -33758,7 +33758,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,79df250136604093,API sellers,102,0,0,0
 2026-12-21,handshake,79f0039b8b534019,API sellers,6,0,0,0
 2026-12-21,handshake,79f25a28d06740a3,Self API access,3990,69,0,0
-2026-12-21,handshake,79fc4bf03df540e5,API sellers,46,0,0,0
+2026-12-21,handshake,79fc4bf03df540e5,API sellers,46,0,0,21
 2026-12-21,handshake,7a2de5f77f794b90,API sellers,1,0,0,0
 2026-12-21,handshake,7a3f5d16ea234126,API sellers,1,0,0,0
 2026-12-21,handshake,7a66c45342cd41ac,API sellers,12,0,0,0
@@ -33779,7 +33779,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,7b0141c8884e4dfc,API sellers,64,0,0,0
 2026-12-21,handshake,7b0fd989be1342c4,API sellers,3,0,0,0
 2026-12-21,handshake,7b43595431784bf1,API sellers,14,0,0,0
-2026-12-21,handshake,7b4c07ed01754e8b,API sellers,58,2,0,0
+2026-12-21,handshake,7b4c07ed01754e8b,API sellers,58,2,0,2
 2026-12-21,handshake,7b5e14d288e04286,API sellers,8,0,0,0
 2026-12-21,handshake,7b618dd826334aa8,API sellers,4,0,0,0
 2026-12-21,handshake,7b7b4f32c51143bd,API sellers,19,0,0,0
@@ -33807,7 +33807,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,7ca571e997dc4f99,API sellers,598,0,0,0
 2026-12-21,handshake,7ca8f9889b804b93,API sellers,22,0,0,0
 2026-12-21,handshake,7cbfbe67da5c4e73,API sellers,4,0,0,0
-2026-12-21,handshake,7cc04ddb4a8647c1,API sellers,123,0,0,0
+2026-12-21,handshake,7cc04ddb4a8647c1,API sellers,123,0,0,19
 2026-12-21,handshake,7ccae7d698b645b5,API sellers,3,0,0,0
 2026-12-21,handshake,7cda6bf1af294b58,API sellers,22,0,0,0
 2026-12-21,handshake,7ce0692209694f4d,API sellers,79,0,0,0
@@ -33820,7 +33820,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,7d1f55c3e3164298,API sellers,711,0,0,0
 2026-12-21,handshake,7d21e7b687424299,API sellers,32,0,0,0
 2026-12-21,handshake,7d2aee49a3f84ba7,API sellers,2,0,0,0
-2026-12-21,handshake,7d3609bbdf8941cb,API sellers,32,0,0,0
+2026-12-21,handshake,7d3609bbdf8941cb,API sellers,32,0,0,1
 2026-12-21,handshake,7d409f6651784a45,API sellers,2,0,0,0
 2026-12-21,handshake,7d4fe505027c48d3,API sellers,30,0,0,0
 2026-12-21,handshake,7d5c65fc3d9e45e8,API sellers,6,0,0,0
@@ -33854,7 +33854,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,7f1c24451c824151,API sellers,1,0,0,0
 2026-12-21,handshake,7f536eaea2eb4af6,API sellers,274,0,0,0
 2026-12-21,handshake,7f665ac30c1f453a,API sellers,30,0,0,0
-2026-12-21,handshake,7f682b5deb7f4d9e,API sellers,4,1,0,0
+2026-12-21,handshake,7f682b5deb7f4d9e,API sellers,4,1,0,1
 2026-12-21,handshake,7f6ad444505b44cd,API sellers,7,0,3,0
 2026-12-21,handshake,7f6db5029b064184,API sellers,1,0,0,0
 2026-12-21,handshake,7f929e0b192e4731,API sellers,7,0,0,0
@@ -33883,7 +33883,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,814f40a174844886,API sellers,20,0,0,0
 2026-12-21,handshake,81540572e8ed4763,API sellers,1,0,0,0
 2026-12-21,handshake,815de34c123a438a,API sellers,1,0,0,0
-2026-12-21,handshake,8174e0231284493b,API sellers,4687,209,60,0
+2026-12-21,handshake,8174e0231284493b,API sellers,4687,209,60,139
 2026-12-21,handshake,817d4ea2767f4487,API sellers,1,0,0,0
 2026-12-21,handshake,8183b44e07f24c0c,Self API access,60,0,0,0
 2026-12-21,handshake,818aa0b8cb474a07,API sellers,10,0,0,0
@@ -33905,13 +33905,13 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,82b83300ab584056,API sellers,1,0,0,0
 2026-12-21,handshake,82be53aa8ab7461a,API sellers,5,0,0,0
 2026-12-21,handshake,82d089b50713463d,API sellers,136,0,0,0
-2026-12-21,handshake,82d768ecadf945e5,API sellers,19,0,0,0
+2026-12-21,handshake,82d768ecadf945e5,API sellers,19,0,0,1
 2026-12-21,handshake,83043ac819e14473,API sellers,23,0,0,0
 2026-12-21,handshake,8314a2a300cf4381,API sellers,4,0,0,0
 2026-12-21,handshake,83167436f158452b,API sellers,8,0,0,0
 2026-12-21,handshake,831f8f2eb22d4c7f,API sellers,4,0,0,0
 2026-12-21,handshake,83595dda80e847f4,API sellers,3,0,0,0
-2026-12-21,handshake,837c0e130622445d,API sellers,102,0,0,0
+2026-12-21,handshake,837c0e130622445d,API sellers,102,0,0,2
 2026-12-21,handshake,83b70231fcf145df,API sellers,20,0,0,0
 2026-12-21,handshake,83bce99d9c564f66,Self API access,1,0,0,0
 2026-12-21,handshake,83e4efbc9b3a4a01,API sellers,18,0,0,0
@@ -33936,7 +33936,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,8520bca28da64795,API sellers,66,0,0,0
 2026-12-21,handshake,85408dc01d234817,API sellers,5,0,0,0
 2026-12-21,handshake,8547d3d301fb4d8d,API sellers,33,0,0,0
-2026-12-21,handshake,8552fce6cd8e4f9e,API sellers,1880,367,205,0
+2026-12-21,handshake,8552fce6cd8e4f9e,API sellers,1880,367,205,103
 2026-12-21,handshake,8554d77ddd954954,API sellers,18,0,0,0
 2026-12-21,handshake,855d4b12a79d4bc1,API sellers,63,0,0,0
 2026-12-21,handshake,855dfa9b4bb64962,API sellers,1,0,0,0
@@ -33947,7 +33947,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,85ce243bb96f49e9,Self API access,34,0,0,0
 2026-12-21,handshake,85da4641f72947bf,API sellers,14,0,0,0
 2026-12-21,handshake,85f00cba5f6a4e5a,API sellers,20,0,0,0
-2026-12-21,handshake,85f01bcd8cd04643,API sellers,1,0,0,0
+2026-12-21,handshake,85f01bcd8cd04643,API sellers,1,0,0,1
 2026-12-21,handshake,85f760a679df468a,API sellers,8,0,0,0
 2026-12-21,handshake,861d7c18d6144721,API sellers,26,0,0,0
 2026-12-21,handshake,8622d1dc6f6a4074,API sellers,8,0,0,0
@@ -33968,9 +33968,9 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,872f4ef0777746c3,API sellers,2,0,0,0
 2026-12-21,handshake,87357c1097c742c5,API sellers,16,0,0,0
 2026-12-21,handshake,874dc94b7f5b4613,API sellers,35,0,0,0
-2026-12-21,handshake,875fa36ee9e144ce,Self API access,1271,92,0,0
+2026-12-21,handshake,875fa36ee9e144ce,Self API access,1271,92,0,9
 2026-12-21,handshake,8779c10bd10a44ba,API sellers,3,0,0,0
-2026-12-21,handshake,8788df96af144cd7,API sellers,9,0,0,0
+2026-12-21,handshake,8788df96af144cd7,API sellers,9,0,0,1
 2026-12-21,handshake,8797c7273d984303,API sellers,1,0,0,0
 2026-12-21,handshake,87d7b637864245bf,API sellers,6,0,0,0
 2026-12-21,handshake,87d86ffc074b4c98,Self API access,1047,19,0,0
@@ -34161,7 +34161,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,93a681c3cace461c,API sellers,2121,0,0,0
 2026-12-21,handshake,93a6d75f818341a8,API sellers,14,0,0,0
 2026-12-21,handshake,93b4ff3d8c77434c,API sellers,7,0,0,0
-2026-12-21,handshake,93e53614cd344d65,API sellers,5,0,0,0
+2026-12-21,handshake,93e53614cd344d65,API sellers,5,0,0,3
 2026-12-21,handshake,94090608b5f942ce,API sellers,7,0,0,0
 2026-12-21,handshake,9412f0fff01f4492,API sellers,19,0,0,0
 2026-12-21,handshake,9418422534a34f78,API sellers,18,0,0,0
@@ -34272,9 +34272,9 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,9a58c41a683f4d16,API sellers,27,0,0,0
 2026-12-21,handshake,9a5f8607773047b6,API sellers,16,0,0,0
 2026-12-21,handshake,9a649c723b354df5,API sellers,34,0,0,0
-2026-12-21,handshake,9a6bdc10a7c84cf5,API sellers,23,0,0,0
+2026-12-21,handshake,9a6bdc10a7c84cf5,API sellers,23,0,0,1
 2026-12-21,handshake,9a776d5970c04bb3,API sellers,10,0,0,0
-2026-12-21,handshake,9a7e521911bb4aee,API sellers,1952,2,0,0
+2026-12-21,handshake,9a7e521911bb4aee,API sellers,1952,2,0,4
 2026-12-21,handshake,9a8d5eb1af5549a7,API sellers,1,0,0,0
 2026-12-21,handshake,9a95831c85f24119,API sellers,3,0,0,0
 2026-12-21,handshake,9a9f0d6ff72a41b9,API sellers,132,0,0,0
@@ -34287,7 +34287,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,9af80406a0274489,API sellers,287,0,0,0
 2026-12-21,handshake,9af876de31d14f46,API sellers,6,0,0,0
 2026-12-21,handshake,9b178d7f77a44507,API sellers,5,0,0,0
-2026-12-21,handshake,9b2a126de27347df,API sellers,173,0,0,0
+2026-12-21,handshake,9b2a126de27347df,API sellers,173,0,0,1
 2026-12-21,handshake,9b2c7e5a81194364,API sellers,2,0,0,0
 2026-12-21,handshake,9b458fdf638b49ea,API sellers,2,0,0,0
 2026-12-21,handshake,9b54e15733dc4462,API sellers,20,0,0,0
@@ -34302,7 +34302,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,9c22353441a24721,API sellers,39,0,0,0
 2026-12-21,handshake,9c2beb30ff934f7c,API sellers,10,0,0,0
 2026-12-21,handshake,9c5f3e391deb4631,API sellers,83,0,0,0
-2026-12-21,handshake,9c5fa1e14ab542c1,API sellers,267,0,0,0
+2026-12-21,handshake,9c5fa1e14ab542c1,API sellers,267,0,0,2
 2026-12-21,handshake,9c63383855184f29,API sellers,1,0,0,0
 2026-12-21,handshake,9c723cdd056f4301,API sellers,348,0,0,0
 2026-12-21,handshake,9c79345f23a743c3,API sellers,1,0,0,0
@@ -34311,12 +34311,12 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,9c8ccfd4f2d84b5c,API sellers,326,0,0,0
 2026-12-21,handshake,9c945bc0f43f46a1,API sellers,204,0,0,0
 2026-12-21,handshake,9cbcfb375f404915,API sellers,8,0,0,0
-2026-12-21,handshake,9cbef6001c8240b4,Self API access,117,1,3,0
+2026-12-21,handshake,9cbef6001c8240b4,Self API access,117,1,3,1
 2026-12-21,handshake,9cc8b1e6baaf4c79,API sellers,11,0,0,0
 2026-12-21,handshake,9cca9c8b6b404aee,API sellers,2,0,0,0
 2026-12-21,handshake,9ce9e35545bb452c,API sellers,2,0,0,0
 2026-12-21,handshake,9cffdd80524f4bd6,API sellers,32,0,0,0
-2026-12-21,handshake,9d02408a1484453e,API sellers,25,0,0,0
+2026-12-21,handshake,9d02408a1484453e,API sellers,25,0,0,2
 2026-12-21,handshake,9d0ee469afeb40c8,API sellers,933,0,0,0
 2026-12-21,handshake,9d1376515dec4160,API sellers,2,0,0,0
 2026-12-21,handshake,9d227d3b709f4cd1,API sellers,5,0,0,0
@@ -34435,7 +34435,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,a49a9402538e480d,API sellers,10,0,0,0
 2026-12-21,handshake,a49cda193fe843e5,API sellers,45,0,0,0
 2026-12-21,handshake,a4a20d2c158944aa,API sellers,2,0,0,0
-2026-12-21,handshake,a4d4faf467334ed3,API sellers,59,0,0,0
+2026-12-21,handshake,a4d4faf467334ed3,API sellers,59,0,0,5
 2026-12-21,handshake,a4f69c90e8f1492a,API sellers,1,0,0,0
 2026-12-21,handshake,a4f9651799b54a18,API sellers,2,0,0,0
 2026-12-21,handshake,a50836f8dec0477d,API sellers,4,0,0,0
@@ -34443,7 +34443,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,a5249affb5c248b7,API sellers,96,0,0,0
 2026-12-21,handshake,a5250b6b31b446b0,API sellers,10,0,0,0
 2026-12-21,handshake,a535d2d3a68249f3,API sellers,1,0,0,0
-2026-12-21,handshake,a537092ad2104f05,API sellers,131,0,0,0
+2026-12-21,handshake,a537092ad2104f05,API sellers,131,0,0,1
 2026-12-21,handshake,a53723c029214752,API sellers,106,0,0,0
 2026-12-21,handshake,a551bc912aba48fa,API sellers,26,0,0,0
 2026-12-21,handshake,a560de05d9024287,API sellers,19,0,0,0
@@ -34471,7 +34471,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,a69c018829124aa0,API sellers,54,0,0,0
 2026-12-21,handshake,a6cfae591d164c91,API sellers,2,0,0,0
 2026-12-21,handshake,a6e6934a0f1b4bd1,API sellers,3,0,0,0
-2026-12-21,handshake,a6f222bbe8a4425b,API sellers,6,0,0,0
+2026-12-21,handshake,a6f222bbe8a4425b,API sellers,6,0,0,6
 2026-12-21,handshake,a702e66440f6449c,API sellers,1,0,0,0
 2026-12-21,handshake,a7090d778a094f07,API sellers,3,0,0,0
 2026-12-21,handshake,a729a2147b264984,API sellers,7,0,0,0
@@ -34565,7 +34565,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,ab85f6c1d39c406d,API sellers,3,0,0,0
 2026-12-21,handshake,ab88bc6154e34a6f,API sellers,1233,0,0,0
 2026-12-21,handshake,ab9870551d3e45db,Self API access,301,1,0,0
-2026-12-21,handshake,aba4a2ce06e4403f,API sellers,321,0,0,0
+2026-12-21,handshake,aba4a2ce06e4403f,API sellers,321,0,0,2
 2026-12-21,handshake,abab3bbb4a68467e,API sellers,2,0,0,0
 2026-12-21,handshake,abf5522c0c574c0d,API sellers,34,0,0,0
 2026-12-21,handshake,abfb923bf694402a,API sellers,21,0,0,0
@@ -34624,7 +34624,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,aezlu1sgajn1nf73,API sellers,1,0,0,0
 2026-12-21,handshake,af066c3f60cb4be2,API sellers,188,0,0,0
 2026-12-21,handshake,af092fb8d9cf4629,API sellers,19,0,0,0
-2026-12-21,handshake,af2bf60696ed4c1f,API sellers,60,0,0,0
+2026-12-21,handshake,af2bf60696ed4c1f,API sellers,60,0,0,4
 2026-12-21,handshake,af373f06a3b5492c,API sellers,30,0,1,0
 2026-12-21,handshake,af3760c62c644c64,API sellers,4,0,0,0
 2026-12-21,handshake,af3cb7a61f9d4b53,API sellers,1,0,0,0
@@ -34651,7 +34651,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,b07d7267801d455d,API sellers,54,0,0,0
 2026-12-21,handshake,b07dfa63ccba4971,API sellers,57,0,0,0
 2026-12-21,handshake,b07fd4b4dab844c6,API sellers,5,0,5,0
-2026-12-21,handshake,b08766dee56843d9,API sellers,2,0,0,0
+2026-12-21,handshake,b08766dee56843d9,API sellers,2,0,0,1
 2026-12-21,handshake,b094c20138c841fe,API sellers,3,0,0,0
 2026-12-21,handshake,b0d43a372ce84d7a,API sellers,6,0,0,0
 2026-12-21,handshake,b0eceddae9254011,API sellers,11,0,0,0
@@ -34684,7 +34684,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,b347267227814916,API sellers,8,0,0,0
 2026-12-21,handshake,b34b1eded16a4df1,API sellers,2,0,0,0
 2026-12-21,handshake,b36ca4cf26c348d9,API sellers,554,0,0,0
-2026-12-21,handshake,b37d5c21e1944440,API sellers,12,0,0,0
+2026-12-21,handshake,b37d5c21e1944440,API sellers,12,0,0,9
 2026-12-21,handshake,b385c8d758514a60,API sellers,10,0,0,0
 2026-12-21,handshake,b3934fa8b4dd4fdf,API sellers,42,0,0,0
 2026-12-21,handshake,b39bcd0838454b84,API sellers,154,1,0,0
@@ -34693,7 +34693,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,b3bb1dbab2514641,API sellers,25,0,0,0
 2026-12-21,handshake,b3ca6c118aa844dd,API sellers,8,0,0,0
 2026-12-21,handshake,b3e3da62eac34ae2,API sellers,9,0,0,0
-2026-12-21,handshake,b3f3b615d1204c43,API sellers,6509,32,1,0
+2026-12-21,handshake,b3f3b615d1204c43,API sellers,6509,32,1,108
 2026-12-21,handshake,b3f4366a32044c9d,API sellers,8,0,0,0
 2026-12-21,handshake,b3fc325688ef4adf,API sellers,376,0,0,0
 2026-12-21,handshake,b418d65e2f5f4667,API sellers,4,0,0,0
@@ -34714,7 +34714,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,b4f98de4184f4dfb,API sellers,175,0,0,0
 2026-12-21,handshake,b4p33ghau8p0cc26,API sellers,46,0,0,0
 2026-12-21,handshake,b51b3b727ef94a8c,API sellers,8,0,0,0
-2026-12-21,handshake,b5204eec920d457d,API sellers,87,0,0,0
+2026-12-21,handshake,b5204eec920d457d,API sellers,87,0,0,2
 2026-12-21,handshake,b526ca42ccb64fdf,API sellers,150,0,0,0
 2026-12-21,handshake,b538f9eaf0c44e89,API sellers,2,0,0,0
 2026-12-21,handshake,b5614bb81f3b4e70,API sellers,40,0,0,0
@@ -34725,7 +34725,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,b5cf9fe48fe74e44,API sellers,43,0,0,0
 2026-12-21,handshake,b5e25b87c0ff4eec,API sellers,4,0,0,0
 2026-12-21,handshake,b64c2992470e40c0,API sellers,32,0,0,0
-2026-12-21,handshake,b6587e4d43954936,API sellers,436,3,0,0
+2026-12-21,handshake,b6587e4d43954936,API sellers,436,3,0,1
 2026-12-21,handshake,b673643d336c465b,API sellers,4,0,0,0
 2026-12-21,handshake,b673d0076fa74b5d,API sellers,2,0,0,0
 2026-12-21,handshake,b676048a22024ea9,API sellers,16,0,0,0
@@ -34736,7 +34736,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,b69ewai17ajt8clp,API sellers,72,0,0,0
 2026-12-21,handshake,b6ac8664ae4d4b2a,API sellers,1,0,0,0
 2026-12-21,handshake,b6d9dfa4927d44a5,API sellers,21,0,0,0
-2026-12-21,handshake,b710b310ca294958,API sellers,1,0,0,0
+2026-12-21,handshake,b710b310ca294958,API sellers,1,0,0,1
 2026-12-21,handshake,b72dc0b70cb24b2f,API sellers,19,0,0,0
 2026-12-21,handshake,b75020fa7e944d0a,API sellers,167,0,0,0
 2026-12-21,handshake,b76998e590f24ad5,API sellers,3,0,0,0
@@ -34782,11 +34782,11 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,b9e6fb6e40ba415a,API sellers,14,0,0,0
 2026-12-21,handshake,ba0009b5bfd14dbd,API sellers,933,0,0,0
 2026-12-21,handshake,ba19a9dec060455f,API sellers,144,0,0,0
-2026-12-21,handshake,ba29881a0f914435,API sellers,21,0,0,0
+2026-12-21,handshake,ba29881a0f914435,API sellers,21,0,0,18
 2026-12-21,handshake,ba2c2e4b501f4d4e,API sellers,12,0,0,0
 2026-12-21,handshake,ba3049da1b1a441a,API sellers,26,0,0,0
 2026-12-21,handshake,ba39dcb308034ba0,API sellers,9,0,0,0
-2026-12-21,handshake,ba4fa393156142e1,API sellers,99,11,6,0
+2026-12-21,handshake,ba4fa393156142e1,API sellers,99,11,6,9
 2026-12-21,handshake,ba5d145c9e4c4e75,API sellers,1,0,0,0
 2026-12-21,handshake,ba5f4c2dc09d4b84,API sellers,10,0,0,0
 2026-12-21,handshake,ba68a32574274706,API sellers,119,0,0,0
@@ -34797,10 +34797,10 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,ba9f3bab34d24062,API sellers,23,0,0,0
 2026-12-21,handshake,baa8540911344e27,API sellers,48,0,0,0
 2026-12-21,handshake,bab4bb49012547ed,API sellers,10,0,0,0
-2026-12-21,handshake,bacc900baf424133,API sellers,3,0,0,0
+2026-12-21,handshake,bacc900baf424133,API sellers,3,0,0,1
 2026-12-21,handshake,bacec6c2a5794315,API sellers,24,0,0,0
 2026-12-21,handshake,baddcf6cf6b64d01,API sellers,22,0,0,0
-2026-12-21,handshake,baf6a5644c244a7d,API sellers,94,0,2,0
+2026-12-21,handshake,baf6a5644c244a7d,API sellers,94,0,2,1
 2026-12-21,handshake,bafa4155362444d4,API sellers,2,0,0,0
 2026-12-21,handshake,bam8txuo3w6bhus6,API sellers,9,0,0,0
 2026-12-21,handshake,bb0f7fd3df8c4341,API sellers,13,0,0,0
@@ -34944,7 +34944,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,c37888dad0554ef4,API sellers,2,0,0,0
 2026-12-21,handshake,c3a786f864584b52,API sellers,2,0,0,0
 2026-12-21,handshake,c3ac708e5c334e2f,API sellers,926,0,0,0
-2026-12-21,handshake,c3edcf5d6b13463f,API sellers,132,0,0,0
+2026-12-21,handshake,c3edcf5d6b13463f,API sellers,132,0,0,11
 2026-12-21,handshake,c3f214e6306c4ec3,API sellers,4,0,0,0
 2026-12-21,handshake,c402eb186e594644,API sellers,15,0,0,0
 2026-12-21,handshake,c404344c755d4f83,API sellers,15,0,0,0
@@ -35015,11 +35015,11 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,c7398c5f22384c22,API sellers,111,0,0,0
 2026-12-21,handshake,c75458aaa6fa4639,API sellers,94,0,0,0
 2026-12-21,handshake,c7576bfa139d4c11,API sellers,28,0,0,0
-2026-12-21,handshake,c7696e62d20142c1,API sellers,103,0,0,0
+2026-12-21,handshake,c7696e62d20142c1,API sellers,103,0,0,2
 2026-12-21,handshake,c76c5bdef73b4b19,API sellers,108,0,0,0
 2026-12-21,handshake,c77wbil85u7oucu1,API sellers,40,0,0,0
 2026-12-21,handshake,c784e472ca9b4c45,API sellers,88,0,0,0
-2026-12-21,handshake,c7b02ea5122b415e,API sellers,107,0,0,0
+2026-12-21,handshake,c7b02ea5122b415e,API sellers,107,0,0,3
 2026-12-21,handshake,c7d48e29844a4332,API sellers,3006,1,0,0
 2026-12-21,handshake,c8165aff2bcc42b6,API sellers,323,0,0,0
 2026-12-21,handshake,c83e4b1a92874291,API sellers,29,0,0,0
@@ -35046,7 +35046,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,c98f38e8d1ba4e0f,API sellers,35,0,0,0
 2026-12-21,handshake,c99dd1a6d1764a2d,API sellers,118,0,0,0
 2026-12-21,handshake,c9a3f370f1bf4b67,API sellers,6,0,0,0
-2026-12-21,handshake,c9b18c1cead949ae,API sellers,3,0,0,0
+2026-12-21,handshake,c9b18c1cead949ae,API sellers,3,0,0,3
 2026-12-21,handshake,c9d68100eef54ebf,API sellers,43,0,0,0
 2026-12-21,handshake,c9e5d08f4cfd46ac,API sellers,34,0,0,0
 2026-12-21,handshake,c9e7391438aa4d18,API sellers,1407,0,0,0
@@ -35064,7 +35064,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,ca9a7e403e8f4e4a,API sellers,4,0,0,0
 2026-12-21,handshake,caae77964a0f4d62,API sellers,31,0,0,0
 2026-12-21,handshake,cabc3e8edef44b5b,API sellers,4,0,0,0
-2026-12-21,handshake,cabdcc87af5249a4,Self API access,3472,0,0,0
+2026-12-21,handshake,cabdcc87af5249a4,Self API access,3472,0,0,82
 2026-12-21,handshake,cad9f16f4a5841ac,API sellers,1,0,0,0
 2026-12-21,handshake,cam7ncpqyletofu5,API sellers,7,0,0,0
 2026-12-21,handshake,cb03cd31c9484112,API sellers,87,0,0,0
@@ -35152,7 +35152,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,cf19a711abeb4e56,API sellers,18,0,0,0
 2026-12-21,handshake,cf2f6136250c4337,API sellers,2,0,0,0
 2026-12-21,handshake,cf38067894f447b1,API sellers,6,0,0,0
-2026-12-21,handshake,cf407e7b4b2a4a10,API sellers,118,0,0,0
+2026-12-21,handshake,cf407e7b4b2a4a10,API sellers,118,0,0,5
 2026-12-21,handshake,cf4501a6ec694e87,API sellers,21,0,0,0
 2026-12-21,handshake,cf477933a1414da6,API sellers,88,0,0,0
 2026-12-21,handshake,cf4abd8ae6864458,API sellers,54,0,0,0
@@ -35204,7 +35204,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,d1afb2fde0094804,API sellers,7,0,0,0
 2026-12-21,handshake,d1bcd40e6a6d453a,API sellers,23,0,0,0
 2026-12-21,handshake,d1bd517c21934ad8,API sellers,435,0,0,0
-2026-12-21,handshake,d1ce58153b2941eb,API sellers,14,0,0,0
+2026-12-21,handshake,d1ce58153b2941eb,API sellers,14,0,0,13
 2026-12-21,handshake,d1db9ca8bbdc43f8,API sellers,13,0,0,0
 2026-12-21,handshake,d1f153f36acf480f,API sellers,19,1,0,0
 2026-12-21,handshake,d1f495cd67e64396,API sellers,22,0,0,0
@@ -35291,12 +35291,12 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,d67d9b2e6a524e69,API sellers,3,0,0,0
 2026-12-21,handshake,d6862fecb08e4c97,API sellers,67,0,0,0
 2026-12-21,handshake,d691bf5d4068433e,API sellers,36,0,0,0
-2026-12-21,handshake,d6961e37d1494bfe,API sellers,1,0,0,0
+2026-12-21,handshake,d6961e37d1494bfe,API sellers,1,0,0,1
 2026-12-21,handshake,d6af632847d04029,API sellers,512,0,0,0
-2026-12-21,handshake,d6b0069cea8e4724,API sellers,17849,1,0,0
+2026-12-21,handshake,d6b0069cea8e4724,API sellers,17849,1,0,1
 2026-12-21,handshake,d6c52cfb8adc4096,API sellers,2,0,0,0
 2026-12-21,handshake,d72545d5f6284fa1,API sellers,166,0,0,0
-2026-12-21,handshake,d72cc05e5d1c421f,API sellers,221,1,0,0
+2026-12-21,handshake,d72cc05e5d1c421f,API sellers,221,1,0,9
 2026-12-21,handshake,d736bcec7d734c41,API sellers,67,0,0,0
 2026-12-21,handshake,d7438284f1414046,API sellers,5,0,0,0
 2026-12-21,handshake,d74f40b314ae40dc,API sellers,54,0,0,0
@@ -35414,8 +35414,8 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,de8a2f3c445c4bb2,API sellers,3,0,0,0
 2026-12-21,handshake,de8cbc0b37b746a1,API sellers,19,0,0,0
 2026-12-21,handshake,deaf4c42cf934804,API sellers,2,0,0,0
-2026-12-21,handshake,dec306da8ace4a90,API sellers,260,0,0,0
-2026-12-21,handshake,dec5e307f4854f5c,API sellers,69,0,0,0
+2026-12-21,handshake,dec306da8ace4a90,API sellers,260,0,0,1
+2026-12-21,handshake,dec5e307f4854f5c,API sellers,69,0,0,2
 2026-12-21,handshake,dedc00ecd8114c6b,API sellers,16,0,0,0
 2026-12-21,handshake,dede4adc19ef41c6,API sellers,16,0,0,0
 2026-12-21,handshake,dee39251330f41c9,API sellers,1,0,0,0
@@ -35447,7 +35447,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,e0301cacea8f4d61,API sellers,15,0,0,0
 2026-12-21,handshake,e04ac1c1771a4d2b,API sellers,1,0,0,0
 2026-12-21,handshake,e0632e4c79324951,API sellers,19,0,0,0
-2026-12-21,handshake,e07a9ea18b5b4bef,Self API access,388,4,0,0
+2026-12-21,handshake,e07a9ea18b5b4bef,Self API access,388,4,0,2
 2026-12-21,handshake,e080426aa7a64e17,API sellers,34,0,0,0
 2026-12-21,handshake,e0826c4c2ed346c1,API sellers,3,0,0,0
 2026-12-21,handshake,e083dd220cd641b1,API sellers,14,0,0,0
@@ -35468,7 +35468,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,e1f5a6de82b14472,API sellers,10,0,0,0
 2026-12-21,handshake,e1fa9b76ea4e4f70,API sellers,26,0,0,0
 2026-12-21,handshake,e2187a96efbb4414,API sellers,3,0,0,0
-2026-12-21,handshake,e228c6ae736840bd,API sellers,26,0,0,0
+2026-12-21,handshake,e228c6ae736840bd,API sellers,26,0,0,1
 2026-12-21,handshake,e23e062e56f048a4,API sellers,1,0,0,0
 2026-12-21,handshake,e248b70efe8f4cd5,Self API access,772,0,0,0
 2026-12-21,handshake,e2708ff9ff554146,API sellers,281,0,0,0
@@ -35554,7 +35554,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,e74b7a94af544c65,Self API access,14,0,0,0
 2026-12-21,handshake,e74d81fa39a34cbc,API sellers,19,0,0,0
 2026-12-21,handshake,e750e30827f84705,API sellers,6,0,0,0
-2026-12-21,handshake,e75640388c8d4515,API sellers,222,0,0,0
+2026-12-21,handshake,e75640388c8d4515,API sellers,222,0,0,6
 2026-12-21,handshake,e774da339dc741df,API sellers,3,0,0,0
 2026-12-21,handshake,e77e41de1f714b10,API sellers,9,0,0,0
 2026-12-21,handshake,e795ac38fc954479,API sellers,75,0,0,0
@@ -35591,7 +35591,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,ea5436e838f74075,API sellers,491,0,0,0
 2026-12-21,handshake,ea6138ce8b774654,API sellers,14,0,0,0
 2026-12-21,handshake,ea6993f3ff0541a8,API sellers,24,0,0,0
-2026-12-21,handshake,ea9bbd7934d7429d,API sellers,5,0,0,0
+2026-12-21,handshake,ea9bbd7934d7429d,API sellers,5,0,0,1
 2026-12-21,handshake,eaa3f674c1cd4092,API sellers,2,0,0,0
 2026-12-21,handshake,eaa6b2865a45441a,API sellers,430,0,0,0
 2026-12-21,handshake,eaaa69cc4e6b43d1,API sellers,37,0,0,0
@@ -35610,7 +35610,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,eb65f5b7b5304ca0,API sellers,9,0,0,0
 2026-12-21,handshake,eb743e3a8b694f1a,API sellers,27,0,0,0
 2026-12-21,handshake,eb76f1779e494cc9,API sellers,19,0,0,0
-2026-12-21,handshake,eb77cab1e6514550,API sellers,15,0,0,0
+2026-12-21,handshake,eb77cab1e6514550,API sellers,15,0,0,1
 2026-12-21,handshake,eb798f60982449e6,API sellers,7,0,0,0
 2026-12-21,handshake,eb818f057b8f4478,API sellers,351,0,0,0
 2026-12-21,handshake,eb81f38675f6414d,API sellers,313,0,0,0
@@ -35641,7 +35641,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,ed750882c21146e2,API sellers,44,0,0,0
 2026-12-21,handshake,ed8ef100b7d64c91,API sellers,53,0,0,0
 2026-12-21,handshake,ed9eb9670fcb4524,API sellers,375,0,0,0
-2026-12-21,handshake,edbe0eb433a547f5,Self API access,2514,17,1,0
+2026-12-21,handshake,edbe0eb433a547f5,Self API access,2514,17,1,20
 2026-12-21,handshake,edc52ac0219643f2,API sellers,1,0,0,0
 2026-12-21,handshake,edd53a0762334db2,API sellers,36,0,0,0
 2026-12-21,handshake,edd67ca4f67b4bdf,API sellers,163,0,0,0
@@ -35650,7 +35650,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,ee5bf5858f59433d,API sellers,50,0,0,0
 2026-12-21,handshake,ee5f0f88dadc43af,API sellers,63,0,0,0
 2026-12-21,handshake,ee6f45f72f6841cd,API sellers,5,0,0,0
-2026-12-21,handshake,ee8b6873754f4695,API sellers,1,0,0,0
+2026-12-21,handshake,ee8b6873754f4695,API sellers,1,0,0,1
 2026-12-21,handshake,ee9c7b1a619e44c7,API sellers,576,1,0,0
 2026-12-21,handshake,eeb59461c28f4bd6,API sellers,42,0,0,0
 2026-12-21,handshake,eeb8e2ee653e412d,API sellers,105,0,0,0
@@ -35675,7 +35675,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,ef5b40e87855488d,API sellers,2,0,0,0
 2026-12-21,handshake,ef6efcdd7e2448a5,API sellers,2,0,0,0
 2026-12-21,handshake,ef7c0c27ddaf4cc8,API sellers,3,0,0,0
-2026-12-21,handshake,ef802e1f75d141a1,API sellers,331,7,45,0
+2026-12-21,handshake,ef802e1f75d141a1,API sellers,331,7,45,5
 2026-12-21,handshake,ef9063abbb5b4766,API sellers,33,0,0,0
 2026-12-21,handshake,efb3d57d46cc4b98,API sellers,3,0,0,0
 2026-12-21,handshake,efbd59c657df437f,API sellers,3,0,0,0
@@ -35740,12 +35740,12 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,f320ff69aece406e,API sellers,27,0,0,0
 2026-12-21,handshake,f3272d6ace824cb3,API sellers,40,0,0,0
 2026-12-21,handshake,f32beb3fb729468e,API sellers,3,0,0,0
-2026-12-21,handshake,f33f249df8684937,API sellers,56,0,0,0
+2026-12-21,handshake,f33f249df8684937,API sellers,56,0,0,4
 2026-12-21,handshake,f34e19c740bf497a,API sellers,85,0,0,0
 2026-12-21,handshake,f35798bf172f4051,API sellers,5,0,0,0
 2026-12-21,handshake,f370c7b02c704fba,API sellers,13,0,0,0
 2026-12-21,handshake,f3a3f9ce2fed4046,API sellers,10,0,0,0
-2026-12-21,handshake,f3afa50fb64f4806,API sellers,3563,26,2,0
+2026-12-21,handshake,f3afa50fb64f4806,API sellers,3563,26,2,2
 2026-12-21,handshake,f3b65bc3a8254630,API sellers,19,0,0,0
 2026-12-21,handshake,f3dbcb1a255a4580,API sellers,2,0,0,0
 2026-12-21,handshake,f3e28a26ced54668,API sellers,1,0,0,0
@@ -35763,7 +35763,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,f4e238e07ea6413f,API sellers,33,0,0,0
 2026-12-21,handshake,f4ee14a7fc924739,API sellers,237,0,0,0
 2026-12-21,handshake,f523a4eed1aa491b,API sellers,1,0,0,0
-2026-12-21,handshake,f52df487a34b4477,API sellers,12,0,0,0
+2026-12-21,handshake,f52df487a34b4477,API sellers,12,0,0,1
 2026-12-21,handshake,f530ac8f171f4e05,API sellers,7,0,0,0
 2026-12-21,handshake,f54408c83dae4506,API sellers,16,0,0,0
 2026-12-21,handshake,f563936ed9114e28,Self API access,1406,0,0,0
@@ -35779,7 +35779,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,f66a6d55f6214a8b,API sellers,1,0,0,0
 2026-12-21,handshake,f6c1df83aa6b4a36,API sellers,110,0,0,0
 2026-12-21,handshake,f6d001c61c52401f,API sellers,36,0,0,0
-2026-12-21,handshake,f6e1735c76b845d9,API sellers,420,0,0,0
+2026-12-21,handshake,f6e1735c76b845d9,API sellers,420,0,0,1
 2026-12-21,handshake,f70ea4f1ba3a4caf,API sellers,30,0,0,0
 2026-12-21,handshake,f7115a0f97bf4a21,API sellers,19,0,0,0
 2026-12-21,handshake,f71ef7aea6344c47,API sellers,6,0,0,0
@@ -35790,7 +35790,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,f768e0e9625340ee,Self API access,13,0,0,0
 2026-12-21,handshake,f795bb76f4d941af,API sellers,188,0,0,0
 2026-12-21,handshake,f7a99b5850b04339,API sellers,11,0,0,0
-2026-12-21,handshake,f7abc4c50ef84725,API sellers,67,1,0,0
+2026-12-21,handshake,f7abc4c50ef84725,API sellers,67,1,0,1
 2026-12-21,handshake,f7dcd0f9bcd74f46,API sellers,251,0,0,0
 2026-12-21,handshake,f7ed59ef611046df,API sellers,9,0,0,0
 2026-12-21,handshake,f814f3eb17fe45fc,API sellers,9,0,0,0
@@ -35804,7 +35804,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,f8c77048600b4664,API sellers,77,0,0,0
 2026-12-21,handshake,f8cfb84f427c4d93,API sellers,32,1,0,0
 2026-12-21,handshake,f8db3939c4f142e2,API sellers,3,0,0,0
-2026-12-21,handshake,f8e4bc71e95e43c4,API sellers,224,0,0,0
+2026-12-21,handshake,f8e4bc71e95e43c4,API sellers,224,0,0,2
 2026-12-21,handshake,f902990484124810,API sellers,44,0,0,0
 2026-12-21,handshake,f90d935ea5754cdf,API sellers,3,0,0,0
 2026-12-21,handshake,f9359b33e1904b29,Self API access,496,7,0,0
@@ -35833,7 +35833,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,facc1ed954334ec8,API sellers,43,0,0,0
 2026-12-21,handshake,fad44af8171447ee,API sellers,16,0,0,0
 2026-12-21,handshake,fad5b3246b644f62,API sellers,43,0,0,0
-2026-12-21,handshake,fad632fe60b140e6,API sellers,173,0,0,0
+2026-12-21,handshake,fad632fe60b140e6,API sellers,173,0,0,6
 2026-12-21,handshake,fad672f2c7114223,API sellers,212,0,0,0
 2026-12-21,handshake,fadffb2d20e340e3,API sellers,39,0,0,0
 2026-12-21,handshake,fae7c448444d450e,API sellers,2,0,0,0
@@ -35894,11 +35894,11 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,ffb869aac02844d6,API sellers,3,0,0,0
 2026-12-21,handshake,ffbae488e3b94279,API sellers,154,0,0,0
 2026-12-21,handshake,ffbf19aed1eb4863,API sellers,2,0,0,0
-2026-12-21,handshake,ffd9cc091eb5403a,API sellers,84,0,0,0
+2026-12-21,handshake,ffd9cc091eb5403a,API sellers,84,0,0,3
 2026-12-21,handshake,ffe80bb831e147bd,API sellers,13,0,0,0
 2026-12-21,handshake,fwa94dej3wuhllzy,API sellers,8,0,0,0
 2026-12-21,handshake,fxaof1uvfnmyn19n,API sellers,211,0,0,0
-2026-12-21,handshake,fy3cip0ekij1uds3,API sellers,5727,68,0,0
+2026-12-21,handshake,fy3cip0ekij1uds3,API sellers,5727,68,0,10
 2026-12-21,handshake,g12hscc1zkh8lr43,API sellers,33,0,0,0
 2026-12-21,handshake,gee8sikb9943ba8l,API sellers,2,0,0,0
 2026-12-21,handshake,gon7wphc9tbc846n,API sellers,6,0,0,0
@@ -35906,7 +35906,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,h33t2zxqp3w6aecb,Self API access,83,0,0,0
 2026-12-21,handshake,h5n9i11d84vc179j,API sellers,5,0,0,0
 2026-12-21,handshake,ho3myfjuya5agbyw,API sellers,7,0,0,0
-2026-12-21,handshake,hyzu87hlf6o9xtd3,API sellers,7,0,0,0
+2026-12-21,handshake,hyzu87hlf6o9xtd3,API sellers,7,0,0,1
 2026-12-21,handshake,i32ltkhtcbm1ycsw,API sellers,20,0,0,0
 2026-12-21,handshake,i4ova5z5fw2y99zb,API sellers,39,0,0,0
 2026-12-21,handshake,ifpyngn4wt3o00ng,API sellers,258,0,0,0
@@ -35951,18 +35951,18 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,handshake,qhq36ondlbdtlmbs,API sellers,11,0,0,0
 2026-12-21,handshake,qr6h91vkvkeo84uo,API sellers,104,0,0,0
 2026-12-21,handshake,qro4a5qugh3rg4g3,API sellers,548,4,0,0
-2026-12-21,handshake,qsm29nukm5dhxgl9,API sellers,7159,0,0,0
+2026-12-21,handshake,qsm29nukm5dhxgl9,API sellers,7159,0,0,2
 2026-12-21,handshake,r16x5tl85bo58g2i,API sellers,85,0,0,0
 2026-12-21,handshake,r4o792oof30pzfyl,API sellers,11,0,0,0
 2026-12-21,handshake,rad75kw4evxbcd5w,API sellers,9,0,0,0
-2026-12-21,handshake,rctuqu0fkkhqgi78,API sellers,1200,0,0,0
+2026-12-21,handshake,rctuqu0fkkhqgi78,API sellers,1200,0,0,4
 2026-12-21,handshake,revc24u72qt6roao,API sellers,489,1,24,0
 2026-12-21,handshake,rfmhb8t1smn2h7bu,API sellers,24,0,0,0
 2026-12-21,handshake,rmpyyepdwntr9ljh,API sellers,147,0,0,0
 2026-12-21,handshake,rvj8fo9hrymi3kry,API sellers,17,0,0,0
-2026-12-21,handshake,s86t62j25wopynck,API sellers,1431,2,0,0
+2026-12-21,handshake,s86t62j25wopynck,API sellers,1431,2,0,7
 2026-12-21,handshake,sajcgcttwixbtiwx,API sellers,5,0,0,0
-2026-12-21,handshake,swd31vlc16m6ov9t,API sellers,1386,4,0,0
+2026-12-21,handshake,swd31vlc16m6ov9t,API sellers,1386,4,0,2
 2026-12-21,handshake,sx5wth8hm54cwtlt,API sellers,518,0,0,0
 2026-12-21,handshake,syxu3ed4u555nqo6,API sellers,5,0,0,0
 2026-12-21,handshake,ts3i5mxkn3opchvc,API sellers,26,0,0,0
@@ -36012,11 +36012,11 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,demand,03350c81d24b45a5,API sellers,63,0,0,0
 2026-12-21,demand,055536bde2144edf,API sellers,86,0,0,0
 2026-12-21,demand,06c8633f4e574953,API sellers,355,0,0,0
-2026-12-21,demand,06ffc704df4d4570,API sellers,267,0,0,0
+2026-12-21,demand,06ffc704df4d4570,API sellers,267,0,0,1
 2026-12-21,demand,070ccda80220410c,API sellers,66,0,0,0
 2026-12-21,demand,0718c4dfc30b403d,API sellers,520,0,0,0
 2026-12-21,demand,075579c07b3b409d,API sellers,15,0,0,0
-2026-12-21,demand,07d060bcc0f04588,API sellers,1,0,0,0
+2026-12-21,demand,07d060bcc0f04588,API sellers,1,0,0,1
 2026-12-21,demand,07e8f1aefe7a42fb,API sellers,3,0,0,0
 2026-12-21,demand,099b598bff164605,API sellers,19,0,0,0
 2026-12-21,demand,09bc7674f11f4591,API sellers,1417,0,0,0
@@ -36063,7 +36063,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,demand,1630e276dd404600,API sellers,300,0,0,0
 2026-12-21,demand,16fdeb9c00044f4f,API sellers,319,0,0,0
 2026-12-21,demand,17c1711802ac46fa,API sellers,101,0,0,0
-2026-12-21,demand,17f1b3ba03fa474a,API sellers,1530,0,0,0
+2026-12-21,demand,17f1b3ba03fa474a,API sellers,1530,0,0,1
 2026-12-21,demand,188548a11bda42c2,API sellers,46,0,0,0
 2026-12-21,demand,1893f2bbb22b4911,API sellers,3868,3,0,0
 2026-12-21,demand,18e63f9326a34274,API sellers,5,0,0,0
@@ -36074,7 +36074,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,demand,1ab504f9c8be4222,API sellers,435,0,0,0
 2026-12-21,demand,1b46834ab91a4db9,API sellers,712,0,0,0
 2026-12-21,demand,1b7c6a4cb50b42f1,API sellers,48,0,0,0
-2026-12-21,demand,1bbb4c80b80f43be,API sellers,1162,0,0,0
+2026-12-21,demand,1bbb4c80b80f43be,API sellers,1162,0,0,4
 2026-12-21,demand,1c0fd23ea55e48bb,API sellers,2,0,0,0
 2026-12-21,demand,1c74762ed8404864,API sellers,1,1,0,0
 2026-12-21,demand,1c8cfe7821624a89,API sellers,14,1,0,0
@@ -36085,7 +36085,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,demand,1d41134880f949da,Self API access,71,1,0,0
 2026-12-21,demand,1da3598128dd4b3d,API sellers,1274,0,0,0
 2026-12-21,demand,1db6448b27b446b9,API sellers,68,0,0,0
-2026-12-21,demand,1df72746b45c49a3,API sellers,243,0,0,0
+2026-12-21,demand,1df72746b45c49a3,API sellers,243,0,0,3
 2026-12-21,demand,1dfd695eb6d4466c,API sellers,229,0,0,0
 2026-12-21,demand,1e38f3fb4bbd4bde,API sellers,113,72,0,0
 2026-12-21,demand,1f5eed3948e24b96,API sellers,1,0,0,0
@@ -36093,7 +36093,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,demand,2031c5ece18c4efb,API sellers,212,0,0,0
 2026-12-21,demand,209bcdb950774e83,API sellers,9,0,0,0
 2026-12-21,demand,20cd2ef64fbe47b0,API sellers,139,0,0,0
-2026-12-21,demand,216e63c9c1fb4424,API sellers,3,0,0,0
+2026-12-21,demand,216e63c9c1fb4424,API sellers,3,0,0,2
 2026-12-21,demand,21a8d536c8e04df8,API sellers,47,0,0,0
 2026-12-21,demand,21d15879110547fd,API sellers,40,0,0,0
 2026-12-21,demand,21f08ba5c5514170,API sellers,7,0,0,0
@@ -36132,7 +36132,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,demand,2e63ea950a584a3f,API sellers,47,0,0,0
 2026-12-21,demand,2fa2a90250594841,API sellers,2,0,0,0
 2026-12-21,demand,2ff476680c474609,API sellers,2,0,0,0
-2026-12-21,demand,2ueuxm51ba5m4dcb,API sellers,175,0,0,0
+2026-12-21,demand,2ueuxm51ba5m4dcb,API sellers,175,0,0,12
 2026-12-21,demand,2z468e9m0s2m3f9s,API sellers,30,0,0,0
 2026-12-21,demand,2zm5gwh5qs1ga73e,API sellers,6,0,0,0
 2026-12-21,demand,30538a40db5d40ad,API sellers,1,0,0,0
@@ -36144,11 +36144,11 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,demand,32618979baf640d5,API sellers,111,1,0,0
 2026-12-21,demand,32e74655f76b410e,API sellers,6,0,0,0
 2026-12-21,demand,3358343163dd439a,API sellers,28,0,0,0
-2026-12-21,demand,339e6a431ca94711,API sellers,447,0,0,0
+2026-12-21,demand,339e6a431ca94711,API sellers,447,0,0,1
 2026-12-21,demand,33b39ae754fa4720,API sellers,3,0,0,0
 2026-12-21,demand,33bf605d2a624b85,API sellers,471,0,0,0
-2026-12-21,demand,33c2eaa808f6457a,API sellers,212,0,0,0
-2026-12-21,demand,33e989e8237a4a8e,API sellers,86,1,0,0
+2026-12-21,demand,33c2eaa808f6457a,API sellers,212,0,0,1
+2026-12-21,demand,33e989e8237a4a8e,API sellers,86,1,0,1
 2026-12-21,demand,34e3ccb267fe49e6,API sellers,10,0,0,0
 2026-12-21,demand,34f2bad99eab480b,API sellers,162,0,0,0
 2026-12-21,demand,35061d48922f4c72,API sellers,7,0,0,0
@@ -36193,18 +36193,18 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,demand,4090ffaa60444f38,API sellers,45,0,0,0
 2026-12-21,demand,4097e7b5948b43c4,API sellers,547,0,0,0
 2026-12-21,demand,40e62fde41224922,API sellers,6,0,0,0
-2026-12-21,demand,4165908998c44bc5,API sellers,176,0,1,0
+2026-12-21,demand,4165908998c44bc5,API sellers,176,0,1,85
 2026-12-21,demand,41a871ff224c407e,API sellers,205,0,0,0
 2026-12-21,demand,41bef776c0ba4ccc,API sellers,19,0,0,0
 2026-12-21,demand,41d87671c2564a23,API sellers,332,0,0,0
-2026-12-21,demand,4292d89e85354f04,API sellers,1190,7,0,0
+2026-12-21,demand,4292d89e85354f04,API sellers,1190,7,0,4
 2026-12-21,demand,429b48a49e064c4c,API sellers,63,0,0,0
 2026-12-21,demand,431a4a37f88a499d,API sellers,15,0,0,0
 2026-12-21,demand,43259fdddaac44a9,API sellers,61,0,0,0
 2026-12-21,demand,43e3b1de11d04a89,API sellers,543,0,0,0
 2026-12-21,demand,441eafb3b0ae461c,API sellers,35,0,0,0
 2026-12-21,demand,445644fe49dc4bb1,API sellers,1080,0,0,0
-2026-12-21,demand,44d5c6f2850b4a41,API sellers,473,21,20,0
+2026-12-21,demand,44d5c6f2850b4a41,API sellers,473,21,20,8
 2026-12-21,demand,46362172181541fa,API sellers,39,0,0,0
 2026-12-21,demand,46380bbb21cd4ee5,API sellers,6,0,0,0
 2026-12-21,demand,472222a01bbe4199,API sellers,65,0,0,0
@@ -36212,7 +36212,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,demand,47bee63314ad4b19,API sellers,1,0,0,0
 2026-12-21,demand,47d4201ec85e44c2,API sellers,367,0,0,0
 2026-12-21,demand,47f3ba9ced5043ff,API sellers,2,0,0,0
-2026-12-21,demand,4806ea08260e41fc,API sellers,612,0,0,0
+2026-12-21,demand,4806ea08260e41fc,API sellers,612,0,0,1
 2026-12-21,demand,48a6fb7510b84ec0,API sellers,1440,0,0,0
 2026-12-21,demand,48d4808058d1428c,API sellers,6,0,0,0
 2026-12-21,demand,48e812af9c1645ea,API sellers,551,0,0,0
@@ -36222,12 +36222,12 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,demand,4b87c6bf326a4829,API sellers,15,0,0,0
 2026-12-21,demand,4b8d8201ad1d4a3f,API sellers,84,0,0,0
 2026-12-21,demand,4c152d45302e46b6,API sellers,64,0,0,0
-2026-12-21,demand,4cd5a33dc6fb40e8,API sellers,342,0,0,0
+2026-12-21,demand,4cd5a33dc6fb40e8,API sellers,342,0,0,3
 2026-12-21,demand,4ce88e71d45240ea,API sellers,8,0,0,0
 2026-12-21,demand,4d2a88b07d634a9e,API sellers,3,2,0,0
 2026-12-21,demand,4d49341f208e4092,API sellers,76,0,0,0
 2026-12-21,demand,4df177bb59ec4b19,API sellers,31,0,0,0
-2026-12-21,demand,4e44a1643f044a05,API sellers,3007,39,0,0
+2026-12-21,demand,4e44a1643f044a05,API sellers,3007,39,0,2
 2026-12-21,demand,4e6d3468afad4179,API sellers,311,1,0,0
 2026-12-21,demand,4f86b82a1bec4eb6,API sellers,36,0,0,0
 2026-12-21,demand,4f88882ed02e42a2,API sellers,53,0,0,0
@@ -36255,11 +36255,11 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,demand,57547c826b08460a,API sellers,354,0,0,0
 2026-12-21,demand,57ce3eee38784550,API sellers,33,0,0,0
 2026-12-21,demand,57f1076aa72b4ef4,API sellers,7434,2,0,0
-2026-12-21,demand,57ff47d2c706458d,API sellers,10,0,0,0
+2026-12-21,demand,57ff47d2c706458d,API sellers,10,0,0,2
 2026-12-21,demand,582b2b7e850442dc,API sellers,620,0,0,0
 2026-12-21,demand,58326badfb1b4c9f,API sellers,7,0,0,0
 2026-12-21,demand,5871d195eae6462e,API sellers,126,0,0,0
-2026-12-21,demand,58a6a701df6a4c92,API sellers,2679,10,3,0
+2026-12-21,demand,58a6a701df6a4c92,API sellers,2679,10,3,1
 2026-12-21,demand,58d8742eb37d411e,API sellers,104,0,0,0
 2026-12-21,demand,58d99d0dda424dd3,API sellers,1038,0,0,0
 2026-12-21,demand,58e921e73f1b4536,API sellers,46,0,0,0
@@ -36299,7 +36299,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,demand,616e1c1f54234278,API sellers,814,0,0,0
 2026-12-21,demand,617a78108d3949be,API sellers,174,0,0,0
 2026-12-21,demand,6230dbf409bb46a5,API sellers,33,0,0,0
-2026-12-21,demand,6245731e96da4830,API sellers,267,0,0,0
+2026-12-21,demand,6245731e96da4830,API sellers,267,0,0,2
 2026-12-21,demand,635f3f58753a4599,API sellers,48,0,0,0
 2026-12-21,demand,6360ba39013e4bb8,API sellers,8,0,0,0
 2026-12-21,demand,63fc887d31d54867,API sellers,3,0,0,0
@@ -36313,7 +36313,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,demand,66be71a3a8ef4b86,API sellers,8,0,0,0
 2026-12-21,demand,66d78643618b42f2,API sellers,304,1,0,0
 2026-12-21,demand,66f447ea451f4b66,API sellers,1,0,0,0
-2026-12-21,demand,67099e80d526450a,API sellers,179,0,0,0
+2026-12-21,demand,67099e80d526450a,API sellers,179,0,0,15
 2026-12-21,demand,671e7027e61f4af2,API sellers,1044,0,0,0
 2026-12-21,demand,67de4da9f08a4fa0,API sellers,21,0,0,0
 2026-12-21,demand,6803673d9edf4e73,API sellers,23,0,0,0
@@ -36344,7 +36344,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,demand,6e41370ad2904b56,API sellers,1661,17,0,0
 2026-12-21,demand,6e73eaf45bc6464d,API sellers,592,0,0,0
 2026-12-21,demand,6f3535891ae14d2d,API sellers,262,0,0,0
-2026-12-21,demand,6f6ac62d56304bf7,API sellers,10507,14,0,0
+2026-12-21,demand,6f6ac62d56304bf7,API sellers,10507,14,0,23
 2026-12-21,demand,6f8aa6076a524c73,API sellers,12,0,0,0
 2026-12-21,demand,6fe0c763c32746e5,API sellers,16,0,0,0
 2026-12-21,demand,70434e1526a7446c,API sellers,66,0,0,0
@@ -36354,10 +36354,10 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,demand,71a0f059e97a4f66,API sellers,22,0,0,0
 2026-12-21,demand,71de1378c2bf4dbc,Self API access,1,0,0,0
 2026-12-21,demand,71eb66a3c5a54fa6,API sellers,645,0,0,0
-2026-12-21,demand,728192d5314d4d1d,API sellers,2310,2,3,0
+2026-12-21,demand,728192d5314d4d1d,API sellers,2310,2,3,24
 2026-12-21,demand,72997e5e1e3848ae,API sellers,187,0,0,0
 2026-12-21,demand,72d20195f26b4a05,API sellers,693,0,0,0
-2026-12-21,demand,73604ca5b0ff455e,API sellers,503,1,0,0
+2026-12-21,demand,73604ca5b0ff455e,API sellers,503,1,0,9
 2026-12-21,demand,73a074b09f4d406b,API sellers,105,0,0,0
 2026-12-21,demand,73e3198b60c648aa,API sellers,28,0,0,0
 2026-12-21,demand,73f0cfa66ebe4019,API sellers,5,0,0,0
@@ -36388,7 +36388,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,demand,7ab87c79c62b4653,API sellers,880,1,0,0
 2026-12-21,demand,7ad0ef50d13647b3,API sellers,2047,0,0,0
 2026-12-21,demand,7ad406e3ee0247e8,API sellers,422,0,0,0
-2026-12-21,demand,7b4c07ed01754e8b,API sellers,58,2,0,0
+2026-12-21,demand,7b4c07ed01754e8b,API sellers,58,2,0,2
 2026-12-21,demand,7b8db2a364544c38,API sellers,11,0,0,0
 2026-12-21,demand,7b963a3927004971,API sellers,610,0,0,0
 2026-12-21,demand,7c6f797e2e3c44d1,API sellers,197,0,0,0
@@ -36406,17 +36406,17 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,demand,8001126d7ba74031,API sellers,81,0,0,0
 2026-12-21,demand,80eda09749fd4722,API sellers,4,0,0,0
 2026-12-21,demand,81540572e8ed4763,API sellers,1,0,0,0
-2026-12-21,demand,8174e0231284493b,API sellers,4687,209,60,0
+2026-12-21,demand,8174e0231284493b,API sellers,4687,209,60,139
 2026-12-21,demand,8183b44e07f24c0c,Self API access,60,0,0,0
 2026-12-21,demand,8263f751f9d64ae0,API sellers,1,0,0,0
 2026-12-21,demand,82b83300ab584056,API sellers,1,0,0,0
-2026-12-21,demand,82d768ecadf945e5,API sellers,19,0,0,0
+2026-12-21,demand,82d768ecadf945e5,API sellers,19,0,0,1
 2026-12-21,demand,83043ac819e14473,API sellers,23,0,0,0
 2026-12-21,demand,83bce99d9c564f66,Self API access,1,0,0,0
 2026-12-21,demand,841409b527684901,API sellers,733,0,1,0
 2026-12-21,demand,84a83b22b0fc4c3b,API sellers,11,0,0,0
 2026-12-21,demand,8520bca28da64795,API sellers,66,0,0,0
-2026-12-21,demand,8552fce6cd8e4f9e,API sellers,1880,367,205,0
+2026-12-21,demand,8552fce6cd8e4f9e,API sellers,1880,367,205,103
 2026-12-21,demand,85f00cba5f6a4e5a,API sellers,20,0,0,0
 2026-12-21,demand,8622d1dc6f6a4074,API sellers,8,0,0,0
 2026-12-21,demand,86f15dda68844c38,API sellers,35,0,0,0
@@ -36478,12 +36478,12 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,demand,99d0446c0ea54c5b,API sellers,19,0,0,0
 2026-12-21,demand,9a649c723b354df5,API sellers,34,0,0,0
 2026-12-21,demand,9a776d5970c04bb3,API sellers,10,0,0,0
-2026-12-21,demand,9a7e521911bb4aee,API sellers,1952,2,0,0
+2026-12-21,demand,9a7e521911bb4aee,API sellers,1952,2,0,4
 2026-12-21,demand,9aea556df8a24144,Self API access,2328,1,0,0
 2026-12-21,demand,9af80406a0274489,API sellers,287,0,0,0
-2026-12-21,demand,9b2a126de27347df,API sellers,173,0,0,0
+2026-12-21,demand,9b2a126de27347df,API sellers,173,0,0,1
 2026-12-21,demand,9b5d458e361142fb,API sellers,140,0,0,0
-2026-12-21,demand,9c5fa1e14ab542c1,API sellers,267,0,0,0
+2026-12-21,demand,9c5fa1e14ab542c1,API sellers,267,0,0,2
 2026-12-21,demand,9c723cdd056f4301,API sellers,348,0,0,0
 2026-12-21,demand,9c8ccfd4f2d84b5c,API sellers,326,0,0,0
 2026-12-21,demand,9d0ee469afeb40c8,API sellers,933,0,0,0
@@ -36544,7 +36544,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,demand,b276a3908a334b6d,API sellers,71,0,0,0
 2026-12-21,demand,b39bcd0838454b84,API sellers,154,1,0,0
 2026-12-21,demand,b3b634eefe044d02,API sellers,65,0,0,0
-2026-12-21,demand,b3f3b615d1204c43,API sellers,6509,32,1,0
+2026-12-21,demand,b3f3b615d1204c43,API sellers,6509,32,1,108
 2026-12-21,demand,b3f4366a32044c9d,API sellers,8,0,0,0
 2026-12-21,demand,b3fc325688ef4adf,API sellers,376,0,0,0
 2026-12-21,demand,b418d65e2f5f4667,API sellers,4,0,0,0
@@ -36552,7 +36552,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,demand,b4f98de4184f4dfb,API sellers,175,0,0,0
 2026-12-21,demand,b4p33ghau8p0cc26,API sellers,46,0,0,0
 2026-12-21,demand,b5931f31fbe442bc,API sellers,171,0,0,0
-2026-12-21,demand,b6587e4d43954936,API sellers,436,3,0,0
+2026-12-21,demand,b6587e4d43954936,API sellers,436,3,0,1
 2026-12-21,demand,b676048a22024ea9,API sellers,16,0,0,0
 2026-12-21,demand,b8466faa4a1d4728,Self API access,91,1,0,0
 2026-12-21,demand,b8b60bac024c40f1,API sellers,2466,0,0,0
@@ -36582,7 +36582,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,demand,c1bf1563ee8e4c4c,API sellers,147,0,0,0
 2026-12-21,demand,c1cac6b9c3e24725,API sellers,5,0,0,0
 2026-12-21,demand,c1dcbf18d7fb4bfb,API sellers,845,0,0,0
-2026-12-21,demand,c3edcf5d6b13463f,API sellers,132,0,0,0
+2026-12-21,demand,c3edcf5d6b13463f,API sellers,132,0,0,11
 2026-12-21,demand,c41a50aaa51b48af,API sellers,172,0,0,0
 2026-12-21,demand,c427b87f916b409a,API sellers,86,0,0,0
 2026-12-21,demand,c473bf30049c4364,API sellers,113,0,0,0
@@ -36603,7 +36603,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,demand,c9e92b497d3c46fb,API sellers,149,0,0,0
 2026-12-21,demand,ca40bd4a34a14ee8,API sellers,82,0,0,0
 2026-12-21,demand,ca77c8b3ae2e49ee,API sellers,174,0,0,0
-2026-12-21,demand,cabdcc87af5249a4,Self API access,3472,0,0,0
+2026-12-21,demand,cabdcc87af5249a4,Self API access,3472,0,0,82
 2026-12-21,demand,cad9f16f4a5841ac,API sellers,1,0,0,0
 2026-12-21,demand,cb202pd5qflas43m,API sellers,122,0,0,0
 2026-12-21,demand,cc49e34a35054335,API sellers,221,0,0,0
@@ -36646,9 +36646,9 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,demand,d645b8b276b64881,API sellers,1,0,0,0
 2026-12-21,demand,d64d1481d7654820,API sellers,16,0,0,0
 2026-12-21,demand,d6548a5655e448c6,API sellers,2,0,0,0
-2026-12-21,demand,d6b0069cea8e4724,API sellers,17849,1,0,0
+2026-12-21,demand,d6b0069cea8e4724,API sellers,17849,1,0,1
 2026-12-21,demand,d6c52cfb8adc4096,API sellers,2,0,0,0
-2026-12-21,demand,d72cc05e5d1c421f,API sellers,221,1,0,0
+2026-12-21,demand,d72cc05e5d1c421f,API sellers,221,1,0,9
 2026-12-21,demand,d8485faf2e7a4ab7,API sellers,448,0,0,0
 2026-12-21,demand,d86941737f0f4a9c,API sellers,26,0,0,0
 2026-12-21,demand,d8d6108634fa4fb0,Self API access,102,0,0,0
@@ -36662,7 +36662,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,demand,dc28f5d26cc1400d,API sellers,22,0,0,0
 2026-12-21,demand,dcde7815c8bf4123,API sellers,16,0,0,0
 2026-12-21,demand,dcfe466f91694f3f,API sellers,722,0,0,0
-2026-12-21,demand,dec306da8ace4a90,API sellers,260,0,0,0
+2026-12-21,demand,dec306da8ace4a90,API sellers,260,0,0,1
 2026-12-21,demand,def5d97f856143e7,API sellers,39,0,0,0
 2026-12-21,demand,df0dd1de7f9a455b,API sellers,1087,6,0,0
 2026-12-21,demand,df43ce87add54605,API sellers,3,0,0,0
@@ -36692,7 +36692,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,demand,e673boa3l79cqn3g,API sellers,1,0,0,0
 2026-12-21,demand,e6b9e5e5ffb942bf,API sellers,37,0,0,0
 2026-12-21,demand,e6cjwxvt7rq545r5,API sellers,842,0,0,0
-2026-12-21,demand,e75640388c8d4515,API sellers,222,0,0,0
+2026-12-21,demand,e75640388c8d4515,API sellers,222,0,0,6
 2026-12-21,demand,e83b5cefb52f477e,API sellers,321,0,0,0
 2026-12-21,demand,e8c679073e604da5,API sellers,285,0,0,0
 2026-12-21,demand,e932ad59dfbe42b6,API sellers,2,0,0,0
@@ -36714,7 +36714,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,demand,ed3b868b33394f1a,API sellers,2,0,0,0
 2026-12-21,demand,ed3d71bf388a43e7,API sellers,42,0,0,0
 2026-12-21,demand,ed9eb9670fcb4524,API sellers,375,0,0,0
-2026-12-21,demand,edbe0eb433a547f5,Self API access,2514,17,1,0
+2026-12-21,demand,edbe0eb433a547f5,Self API access,2514,17,1,20
 2026-12-21,demand,edd67ca4f67b4bdf,API sellers,163,0,0,0
 2026-12-21,demand,ee9c7b1a619e44c7,API sellers,576,1,0,0
 2026-12-21,demand,eeb59461c28f4bd6,API sellers,42,0,0,0
@@ -36736,7 +36736,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,demand,f24f6b650b5b423b,API sellers,49,0,0,0
 2026-12-21,demand,f34e19c740bf497a,API sellers,85,0,0,0
 2026-12-21,demand,f3a3f9ce2fed4046,API sellers,10,0,0,0
-2026-12-21,demand,f3afa50fb64f4806,API sellers,3563,26,2,0
+2026-12-21,demand,f3afa50fb64f4806,API sellers,3563,26,2,2
 2026-12-21,demand,f3dbcb1a255a4580,API sellers,2,0,0,0
 2026-12-21,demand,f45275d1ae464eda,API sellers,43,0,0,0
 2026-12-21,demand,f4e238e07ea6413f,API sellers,33,0,0,0
@@ -36744,19 +36744,19 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,demand,f579f04ccd7645c0,API sellers,110,0,0,0
 2026-12-21,demand,f5c7e9991a9e4950,API sellers,4,0,0,0
 2026-12-21,demand,f6515b70e61c48e5,API sellers,94,0,0,0
-2026-12-21,demand,f6e1735c76b845d9,API sellers,420,0,0,0
+2026-12-21,demand,f6e1735c76b845d9,API sellers,420,0,0,1
 2026-12-21,demand,f746898f1eed4f45,API sellers,7,0,0,0
-2026-12-21,demand,f7abc4c50ef84725,API sellers,67,1,0,0
+2026-12-21,demand,f7abc4c50ef84725,API sellers,67,1,0,1
 2026-12-21,demand,f7ed59ef611046df,API sellers,9,0,0,0
 2026-12-21,demand,f819302304b04eb2,API sellers,12,0,0,0
-2026-12-21,demand,f8e4bc71e95e43c4,API sellers,224,0,0,0
+2026-12-21,demand,f8e4bc71e95e43c4,API sellers,224,0,0,2
 2026-12-21,demand,f9359b33e1904b29,Self API access,496,7,0,0
 2026-12-21,demand,f94cf1e400eb4754,API sellers,90,0,0,0
 2026-12-21,demand,f98536fd74bd495a,API sellers,96,0,0,0
 2026-12-21,demand,f99d3126aebd419f,API sellers,361,0,0,0
 2026-12-21,demand,fa4523d43c7f4027,API sellers,6,0,0,0
 2026-12-21,demand,facc1ed954334ec8,API sellers,43,0,0,0
-2026-12-21,demand,fad632fe60b140e6,API sellers,173,0,0,0
+2026-12-21,demand,fad632fe60b140e6,API sellers,173,0,0,6
 2026-12-21,demand,faf74336ff6c42d8,API sellers,62,0,0,0
 2026-12-21,demand,fc4d0eb6fc034fea,API sellers,55,0,0,0
 2026-12-21,demand,fc9fe8f178eb4e64,API sellers,4,1,0,0
@@ -36770,7 +36770,7 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,demand,ff6b5354dc1a4d58,API sellers,146,0,0,0
 2026-12-21,demand,ff985ee784354457,API sellers,164,1,0,0
 2026-12-21,demand,fxaof1uvfnmyn19n,API sellers,211,0,0,0
-2026-12-21,demand,fy3cip0ekij1uds3,API sellers,5727,68,0,0
+2026-12-21,demand,fy3cip0ekij1uds3,API sellers,5727,68,0,10
 2026-12-21,demand,g12hscc1zkh8lr43,API sellers,33,0,0,0
 2026-12-21,demand,gzeow2i9uvrr8zs7,Self API access,303,13,0,0
 2026-12-21,demand,i32ltkhtcbm1ycsw,API sellers,20,0,0,0
@@ -36793,15 +36793,15 @@ date,dataset,seller_id,seller_type,units,rbnd_units,ddnp_units,reattempt_units
 2026-12-21,demand,pvzs0r2jkz5slr9m,API sellers,31,0,0,0
 2026-12-21,demand,qhq36ondlbdtlmbs,API sellers,11,0,0,0
 2026-12-21,demand,qro4a5qugh3rg4g3,API sellers,548,4,0,0
-2026-12-21,demand,qsm29nukm5dhxgl9,API sellers,7159,0,0,0
+2026-12-21,demand,qsm29nukm5dhxgl9,API sellers,7159,0,0,2
 2026-12-21,demand,r16x5tl85bo58g2i,API sellers,85,0,0,0
-2026-12-21,demand,rctuqu0fkkhqgi78,API sellers,1200,0,0,0
+2026-12-21,demand,rctuqu0fkkhqgi78,API sellers,1200,0,0,4
 2026-12-21,demand,revc24u72qt6roao,API sellers,489,1,24,0
 2026-12-21,demand,rfmhb8t1smn2h7bu,API sellers,24,0,0,0
 2026-12-21,demand,rvj8fo9hrymi3kry,API sellers,17,0,0,0
-2026-12-21,demand,s86t62j25wopynck,API sellers,1431,2,0,0
+2026-12-21,demand,s86t62j25wopynck,API sellers,1431,2,0,7
 2026-12-21,demand,sajcgcttwixbtiwx,API sellers,5,0,0,0
-2026-12-21,demand,swd31vlc16m6ov9t,API sellers,1386,4,0,0
+2026-12-21,demand,swd31vlc16m6ov9t,API sellers,1386,4,0,2
 2026-12-21,demand,sx5wth8hm54cwtlt,API sellers,518,0,0,0
 2026-12-21,demand,ucsrw8r8a6hvaumm,API sellers,2,0,0,0
 2026-12-21,demand,uy0qs2e4firv1lro,API sellers,163,0,0,0
