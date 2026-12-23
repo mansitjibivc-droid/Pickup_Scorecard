@@ -1391,9 +1391,10 @@ document.addEventListener('drop',e=>{const z=e.target.closest&&e.target.closest(
 })();
 </script>
 
+
 <script id="reattempt-otc-patch-js">
 (function () {
-  var OTC_DATA = {"handshake":{"2026-12-14":{"total":2345663,"otc":0,"non_otc":15639},"2026-12-15":{"total":2377794,"otc":0,"non_otc":18296},"2026-12-16":{"total":2291670,"otc":0,"non_otc":21861},"2026-12-17":{"total":2047381,"otc":0,"non_otc":22269},"2026-12-19":{"total":2010442,"otc":0,"non_otc":23310},"2026-12-20":{"total":1122898,"otc":0,"non_otc":18271},"2026-12-21":{"total":2061084,"otc":8185,"non_otc":903}},"demand":{"2026-12-14":{"total":621940,"otc":0,"non_otc":5471},"2026-12-15":{"total":692483,"otc":0,"non_otc":9499},"2026-12-16":{"total":654812,"otc":0,"non_otc":10469},"2026-12-17":{"total":601276,"otc":0,"non_otc":12551},"2026-12-19":{"total":585672,"otc":0,"non_otc":14451},"2026-12-20":{"total":394801,"otc":0,"non_otc":12212},"2026-12-21":{"total":536914,"otc":1402,"non_otc":71}}};
+  var OTC_DATA = {"handshake":{"2026-12-14":{"total":2345663,"otc":12219,"non_otc":3420},"2026-12-15":{"total":2377794,"otc":11763,"non_otc":6533},"2026-12-16":{"total":2291670,"otc":15183,"non_otc":6678},"2026-12-17":{"total":2047381,"otc":16951,"non_otc":5318},"2026-12-19":{"total":2010442,"otc":15618,"non_otc":7692},"2026-12-20":{"total":1122898,"otc":8675,"non_otc":9596},"2026-12-21":{"total":2061084,"otc":8196,"non_otc":892}},"demand":{"2026-12-14":{"total":621940,"otc":4142,"non_otc":1329},"2026-12-15":{"total":692483,"otc":4467,"non_otc":5032},"2026-12-16":{"total":654812,"otc":6975,"non_otc":3494},"2026-12-17":{"total":601276,"otc":8874,"non_otc":3677},"2026-12-19":{"total":585672,"otc":8242,"non_otc":6209},"2026-12-20":{"total":394801,"otc":4597,"non_otc":7615},"2026-12-21":{"total":536914,"otc":1413,"non_otc":60}}};
 
   function getPageKind() {
     var txt = (document.body.innerText || "").slice(0, 800).toLowerCase();
@@ -1425,8 +1426,7 @@ document.addEventListener('drop',e=>{const z=e.target.closest&&e.target.closest(
     var kind = getPageKind();
     if (!kind) return;
 
-    var tables = Array.from(document.querySelectorAll("table"));
-    var tbl = tables.find(function (t) {
+    var tbl = Array.from(document.querySelectorAll("table")).find(function (t) {
       if (t.offsetParent === null) return false;
       var h = (t.innerText || "").toLowerCase();
       return h.indexOf("otc validated") !== -1 && h.indexOf("no otc validated") !== -1 && h.indexOf("% of reattempt") !== -1;
@@ -1448,8 +1448,7 @@ document.addEventListener('drop',e=>{const z=e.target.closest&&e.target.closest(
     var totReat = otcUnits + nonOtcUnits;
     function pct(n, d) { return d > 0 ? (n / d * 100).toFixed(2) + "%" : "0.00%"; }
 
-    var rows = Array.from(tbl.querySelectorAll("tbody tr"));
-    rows.forEach(function (tr) {
+    Array.from(tbl.querySelectorAll("tbody tr")).forEach(function (tr) {
       var label = (tr.children[0] ? tr.children[0].textContent : "").trim().toLowerCase();
       if (label.indexOf("otc validated") !== -1 && label.indexOf("no otc") === -1) {
         tr.innerHTML =
