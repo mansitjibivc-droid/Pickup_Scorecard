@@ -1627,14 +1627,25 @@ document.addEventListener('drop',e=>{const z=e.target.closest&&e.target.closest(
 })();
 </script>
 
+
 <script id="fix-22-dec-values-js">
 (function () {
   var DATA22 = {"handshake":{"all":{"total_sellers":55487,"breached_sellers":6358,"total_units":2054089,"breach_units":24920,"breach_pct":1.21},"api":{"total_sellers":4042,"breached_sellers":341,"total_units":446379,"breach_units":6199,"breach_pct":1.39},"self":{"total_sellers":70,"breached_sellers":29,"total_units":27845,"breach_units":399,"breach_pct":1.43}},"demand":{"all":{"total_sellers":2139,"breached_sellers":260,"total_units":589875,"breach_units":7013,"breach_pct":1.19},"api":{"total_sellers":792,"breached_sellers":137,"total_units":293050,"breach_units":5468,"breach_pct":1.87},"self":{"total_sellers":22,"breached_sellers":15,"total_units":22443,"breach_units":224,"breach_pct":1.0}}};
   function fmt(n) { return Number(n || 0).toLocaleString("en-IN"); }
+
   function getKind() {
-    var t = (document.body.innerText || "").slice(0, 800).toLowerCase();
-    return t.indexOf("demand sellers overview") !== -1 ? "demand" : "handshake";
+    // Check ONLY the active tab/page heading — NEVER the sidebar text
+    var active = document.querySelector(".page.active h1, .page.active h2, .nav .active, .sidebar .active");
+    if (active) {
+      var t = (active.textContent || "").trim().toLowerCase();
+      if (t.indexOf("demand") !== -1) return "demand";
+      if (t.indexOf("overall") !== -1) return "handshake";
+    }
+    var h = document.querySelector("main h1, main h2, .main h1, .main h2");
+    if (h && (h.textContent || "").toLowerCase().indexOf("demand") !== -1) return "demand";
+    return "handshake";
   }
+
   function apply22() {
     var d = DATA22[getKind()];
     if (!d) return;
@@ -1669,6 +1680,7 @@ document.addEventListener('drop',e=>{const z=e.target.closest&&e.target.closest(
       });
     });
   }
+
   setInterval(apply22, 300);
 })();
 </script>
