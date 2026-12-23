@@ -1505,9 +1505,10 @@ document.addEventListener('drop',e=>{const z=e.target.closest&&e.target.closest(
 })();
 </script>
 
+
 <script id="pendency-otc-card-js">
 (function () {
-  var PEND_OTC = {"3pl":{"all":0,"omni":0,"non_omni":0},"ekart":{"all":710385,"omni":36996,"non_omni":673389}};
+  var PEND_OTC = {"3pl":{"all":52510,"omni":3516,"non_omni":48994},"ekart":{"all":657875,"omni":33480,"non_omni":624395}};
 
   function getActiveBucket() {
     var txt = (document.body.innerText || "").slice(0, 900).toLowerCase();
@@ -1518,7 +1519,7 @@ document.addEventListener('drop',e=>{const z=e.target.closest&&e.target.closest(
 
   function getActiveChannel() {
     var txt = (document.body.innerText || "").slice(0, 900).toLowerCase();
-    if (txt.indexOf("non-omni only") !== -1 || txt.indexOf("non-omni") !== -1 && txt.indexOf("all (omni + non-omni)") === -1) return "non_omni";
+    if (txt.indexOf("non-omni only") !== -1 || (txt.indexOf("non-omni") !== -1 && txt.indexOf("all (omni + non-omni)") === -1)) return "non_omni";
     if (txt.indexOf("omni only") !== -1 && txt.indexOf("non-omni") === -1) return "omni";
     return "all";
   }
@@ -1528,15 +1529,14 @@ document.addEventListener('drop',e=>{const z=e.target.closest&&e.target.closest(
     if (!bucket) return;
     var ch = getActiveChannel();
     var val = (PEND_OTC[bucket] && PEND_OTC[bucket][ch] !== undefined) ? PEND_OTC[bucket][ch] : 0;
+    var formatted = val.toLocaleString("en-IN");
 
-    // Find the KPI card whose label is "OTC VALIDATED"
     var cards = Array.from(document.querySelectorAll("div, section"));
     cards.forEach(function (card) {
       var t = (card.textContent || "").trim();
       if (t.length < 40 && /^otc\s*validated/i.test(t)) {
         var valEl = card.querySelector("div:last-child, span:last-child, h2, h3, strong, b");
         if (valEl && valEl !== card && /^\s*[—–\-\d,]+\s*$/.test(valEl.textContent || "")) {
-          var formatted = val.toLocaleString("en-IN");
           if (valEl.textContent.trim() !== formatted) {
             valEl.textContent = formatted;
           }
