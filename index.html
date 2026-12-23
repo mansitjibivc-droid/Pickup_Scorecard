@@ -1507,11 +1507,11 @@ document.addEventListener('drop',e=>{const z=e.target.closest&&e.target.closest(
 
 
 
+
 <script id="pendency-otc-card-js">
 (function () {
   var OTC_BY_LOG = {"E2E3P":{"all":3307,"omni":1349,"non_omni":1958},"E2E_EKL":{"all":657802,"omni":33480,"non_omni":624322},"EKL_SLOTTED":{"all":72,"omni":0,"non_omni":72},"LM3P":{"all":49203,"omni":2167,"non_omni":47036},"DROPSHIP":{"all":1,"omni":0,"non_omni":1}};
   var THREE_PL = ["LM3P", "E2E3P"];
-  var clickedLogs = { "3pl": null, "ekart": null };
 
   function getActiveBucket() {
     var txt = (document.body.innerText || "").slice(0, 900).toLowerCase();
@@ -1533,40 +1533,24 @@ document.addEventListener('drop',e=>{const z=e.target.closest&&e.target.closest(
     return "all";
   }
 
-  function getDefaultLogs(bucket) {
+  function getActiveLogsFromSubtitle(bucket) {
+    // Read the exact subtitle line: e.g. "E2E3P + E2E_EKL · counts = units"
+    var bodyText = (document.body.innerText || "").slice(0, 1500);
+    var m = bodyText.match(/([A-Z0-9_]+(?:\s*\+\s*[A-Z0-9_]+)*)\s*·\s*counts\s*=\s*units/i);
+    if (m && m[1]) {
+      var parsed = m[1].split("+").map(function (s) { return s.trim().toUpperCase(); }).filter(Boolean);
+      if (parsed.length) return parsed;
+    }
     return Object.keys(OTC_BY_LOG).filter(function (lt) {
       return bucket === "3pl" ? THREE_PL.indexOf(lt) !== -1 : THREE_PL.indexOf(lt) === -1;
     });
   }
 
-  document.addEventListener("click", function (e) {
-    var bucket = getActiveBucket();
-    if (!bucket) return;
-    var el = e.target;
-    var txt = (el && el.textContent || "").trim().toUpperCase();
-
-    if (txt === "ALL" || txt === "CLEAR" || txt === "× CLEAR") {
-      clickedLogs[bucket] = null;
-      setTimeout(patchPendencyOtcCard, 80);
-      return;
-    }
-
-    if (Object.prototype.hasOwnProperty.call(OTC_BY_LOG, txt)) {
-      var cur = clickedLogs[bucket] || [];
-      var idx = cur.indexOf(txt);
-      if (idx === -1) cur.push(txt);
-      else cur.splice(idx, 1);
-      clickedLogs[bucket] = cur.length ? cur : null;
-      console.log("[OTC Card] Active logistics for " + bucket + ":", clickedLogs[bucket] || getDefaultLogs(bucket));
-      setTimeout(patchPendencyOtcCard, 80);
-    }
-  }, true);
-
   function patchPendencyOtcCard() {
     var bucket = getActiveBucket();
     if (!bucket) return;
     var ch = getActiveChannel();
-    var logs = (clickedLogs[bucket] && clickedLogs[bucket].length) ? clickedLogs[bucket] : getDefaultLogs(bucket);
+    var logs = getActiveLogsFromSubtitle(bucket);
 
     var total = 0;
     logs.forEach(function (lt) {
@@ -1585,8 +1569,9 @@ document.addEventListener('drop',e=>{const z=e.target.closest&&e.target.closest(
     });
   }
 
-  setInterval(patchPendencyOtcCard, 300);
-  document.addEventListener("change", function () { setTimeout(patchPendencyOtcCard, 100); }, true);
+  setInterval(patchPendencyOtcCard, 250);
+  document.addEventListener("click", function () { setTimeout(patchPendencyOtcCard, 80); }, true);
+  document.addEventListener("change", function () { setTimeout(patchPendencyOtcCard, 80); }, true);
 })();
 </script>
 </body>
