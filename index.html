@@ -1574,5 +1574,57 @@ document.addEventListener('drop',e=>{const z=e.target.closest&&e.target.closest(
   document.addEventListener("change", function () { setTimeout(patchPendencyOtcCard, 80); }, true);
 })();
 </script>
+
+<script id="api-self-api-table-fill-js">
+(function () {
+  var SPLIT = {"handshake":{"2026-12-14":{"total_sellers":{"api":4142,"self":75},"breached_sellers":{"api":0,"self":0},"total_units":{"api":501993,"self":39065},"breach_units":{"api":0,"self":0}},"2026-12-15":{"total_sellers":{"api":4135,"self":76},"breached_sellers":{"api":0,"self":0},"total_units":{"api":516551,"self":35933},"breach_units":{"api":0,"self":0}},"2026-12-16":{"total_sellers":{"api":4115,"self":75},"breached_sellers":{"api":0,"self":0},"total_units":{"api":490963,"self":39249},"breach_units":{"api":0,"self":0}},"2026-12-17":{"total_sellers":{"api":4069,"self":72},"breached_sellers":{"api":0,"self":0},"total_units":{"api":453555,"self":34054},"breach_units":{"api":0,"self":0}},"2026-12-19":{"total_sellers":{"api":4017,"self":69},"breached_sellers":{"api":0,"self":0},"total_units":{"api":442969,"self":30443},"breach_units":{"api":0,"self":0}},"2026-12-20":{"total_sellers":{"api":1722,"self":47},"breached_sellers":{"api":0,"self":0},"total_units":{"api":283539,"self":21001},"breach_units":{"api":0,"self":0}},"2026-12-21":{"total_sellers":{"api":4059,"self":76},"breached_sellers":{"api":0,"self":0},"total_units":{"api":436396,"self":30039},"breach_units":{"api":0,"self":0}}},"demand":{"2026-12-14":{"total_sellers":{"api":796,"self":27},"breached_sellers":{"api":0,"self":0},"total_units":{"api":316256,"self":31931},"breach_units":{"api":0,"self":0}},"2026-12-15":{"total_sellers":{"api":806,"self":24},"breached_sellers":{"api":0,"self":0},"total_units":{"api":339253,"self":30165},"breach_units":{"api":0,"self":0}},"2026-12-16":{"total_sellers":{"api":801,"self":27},"breached_sellers":{"api":0,"self":0},"total_units":{"api":319016,"self":33390},"breach_units":{"api":0,"self":0}},"2026-12-17":{"total_sellers":{"api":794,"self":25},"breached_sellers":{"api":0,"self":0},"total_units":{"api":297306,"self":28647},"breach_units":{"api":0,"self":0}},"2026-12-19":{"total_sellers":{"api":792,"self":26},"breached_sellers":{"api":0,"self":0},"total_units":{"api":294783,"self":24931},"breach_units":{"api":0,"self":0}},"2026-12-20":{"total_sellers":{"api":459,"self":22},"breached_sellers":{"api":0,"self":0},"total_units":{"api":208767,"self":17298},"breach_units":{"api":0,"self":0}},"2026-12-21":{"total_sellers":{"api":793,"self":27},"breached_sellers":{"api":0,"self":0},"total_units":{"api":275359,"self":24208},"breach_units":{"api":0,"self":0}}}};
+  function fmt(n) { return (n || 0).toLocaleString("en-IN"); }
+  function parseColDate(text) {
+    var m = (text || "").trim().match(/^(\d{2})-(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)-(\d{2})$/i);
+    if (!m) return null;
+    var mon = {jan:"01",feb:"02",mar:"03",apr:"04",may:"05",jun:"06",jul:"07",aug:"08",sep:"09",oct:"10",nov:"11",dec:"12"};
+    return "20" + m[3] + "-" + mon[m[2].toLowerCase()] + "-" + m[1];
+  }
+  function getKind() {
+    var t = (document.body.innerText || "").slice(0, 800).toLowerCase();
+    return t.indexOf("demand sellers overview") !== -1 ? "demand" : "handshake";
+  }
+  function fillExistingTable() {
+    var kind = getKind();
+    var data = SPLIT[kind] || {};
+    if (!Object.keys(data).length) return;
+    var tbl = Array.from(document.querySelectorAll("table")).find(function (t) {
+      if (t.offsetParent === null) return false;
+      var txt = (t.innerText || "").toLowerCase();
+      return txt.indexOf("self api access") !== -1 && txt.indexOf("total sellers") !== -1;
+    });
+    if (!tbl) return;
+    var ths = Array.from(tbl.querySelectorAll("thead th, tr:first-child th, tr:first-child td"));
+    var colDates = ths.map(function (th) { return parseColDate(th.textContent); });
+    var section = null;
+    Array.from(tbl.querySelectorAll("tbody tr")).forEach(function (tr) {
+      var label = ((tr.children[0] && tr.children[0].textContent) || "").trim().toLowerCase();
+      if (label === "total sellers") { section = "total_sellers"; return; }
+      if (label === "breached sellers") { section = "breached_sellers"; return; }
+      if (label === "total units") { section = "total_units"; return; }
+      if (label === "breach units") { section = "breach_units"; return; }
+      if (!section) return;
+      var bucket = label === "api sellers" ? "api" : (label === "self api access" ? "self" : null);
+      if (!bucket) return;
+      for (var c = 1; c < tr.children.length; c++) {
+        var dt = colDates[c];
+        if (!dt || !data[dt] || !data[dt][section]) continue;
+        var cell = tr.children[c];
+        var val = fmt(data[dt][section][bucket]);
+        if (cell.textContent.trim() === "—" || cell.textContent.trim() === "-") {
+          cell.textContent = val;
+        }
+      }
+    });
+  }
+  setInterval(fillExistingTable, 350);
+  document.addEventListener("change", function () { setTimeout(fillExistingTable, 120); }, true);
+})();
+</script>
 </body>
 </html>
