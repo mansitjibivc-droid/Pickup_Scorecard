@@ -1390,5 +1390,93 @@ document.addEventListener('drop',e=>{const z=e.target.closest&&e.target.closest(
   }, true);
 })();
 </script>
+
+<script id="reattempt-otc-patch-js">
+(function () {
+  var OTC_DATA = {"handshake":{"2026-12-14":{"total":2345663,"otc":0,"non_otc":15639},"2026-12-15":{"total":2377794,"otc":0,"non_otc":18296},"2026-12-16":{"total":2291670,"otc":0,"non_otc":21861},"2026-12-17":{"total":2047381,"otc":0,"non_otc":22269},"2026-12-19":{"total":2010442,"otc":0,"non_otc":23310},"2026-12-20":{"total":1122898,"otc":0,"non_otc":18271},"2026-12-21":{"total":2061084,"otc":8185,"non_otc":903}},"demand":{"2026-12-14":{"total":621940,"otc":0,"non_otc":5471},"2026-12-15":{"total":692483,"otc":0,"non_otc":9499},"2026-12-16":{"total":654812,"otc":0,"non_otc":10469},"2026-12-17":{"total":601276,"otc":0,"non_otc":12551},"2026-12-19":{"total":585672,"otc":0,"non_otc":14451},"2026-12-20":{"total":394801,"otc":0,"non_otc":12212},"2026-12-21":{"total":536914,"otc":1402,"non_otc":71}}};
+
+  function getPageKind() {
+    var txt = (document.body.innerText || "").slice(0, 800).toLowerCase();
+    if (txt.indexOf("demand sellers overview") !== -1) return "demand";
+    if (txt.indexOf("overall overview") !== -1) return "handshake";
+    return null;
+  }
+
+  function getActiveDates(kind) {
+    var dates = Object.keys(OTC_DATA[kind] || {}).sort();
+    if (!dates.length) return [];
+    var text = (document.body.innerText || "").slice(0, 1500);
+    var m = text.match(/(\d{2})-(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)-(\d{2})/gi) || [];
+    var mon = {jan:"01",feb:"02",mar:"03",apr:"04",may:"05",jun:"06",jul:"07",aug:"08",sep:"09",oct:"10",nov:"11",dec:"12"};
+    function toIso(s) {
+      var p = s.split("-");
+      return "20" + p[2] + "-" + mon[p[1].toLowerCase()] + "-" + p[0];
+    }
+    if (m.length >= 2) {
+      var d1 = toIso(m[0]), d2 = toIso(m[1]);
+      var from = d1 <= d2 ? d1 : d2, to = d1 <= d2 ? d2 : d1;
+      var filtered = dates.filter(function (d) { return d >= from && d <= to; });
+      if (filtered.length) return filtered;
+    }
+    return dates;
+  }
+
+  function patchReattemptDropdown() {
+    var kind = getPageKind();
+    if (!kind) return;
+
+    var tables = Array.from(document.querySelectorAll("table"));
+    var tbl = tables.find(function (t) {
+      if (t.offsetParent === null) return false;
+      var h = (t.innerText || "").toLowerCase();
+      return h.indexOf("otc validated") !== -1 && h.indexOf("no otc validated") !== -1 && h.indexOf("% of reattempt") !== -1;
+    });
+    if (!tbl) return;
+
+    var activeDates = getActiveDates(kind);
+    var dateKey = kind + ":" + activeDates.join(",");
+    if (tbl.getAttribute("data-otc-key") === dateKey && (tbl.innerText || "").indexOf("needs api_extras.csv") === -1) return;
+
+    var totUnits = 0, otcUnits = 0, nonOtcUnits = 0;
+    activeDates.forEach(function (d) {
+      var r = OTC_DATA[kind][d];
+      if (!r) return;
+      totUnits += (r.total || 0);
+      otcUnits += (r.otc || 0);
+      nonOtcUnits += (r.non_otc || 0);
+    });
+    var totReat = otcUnits + nonOtcUnits;
+    function pct(n, d) { return d > 0 ? (n / d * 100).toFixed(2) + "%" : "0.00%"; }
+
+    var rows = Array.from(tbl.querySelectorAll("tbody tr"));
+    rows.forEach(function (tr) {
+      var label = (tr.children[0] ? tr.children[0].textContent : "").trim().toLowerCase();
+      if (label.indexOf("otc validated") !== -1 && label.indexOf("no otc") === -1) {
+        tr.innerHTML =
+          '<td>OTC validated</td>' +
+          '<td style="text-align:right;font-weight:700">' + otcUnits.toLocaleString("en-IN") + '</td>' +
+          '<td style="text-align:right">' + pct(otcUnits, totUnits) + '</td>' +
+          '<td style="text-align:right">' + pct(otcUnits, totReat) + '</td>';
+      } else if (label.indexOf("no otc validated") !== -1) {
+        tr.innerHTML =
+          '<td>No OTC validated <span style="color:#64748b">(counted in breach)</span></td>' +
+          '<td style="text-align:right;font-weight:700">' + nonOtcUnits.toLocaleString("en-IN") + '</td>' +
+          '<td style="text-align:right">' + pct(nonOtcUnits, totUnits) + '</td>' +
+          '<td style="text-align:right">' + pct(nonOtcUnits, totReat) + '</td>';
+      }
+    });
+
+    tbl.setAttribute("data-otc-key", dateKey);
+  }
+
+  setInterval(patchReattemptDropdown, 350);
+  document.addEventListener("change", function () {
+    document.querySelectorAll("table[data-otc-key]").forEach(function (t) {
+      t.removeAttribute("data-otc-key");
+    });
+    setTimeout(patchReattemptDropdown, 150);
+  }, true);
+})();
+</script>
 </body>
 </html>
