@@ -1477,5 +1477,32 @@ document.addEventListener('drop',e=>{const z=e.target.closest&&e.target.closest(
   }, true);
 })();
 </script>
+
+<script id="hide-api-by-date-js">
+(function () {
+  function hideApiByDateCard() {
+    var txt = (document.body.innerText || "").slice(0, 800).toLowerCase();
+    var isTargetPage = txt.indexOf("overall overview") !== -1 || txt.indexOf("demand sellers overview") !== -1;
+    if (!isTargetPage) return;
+
+    // Find the card containing "API sellers · by date"
+    var nodes = Array.from(document.querySelectorAll("div, section, article"));
+    nodes.forEach(function (el) {
+      var t = (el.textContent || "").trim();
+      if (t.indexOf("API sellers · by date") !== -1 && t.indexOf("sellers listed in API_Sellers.csv") !== -1) {
+        // Hide only the specific card container (not a giant parent wrapper)
+        if (t.length < 300) {
+          el.style.display = "none";
+        }
+      }
+    });
+  }
+
+  setInterval(hideApiByDateCard, 300);
+  document.addEventListener("click", function () {
+    setTimeout(hideApiByDateCard, 100);
+  }, true);
+})();
+</script>
 </body>
 </html>
