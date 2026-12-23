@@ -1629,9 +1629,10 @@ document.addEventListener('drop',e=>{const z=e.target.closest&&e.target.closest(
 
 
 
+
 <script id="fix-22-dec-values-js">
 (function () {
-  var DATA22 = {"handshake":{"all":{"total_sellers":55487,"breached_sellers":6358,"total_units":2054089,"breach_units":24920,"breach_pct":1.21},"api":{"total_sellers":4042,"breached_sellers":341,"total_units":446379,"breach_units":6199,"breach_pct":1.39},"self":{"total_sellers":70,"breached_sellers":29,"total_units":27845,"breach_units":399,"breach_pct":1.43}},"demand":{"all":{"total_sellers":2139,"breached_sellers":260,"total_units":589875,"breach_units":7013,"breach_pct":1.19},"api":{"total_sellers":792,"breached_sellers":137,"total_units":293050,"breach_units":5468,"breach_pct":1.87},"self":{"total_sellers":22,"breached_sellers":15,"total_units":22443,"breach_units":224,"breach_pct":1.0}}};
+  var DATA22 = {"handshake":{"all":{"total_sellers":55487,"breached_sellers":6358,"total_units":2054089,"breach_units":24920,"breach_pct":1.21,"rbnd_units":10921,"ddnp_units":3717,"reattempt_units":10282},"api":{"total_sellers":4042,"breached_sellers":341,"total_units":446379,"breach_units":6199,"breach_pct":1.39,"rbnd_units":2096,"ddnp_units":1305,"reattempt_units":2798},"self":{"total_sellers":70,"breached_sellers":29,"total_units":27845,"breach_units":399,"breach_pct":1.43,"rbnd_units":257,"ddnp_units":34,"reattempt_units":108}},"demand":{"all":{"total_sellers":2139,"breached_sellers":260,"total_units":589875,"breach_units":7013,"breach_pct":1.19,"rbnd_units":2047,"ddnp_units":1188,"reattempt_units":3778},"api":{"total_sellers":792,"breached_sellers":137,"total_units":293050,"breach_units":5468,"breach_pct":1.87,"rbnd_units":1767,"ddnp_units":1161,"reattempt_units":2540},"self":{"total_sellers":22,"breached_sellers":15,"total_units":22443,"breach_units":224,"breach_pct":1.0,"rbnd_units":119,"ddnp_units":14,"reattempt_units":91}}};
   function fmt(n) { return Number(n || 0).toLocaleString("en-IN"); }
 
   function detectTableKind(tbl) {
@@ -1674,6 +1675,9 @@ document.addEventListener('drop',e=>{const z=e.target.closest&&e.target.closest(
         if (lbl === "total units")      { sec = "total_units"; return; }
         if (lbl === "breach units")     { sec = "breach_units"; return; }
         if (lbl === "breach %")         { sec = "breach_pct"; return; }
+        if (lbl === "rbnd units")       { sec = "rbnd_units"; return; }
+        if (lbl === "ddnp units")       { sec = "ddnp_units"; return; }
+        if (lbl === "reattempt units")  { sec = "reattempt_units"; return; }
         if (!sec || !tr.children[colIdx]) return;
 
         var b = lbl === "all sellers" ? "all" : (lbl === "api sellers" ? "api" : (lbl === "self api access" ? "self" : null));
