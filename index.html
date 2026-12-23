@@ -1506,9 +1506,12 @@ document.addEventListener('drop',e=>{const z=e.target.closest&&e.target.closest(
 </script>
 
 
+
 <script id="pendency-otc-card-js">
 (function () {
-  var PEND_OTC = {"3pl":{"all":52510,"omni":3516,"non_omni":48994},"ekart":{"all":657875,"omni":33480,"non_omni":624395}};
+  var OTC_BY_LOG = {"E2E3P":{"all":3307,"omni":1349,"non_omni":1958},"E2E_EKL":{"all":657802,"omni":33480,"non_omni":624322},"EKL_SLOTTED":{"all":72,"omni":0,"non_omni":72},"LM3P":{"all":49203,"omni":2167,"non_omni":47036},"DROPSHIP":{"all":1,"omni":0,"non_omni":1}};
+  var THREE_PL = ["LM3P", "E2E3P"];
+  var clickedLogs = { "3pl": null, "ekart": null };
 
   function getActiveBucket() {
     var txt = (document.body.innerText || "").slice(0, 900).toLowerCase();
@@ -1518,36 +1521,72 @@ document.addEventListener('drop',e=>{const z=e.target.closest&&e.target.closest(
   }
 
   function getActiveChannel() {
-    var txt = (document.body.innerText || "").slice(0, 900).toLowerCase();
-    if (txt.indexOf("non-omni only") !== -1 || (txt.indexOf("non-omni") !== -1 && txt.indexOf("all (omni + non-omni)") === -1)) return "non_omni";
-    if (txt.indexOf("omni only") !== -1 && txt.indexOf("non-omni") === -1) return "omni";
+    var selects = Array.from(document.querySelectorAll("select"));
+    var sel = selects.find(function (s) {
+      return (s.innerText || "").toLowerCase().indexOf("omni") !== -1;
+    });
+    if (sel) {
+      var v = (sel.options[sel.selectedIndex] ? sel.options[sel.selectedIndex].text : sel.value || "").toLowerCase();
+      if (v.indexOf("non-omni") !== -1) return "non_omni";
+      if (v.indexOf("omni") !== -1 && v.indexOf("all") === -1) return "omni";
+    }
     return "all";
   }
+
+  function getDefaultLogs(bucket) {
+    return Object.keys(OTC_BY_LOG).filter(function (lt) {
+      return bucket === "3pl" ? THREE_PL.indexOf(lt) !== -1 : THREE_PL.indexOf(lt) === -1;
+    });
+  }
+
+  document.addEventListener("click", function (e) {
+    var bucket = getActiveBucket();
+    if (!bucket) return;
+    var el = e.target;
+    var txt = (el && el.textContent || "").trim().toUpperCase();
+
+    if (txt === "ALL" || txt === "CLEAR" || txt === "× CLEAR") {
+      clickedLogs[bucket] = null;
+      setTimeout(patchPendencyOtcCard, 80);
+      return;
+    }
+
+    if (Object.prototype.hasOwnProperty.call(OTC_BY_LOG, txt)) {
+      var cur = clickedLogs[bucket] || [];
+      var idx = cur.indexOf(txt);
+      if (idx === -1) cur.push(txt);
+      else cur.splice(idx, 1);
+      clickedLogs[bucket] = cur.length ? cur : null;
+      console.log("[OTC Card] Active logistics for " + bucket + ":", clickedLogs[bucket] || getDefaultLogs(bucket));
+      setTimeout(patchPendencyOtcCard, 80);
+    }
+  }, true);
 
   function patchPendencyOtcCard() {
     var bucket = getActiveBucket();
     if (!bucket) return;
     var ch = getActiveChannel();
-    var val = (PEND_OTC[bucket] && PEND_OTC[bucket][ch] !== undefined) ? PEND_OTC[bucket][ch] : 0;
-    var formatted = val.toLocaleString("en-IN");
+    var logs = (clickedLogs[bucket] && clickedLogs[bucket].length) ? clickedLogs[bucket] : getDefaultLogs(bucket);
 
-    var cards = Array.from(document.querySelectorAll("div, section"));
-    cards.forEach(function (card) {
+    var total = 0;
+    logs.forEach(function (lt) {
+      if (OTC_BY_LOG[lt]) total += (OTC_BY_LOG[lt][ch] || 0);
+    });
+    var formatted = total.toLocaleString("en-IN");
+
+    Array.from(document.querySelectorAll("div, section")).forEach(function (card) {
       var t = (card.textContent || "").trim();
       if (t.length < 40 && /^otc\s*validated/i.test(t)) {
         var valEl = card.querySelector("div:last-child, span:last-child, h2, h3, strong, b");
         if (valEl && valEl !== card && /^\s*[—–\-\d,]+\s*$/.test(valEl.textContent || "")) {
-          if (valEl.textContent.trim() !== formatted) {
-            valEl.textContent = formatted;
-          }
+          if (valEl.textContent.trim() !== formatted) valEl.textContent = formatted;
         }
       }
     });
   }
 
-  setInterval(patchPendencyOtcCard, 350);
-  document.addEventListener("click", function () { setTimeout(patchPendencyOtcCard, 120); }, true);
-  document.addEventListener("change", function () { setTimeout(patchPendencyOtcCard, 120); }, true);
+  setInterval(patchPendencyOtcCard, 300);
+  document.addEventListener("change", function () { setTimeout(patchPendencyOtcCard, 100); }, true);
 })();
 </script>
 </body>
